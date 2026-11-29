@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-11-29","category":"THERMAL MATERIALS","headline":"Diamond Conducts Heat About Five Times Faster Than Copper. On November 5, a Startup Grew the First Diamond Wafer the Size of a Dinner Plate","summary":"AI chips now pack over 700 watts per square centimeter into hotspots copper struggles to cool. On November 5, Diamond Foundry grew a 200mm single-crystal diamond wafer — heat-sink material that conducts heat roughly 5x faster than copper — while Frore Systems already demoed diamond-enhanced cold plates on a live 2,300W Nvidia chip.","whyItMatters":"Thermal management is becoming a genuine bottleneck and differentiator for AI hardware, not an afterthought — and a brand-new, currently tiny diamond-wafer supply chain is spinning up around it before it scales."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; The Diamond Inside the Hottest Chips</title>
+<meta name="description" content="AI chip hotspots now exceed 700 watts per square centimeter. On November 5, a startup grew the first dinner-plate-sized single-crystal diamond wafer &mdash; heat-sink material roughly five times more conductive than copper." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #d6531f;
+    --accent-a-tint: #fbe4d7;
+    --accent-b: #1f7a93;
+    --accent-b-tint: #dcedf1;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f08a4f;
+      --accent-a-tint: #3a2314;
+      --accent-b: #5fc9e0;
+      --accent-b-tint: #0f2d35;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f08a4f;
+    --accent-a-tint: #3a2314;
+    --accent-b: #5fc9e0;
+    --accent-b-tint: #0f2d35;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #d6531f;
+    --accent-a-tint: #fbe4d7;
+    --accent-b: #1f7a93;
+    --accent-b-tint: #dcedf1;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  /* --- signature visual: copper vs. diamond heat race --- */
+  .cc-header { margin-bottom: 4px; }
+  .cc-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .cc-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .hr-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .hr-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(130px, 1fr));
+    gap: 16px;
+  }
+  .hr-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+  }
+  .hr-panel-label { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 8px; }
+  .hr-k { color: var(--muted); font-weight: 400; }
+  .hr-panel canvas {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    image-rendering: pixelated;
+  }
+  .hr-metric-label { display: block; font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 2px; }
+  .hr-metric-value { font-size: 19px; font-weight: 800; }
+  .hr-threshold { font-size: 11px; margin-top: 8px; color: var(--muted); }
+  .hr-threshold.crossed { color: var(--accent-b); font-weight: 700; }
+
+  .cc-controls {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .cc-btn {
+    border: 1px solid var(--accent-b);
+    background: transparent;
+    color: var(--accent-b);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 8px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .cc-btn.primary { background: var(--accent-b); color: #fff; border-color: var(--accent-b); }
+  .cc-step-count { font-size: 11px; color: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; margin-left: auto; }
+
+  @media (max-width: 480px) {
+    .hr-grid { grid-template-columns: 1fr; }
+    .cc-step-count { margin-left: 0; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>November 29, 2026</span>
+    <span class="category-chip">THERMAL MATERIALS</span>
+  </div>
+  <h1>Diamond Conducts Heat About Five Times Faster Than Copper. On November 5, a Startup Grew the First Diamond Wafer the Size of a Dinner Plate.</h1>
+  <p class="lede">Every watt an AI chip burns has to leave through its lid before it becomes someone else's problem, and the industry's default heat spreader &mdash; plain copper &mdash; is running low on headroom. A string of 2026 milestones suggests the fix engineers are reaching for is a material usually associated with jewelry, not heat sinks.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Cooling is quietly becoming its own semiconductor industry, with its own supply chain, its own startups and its own scaling limits &mdash; and for the hottest spots on the newest AI chips, the physics increasingly points to diamond, not copper.
+  </div>
+
+  <div class="card">
+    <div class="cc-header">
+      <h2 class="cc-title">Watch heat spread: copper vs. diamond.</h2>
+      <p class="cc-caption mono">Simplified model, not measured chip data: a 16&times;16 grid stands in for a heat spreader's top face, with a hotspot at the center and the edges held at ambient (heat escaping into a larger heatsink). The diamond panel runs five diffusion steps for every one of copper's, matching the roughly 5x gap in real thermal conductivity (~2,000 vs. ~400 W/m&middot;K) described below. Starting hotspot temperature (105&deg;C), ambient (25&deg;C) and the 85&deg;C &ldquo;throttle line&rdquo; are illustrative round numbers, chosen to make the race visible &mdash; not a spec for any real chip.</p>
+    </div>
+
+    <div class="hr-wrap">
+      <div class="hr-grid">
+        <div class="hr-panel">
+          <div class="hr-panel-label mono">COPPER <span class="hr-k">1&times; rate</span></div>
+          <canvas id="hr-canvas-copper" width="160" height="160" role="img" aria-label="Heat map of the copper spreader"></canvas>
+          <span class="hr-metric-label mono">HOTSPOT TEMP</span>
+          <span class="hr-metric-value tabular" id="hr-temp-copper">105.0&deg;C</span>
+          <div class="hr-threshold mono" id="hr-cross-copper">above 85&deg;C</div>
+        </div>
+        <div class="hr-panel">
+          <div class="hr-panel-label mono">DIAMOND <span class="hr-k">5&times; rate</span></div>
+          <canvas id="hr-canvas-diamond" width="160" height="160" role="img" aria-label="Heat map of the diamond spreader"></canvas>
+          <span class="hr-metric-label mono">HOTSPOT TEMP</span>
+          <span class="hr-metric-value tabular" id="hr-temp-diamond">105.0&deg;C</span>
+          <div class="hr-threshold mono" id="hr-cross-diamond">above 85&deg;C</div>
+        </div>
+      </div>
+
+      <div class="cc-controls">
+        <button type="button" class="cc-btn primary" id="hr-run">&#9654; Run</button>
+        <button type="button" class="cc-btn" id="hr-reset">&#8634; Reset</button>
+        <span class="cc-step-count mono tabular" id="hr-elapsed">0.0s elapsed</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Every chip generates the most heat where its transistors switch fastest and most densely &mdash; its &ldquo;hotspot.&rdquo; If that heat doesn't leave fast enough, the chip has to slow itself down to avoid damage, which is the last thing you want from an accelerator you paid tens of thousands of dollars for and are running flat-out in a data center. For decades, the standard way to pull that heat off the silicon has been a lid of ordinary copper, which conducts heat well. The newest AI chips, though, can concentrate over 700 watts into a single square centimeter at their hottest point &mdash; roughly a stovetop burner's worth of power squeezed onto a fingernail-sized patch &mdash; and copper is starting to strain under that.</p>
+      <p>Diamond, it turns out, conducts heat roughly five times better than copper for the same size and shape. Diamond's rigid lattice of tightly bonded carbon atoms is almost unbeatable at ferrying vibrations &mdash; which is what heat actually is &mdash; through a solid. Scientists have known this for decades, but growing diamond large enough, flat enough, and cheaply enough to sit on top of a chip has always been the hard part: heat-sink-grade diamond is grown atom by atom inside a chamber, not mined, and big flawless crystals are genuinely difficult to make.</p>
+      <p>That's what made November 5 notable: Diamond Foundry, a California company, said it had grown a single continuous diamond crystal 200 millimeters across &mdash; about the width of a dinner plate, and by its own account the largest of its kind ever made. It's still rough and unpolished, with no price or ship date attached. Meanwhile a separate cooling-equipment maker, Frore Systems, has already shown off diamond-enhanced cold plates running on a live, 2,300-watt Nvidia chip, claiming noticeably cooler temperatures and more computing done per watt. Diamond heat sinks remain rare and expensive today &mdash; but the physics is pulling the AI chip industry toward them anyway.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Thermal conductivity &mdash; how fast a material conducts heat, measured in watts per meter-kelvin (W/m&middot;K) &mdash; governs how quickly heat generated at a transistor junction can reach a heat sink before local temperature rise forces dynamic frequency and voltage throttling. Copper, the standard heat-spreader and vapor-chamber material, sits around 385&ndash;400 W/m&middot;K. Silicon itself, the chip substrate, is a comparatively poor conductor at roughly 150 W/m&middot;K, which is part of why heat has to be extracted through the package rather than relying on the die to spread it internally. Synthetic diamond, grown by chemical vapor deposition or as single-crystal boules, reaches roughly 1,000&ndash;2,200 W/m&middot;K depending on isotopic purity and grain structure &mdash; Element Six's TM200 CVD material is rated above 2,000 W/m&middot;K &mdash; or about five times copper, the highest thermal conductivity of any bulk material at room temperature. That comes from diamond's stiff, light, tightly bonded sp&sup3; carbon lattice, which propagates phonons (the lattice vibrations that carry heat) with very little scattering.</p>
+      <p>The bottleneck has never been diamond's physics; it's manufacturing wafers large and defect-free enough to be useful, and bonding them to a hot die without a thermally resistive interface layer that cancels most of the gain. Element Six and Orbray reported a reproducible process for 3-inch single-crystal diamond in June 2026, with 4-inch in development. On November 5, Diamond Foundry announced, by its own account, the first continuous 200mm single-crystal diamond wafer &mdash; still as-grown and unpolished, with no disclosed yield, defect density or cost. On the application side, Frore Systems demonstrated its LiquidJet Diamond cold plate at the OCP Global Summit in October, embedding a diamond spreader directly over the hottest regions of a 2,300W Nvidia Rubin GPU test platform with hotspots up to 770 W/cm&sup2;, claiming 16&ndash;22&deg;C lower GPU temperatures and up to 30&ndash;35% more &ldquo;tokens per watt&rdquo; versus conventional cold plates &mdash; vendor-reported figures, not yet independently verified, and highly dependent on coolant flow, mounting pressure and workload. Element Six and packaging-materials supplier Entegris have separately announced a partnership to integrate diamond spreaders into GPU and RF semiconductor packaging, signaling the mid-stream supply chain is starting to organize around this material, even though diamond heat spreaders remain a low-single-digit-percent sliver of the overall thermal-management market today.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Thermal management is becoming a genuine bottleneck and differentiator for AI hardware, not an afterthought &mdash; and the response to it is spinning up a brand-new, currently tiny supply chain worth watching before it scales.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Wafer-scale single-crystal diamond and diamond-integrated cold plates are an early, legible signal of where AI-hardware thermal budgets are headed, with direct read-through to packaging suppliers, cooling vendors and power-density roadmaps for 2027-class accelerators.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.guru3d.com/story/diamond-wafers-as-heat-spreaders-thermal-conductivity-about-five-times-that-of-copper-for-highend-chips/" target="_blank" rel="noopener">Guru3D &mdash; "Diamond wafers as heat spreaders: thermal conductivity about five times that of copper for high-end chips"</a></li>
+    <li><a href="https://www.eenewseurope.com/en/diamond-foundry-200mm-diamond-wafer/" target="_blank" rel="noopener">eeNews Europe &mdash; "Diamond Foundry 200mm diamond wafer"</a></li>
+    <li><a href="https://wccftech.com/liquidjet-diamond-coldplate-for-enterprise-ai-chips-boosting-tokens-watt/" target="_blank" rel="noopener">Wccftech &mdash; "LiquidJet Diamond Coldplate for Enterprise AI Chips, Boosting Tokens/Watt"</a></li>
+    <li><a href="https://compoundsemiconductor.net/article/119536/Element_Six_and_Orbray_in_diamond_collaboration" target="_blank" rel="noopener">Compound Semiconductor &mdash; "Element Six and Orbray in diamond collaboration"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var N = 16;
+    var AMBIENT = 25, HOT = 105, THRESH = 85;
+    var K = 0.0012;
+    var DT = 0.1; // seconds per animation frame
+    var MAX_ELAPSED = 16; // seconds, auto-pause safety cap
+
+    function makeGrid() {
+      var g = new Float32Array(N * N);
+      for (var i = 0; i < g.length; i++) g[i] = AMBIENT;
+      var c = N / 2;
+      g[(c - 1) * N + (c - 1)] = HOT;
+      g[(c - 1) * N + c] = HOT;
+      g[c * N + (c - 1)] = HOT;
+      g[c * N + c] = HOT;
+      return g;
+    }
+
+    var copperT = makeGrid();
+    var diamondT = makeGrid();
+    var buf = new Float32Array(N * N);
+
+    function diffuseOnce(T) {
+      for (var i = 0; i < N; i++) {
+        for (var j = 0; j < N; j++) {
+          var idx = i * N + j;
+          if (i === 0 || j === 0 || i === N - 1 || j === N - 1) {
+            buf[idx] = AMBIENT;
+            continue;
+          }
+          var sum = T[idx - N] + T[idx + N] + T[idx - 1] + T[idx + 1];
+          buf[idx] = T[idx] + K * (sum - 4 * T[idx]);
+        }
+      }
+      T.set(buf);
+    }
+
+    function centerTemp(T) {
+      var c = N / 2;
+      return (T[(c - 1) * N + (c - 1)] + T[(c - 1) * N + c] + T[c * N + (c - 1)] + T[c * N + c]) / 4;
+    }
+
+    var canvasCopper = document.getElementById('hr-canvas-copper');
+    var canvasDiamond = document.getElementById('hr-canvas-diamond');
+    var ctxCopper = canvasCopper.getContext('2d');
+    var ctxDiamond = canvasDiamond.getContext('2d');
+    var tempCopperEl = document.getElementById('hr-temp-copper');
+    var tempDiamondEl = document.getElementById('hr-temp-diamond');
+    var crossCopperEl = document.getElementById('hr-cross-copper');
+    var crossDiamondEl = document.getElementById('hr-cross-diamond');
+    var runBtn = document.getElementById('hr-run');
+    var resetBtn = document.getElementById('hr-reset');
+    var elapsedEl = document.getElementById('hr-elapsed');
+
+    function hexToRgb(hex) {
+      hex = hex.replace('#', '').trim();
+      var n = parseInt(hex, 16);
+      return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 };
+    }
+
+    function getColors() {
+      var cs = getComputedStyle(document.documentElement);
+      var hotHex = cs.getPropertyValue('--accent-a').trim() || '#d6531f';
+      var coolHex = cs.getPropertyValue('--accent-b').trim() || '#1f7a93';
+      return { hot: hexToRgb(hotHex), cool: hexToRgb(coolHex) };
+    }
+    var colors = getColors();
+    document.addEventListener('ss-theme-changed', function () {
+      colors = getColors();
+      draw(ctxCopper, copperT);
+      draw(ctxDiamond, diamondT);
+    });
+
+    function draw(ctx, T) {
+      var w = ctx.canvas.width, cell = w / N;
+      for (var i = 0; i < N; i++) {
+        for (var j = 0; j < N; j++) {
+          var t = T[i * N + j];
+          var frac = Math.max(0, Math.min(1, (t - AMBIENT) / (HOT - AMBIENT)));
+          var r = Math.round(colors.cool.r + (colors.hot.r - colors.cool.r) * frac);
+          var g = Math.round(colors.cool.g + (colors.hot.g - colors.cool.g) * frac);
+          var b = Math.round(colors.cool.b + (colors.hot.b - colors.cool.b) * frac);
+          ctx.fillStyle = 'rgb(' + r + ',' + g + ',' + b + ')';
+          ctx.fillRect(j * cell, i * cell, cell, cell);
+        }
+      }
+    }
+
+    var elapsed = 0;
+    var crossedCopper = null, crossedDiamond = null;
+    var timer = null;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function updateReadouts() {
+      var tc = centerTemp(copperT), td = centerTemp(diamondT);
+      tempCopperEl.textContent = tc.toFixed(1) + '°C';
+      tempDiamondEl.textContent = td.toFixed(1) + '°C';
+      if (crossedCopper === null && tc <= THRESH) crossedCopper = elapsed;
+      if (crossedDiamond === null && td <= THRESH) crossedDiamond = elapsed;
+      crossCopperEl.textContent = crossedCopper === null ? 'above 85°C' : 'below 85°C at ' + crossedCopper.toFixed(1) + 's';
+      crossCopperEl.classList.toggle('crossed', crossedCopper !== null);
+      crossDiamondEl.textContent = crossedDiamond === null ? 'above 85°C' : 'below 85°C at ' + crossedDiamond.toFixed(1) + 's';
+      crossDiamondEl.classList.toggle('crossed', crossedDiamond !== null);
+      elapsedEl.textContent = elapsed.toFixed(1) + 's elapsed';
+    }
+
+    function frame() {
+      diffuseOnce(copperT);
+      for (var k = 0; k < 5; k++) diffuseOnce(diamondT);
+      elapsed += DT;
+      draw(ctxCopper, copperT);
+      draw(ctxDiamond, diamondT);
+      updateReadouts();
+      if (elapsed >= MAX_ELAPSED) stop();
+    }
+
+    function start() {
+      if (timer) return;
+      timer = setInterval(frame, 100);
+      runBtn.textContent = '⏸ Pause';
+    }
+    function stop() {
+      if (timer) { clearInterval(timer); timer = null; }
+      runBtn.textContent = '▶ Run';
+    }
+    function reset() {
+      stop();
+      copperT = makeGrid();
+      diamondT = makeGrid();
+      elapsed = 0;
+      crossedCopper = null;
+      crossedDiamond = null;
+      draw(ctxCopper, copperT);
+      draw(ctxDiamond, diamondT);
+      updateReadouts();
+    }
+
+    runBtn.addEventListener('click', function () {
+      if (timer) stop(); else start();
+    });
+    resetBtn.addEventListener('click', reset);
+
+    // initial render
+    draw(ctxCopper, copperT);
+    draw(ctxDiamond, diamondT);
+    updateReadouts();
+
+    if (reduced) {
+      // Static, meaningful end-state instead of auto-animating: fast-forward
+      // the simulation instantly to a representative point, then hold still.
+      // The Run/Reset controls still work on demand from here.
+      for (var f = 0; f < 40; f++) {
+        diffuseOnce(copperT);
+        for (var k2 = 0; k2 < 5; k2++) diffuseOnce(diamondT);
+        elapsed += DT;
+        var tc0 = centerTemp(copperT), td0 = centerTemp(diamondT);
+        if (crossedCopper === null && tc0 <= THRESH) crossedCopper = elapsed;
+        if (crossedDiamond === null && td0 <= THRESH) crossedDiamond = elapsed;
+      }
+      draw(ctxCopper, copperT);
+      draw(ctxDiamond, diamondT);
+      updateReadouts();
+    }
+  })();
+</script>
+</body>
+</html>
