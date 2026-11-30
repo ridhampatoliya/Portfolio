@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-11-30","category":"FLEET ECONOMICS","headline":"63% of Asia-Europe Container Capacity Had Shifted Back to the Suez Canal by October. The Extra Ships Needed for the Long Way Around Don't Just Vanish","summary":"A two-year Red Sea detour quietly absorbed an estimated 6-9% of the world's container fleet just by making round trips longer. Carriers are now rushing back to Suez — 63% of Asia-Europe capacity by October — which hands that capacity back for free, and analysts say it's what pushes freight rates down next.","whyItMatters":"Ocean freight is the invisible line item behind every GPU, battery pack and server rack shipped from Asia — and what's about to move that line item isn't a new trade war, it's simple fleet math finally unwinding."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; The Suez Comeback's Hidden Math</title>
+<meta name="description" content="Container lines shifted 63% of Asia-Europe capacity back to the Suez Canal by October 2026. The two-year detour around Africa quietly absorbed 6-9% of the world's container fleet &mdash; and that capacity is now coming back for free." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c1571c;
+    --accent-a-tint: #f7e2d2;
+    --accent-b: #1f6f93;
+    --accent-b-tint: #dcedf2;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #ef9a56;
+      --accent-a-tint: #34210f;
+      --accent-b: #5fb8d6;
+      --accent-b-tint: #112a33;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #ef9a56;
+    --accent-a-tint: #34210f;
+    --accent-b: #5fb8d6;
+    --accent-b-tint: #112a33;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c1571c;
+    --accent-a-tint: #f7e2d2;
+    --accent-b: #1f6f93;
+    --accent-b-tint: #dcedf2;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  /* --- signature visual: the fleet-in-a-loop simulator --- */
+  .cc-header { margin-bottom: 4px; }
+  .cc-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .cc-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .lp-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .lp-grid {
+    display: grid;
+    grid-template-columns: minmax(180px, 280px) 1fr;
+    gap: 18px;
+    align-items: center;
+  }
+  .lp-canvas-wrap { position: relative; }
+  .lp-canvas-wrap canvas {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .lp-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .lp-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .lp-stat-label { display: block; font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 3px; }
+  .lp-stat-value { font-size: 18px; font-weight: 800; }
+  .lp-flash {
+    grid-column: 1 / -1;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent-b);
+    min-height: 16px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+
+  .cc-controls {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .cc-route-toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .cc-route-toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 7px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .cc-route-toggle button[aria-pressed="true"] { background: var(--accent-b); color: #fff; }
+  .cc-btn {
+    border: 1px solid var(--accent-b);
+    background: transparent;
+    color: var(--accent-b);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 8px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .cc-btn.primary { background: var(--accent-b); color: #fff; border-color: var(--accent-b); }
+  .cc-step-count { font-size: 11px; color: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; margin-left: auto; }
+
+  @media (max-width: 560px) {
+    .lp-grid { grid-template-columns: 1fr; }
+    .lp-canvas-wrap { max-width: 260px; margin: 0 auto; }
+  }
+  @media (max-width: 480px) {
+    .cc-step-count { margin-left: 0; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>November 30, 2026</span>
+    <span class="category-chip">FLEET ECONOMICS</span>
+  </div>
+  <h1>63% of Asia-Europe Container Capacity Had Shifted Back to the Suez Canal by October. The Extra Ships Needed for the Long Way Around Don't Just Vanish.</h1>
+  <p class="lede">For two years, "the long way around Africa" was simply how cargo moved between Asia and Europe. Carriers are now peeling back onto the short route through Suez &mdash; and basic shipping math says that comeback, not a new trade war or a new ship order, is what should move freight rates next.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    A carrier adds capacity for free the moment its ships spend fewer days at sea covering the same weekly schedule. The Red Sea detour quietly tied up an estimated 6&ndash;9% of the world's container fleet by lengthening every round trip; Suez's reopening hands that capacity straight back &mdash; which is why analysts are flagging an oversupply risk even though nobody built or scrapped a single ship to cause it.
+  </div>
+
+  <div class="card">
+    <div class="cc-header">
+      <h2 class="cc-title">Watch a weekly sailing schedule need a different number of ships &mdash; with nothing built.</h2>
+      <p class="cc-caption mono">Simplified model, not a real carrier's schedule: to guarantee one ship reaching the dock every week, a loop needs one ship for every week of round-trip time. Here, a Suez round trip is treated as 9 weeks and the Cape of Good Hope detour as 12 weeks &mdash; illustrative, rounded numbers standing in for the roughly 20&ndash;30% longer transit real analysts describe, not a spec for any actual route. Switch routes to watch ships fade in or out of the loop; the weekly arrival beat at the dock stays the same either way.</p>
+    </div>
+
+    <div class="lp-wrap">
+      <div class="lp-grid">
+        <div class="lp-canvas-wrap">
+          <canvas id="lp-canvas" width="280" height="280" role="img" aria-label="Animated loop of ships showing how many are needed to sustain weekly sailings on the current route"></canvas>
+        </div>
+        <div class="lp-stats">
+          <div class="lp-stat">
+            <span class="lp-stat-label mono">ROUTE</span>
+            <span class="lp-stat-value" id="lp-route">Via Suez</span>
+          </div>
+          <div class="lp-stat">
+            <span class="lp-stat-label mono">ROUND TRIP</span>
+            <span class="lp-stat-value tabular" id="lp-weeks">9 weeks</span>
+          </div>
+          <div class="lp-stat">
+            <span class="lp-stat-label mono">SHIPS NEEDED</span>
+            <span class="lp-stat-value tabular" id="lp-ships">9</span>
+          </div>
+          <div class="lp-stat">
+            <span class="lp-stat-label mono">DOCK ARRIVALS</span>
+            <span class="lp-stat-value tabular" id="lp-arrivals">0</span>
+          </div>
+          <div class="lp-flash mono" id="lp-flash" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="cc-controls">
+        <div class="cc-route-toggle" role="group" aria-label="Choose route">
+          <button type="button" id="lp-btn-suez" aria-pressed="true">Via Suez</button>
+          <button type="button" id="lp-btn-cape" aria-pressed="false">Via Cape</button>
+        </div>
+        <button type="button" class="cc-btn primary" id="lp-run">&#9654; Run</button>
+        <button type="button" class="cc-btn" id="lp-reset">&#8634; Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Picture a bus route. To guarantee a bus at your stop every hour, the transit agency needs a fixed number of buses circling the loop &mdash; more buses for a longer loop, fewer for a shorter one. Container shipping runs on the same logic: a carrier promises a weekly sailing from Shanghai to Rotterdam, then works out how many ships it needs, nonstop in a loop, to actually hit that promise.</p>
+      <p>For about two years, Houthi attacks in the Red Sea made nearly every one of those Asia-Europe loops roughly 10&ndash;14 days longer each way, because ships rerouted around the entire African continent instead of cutting through the Suez Canal. Carriers didn't shrink their promises &mdash; they just threw more ships at the longer loop. Analysts estimate that single detour quietly tied up somewhere between 6% and 9% of the world's entire container-ship fleet: a kind of invisible factory that "destroyed" capacity nobody built and nobody noticed, which is a big reason freight rates spiked earlier this year.</p>
+      <p>Now the fix is unwinding. The Suez Canal just logged its best month for traffic since the crisis began in 2023, Evergreen &mdash; the last big line still avoiding the canal &mdash; sent a ship through on November 8 after nearly three years away, and roughly 63% of Asia-Europe container capacity was already back on the shorter route by mid-October, according to the analyst Alphaliner. None of that required building a single new ship. It just means the same ships can now do the same job faster, which frees up slack nobody planned for. That's why shipping analysts, even as they argue over the exact timing, broadly agree the comeback itself is the next thing likely to push freight rates down &mdash; which matters to anyone paying to ship a GPU, a battery pack or a server rack across an ocean.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Liner capacity planning runs on a simple identity: the number of vessels a carrier must deploy on a fixed-frequency string equals round-trip transit time divided by the service interval. Promise a weekly sailing and lengthen the round trip, and you need proportionally more vessels in the loop to hold that frequency; shorten the round trip, and you need fewer, freeing the rest for other trades, idling, or scrapping.</p>
+      <p>Houthi attacks starting in late 2023 pushed most container traffic off the Suez Canal and around the Cape of Good Hope, adding roughly 10&ndash;14 days each way versus the Suez route and lengthening a typical Asia-Europe round trip by something like 20&ndash;30%. Estimates of the resulting capacity absorption vary by analyst and date: Drewry put it near 9% of global container fleet capacity; S&amp;P Global estimated 6&ndash;7%; Alphaliner calculated in 2024 that Asia-Europe services were short by about 9.6% of the slots (roughly 509,400 TEU) needed to sustain weekly sailings at the longer transit time. None of these figures required a single new vessel delivery &mdash; they reflect existing ships completing fewer round trips per year.</p>
+      <p>That mechanism now runs in reverse. Alphaliner reported that 5.50 million of 8.70 million TEU deployed on the Asia-Europe trade operated via the Red Sea/Suez route between September 15 and October 15, 2026 &mdash; about 63% of capacity. The Suez Canal Authority logged 1,490 vessel transits in October, its highest monthly count since the crisis began in October 2023; Lloyd's List Intelligence's independently tallied count (1,338 transits, +63% year-on-year, still roughly 34% below pre-crisis levels) confirms the direction even where the exact figure differs. Evergreen, the last major Ocean Alliance carrier still avoiding Suez, resumed transits on November 8. Shortened round trips release vessel-days back into the market with no new ship entering service, compounding an orderbook that Lloyd's List separately describes as already at a post-2009 high &mdash; which is why Drewry, DHL and others are flagging a 2027 overcapacity risk even as spot rates on some lanes remain elevated for now. Forecasts disagree on magnitude and timing; the direction of the mechanism is the confirmed part.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Ocean freight is the invisible line item behind every GPU, battery pack and server rack shipped from Asia &mdash; and what's about to move that line item isn't a new trade war, it's simple fleet math finally unwinding.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A Suez-driven swing in effective container capacity, independent of any newbuild order, is a leading indicator for Asia-origin logistics costs on everything from AI servers to batteries &mdash; worth tracking separately from the tariff and export-control headlines that usually dominate this space.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.egypttoday.com/Article/1/150437/Suez-Canal-records-highest-monthly-vessel-traffic-since-Red-Sea" target="_blank" rel="noopener">Egypt Today &mdash; "Suez Canal records highest monthly vessel traffic since Red Sea crisis" (Suez Canal Authority, October 2026 data)</a></li>
+    <li><a href="https://english.ahram.org.eg/News/582017.aspx" target="_blank" rel="noopener">Ahram Online &mdash; "Evergreen returns to Suez Canal after nearly three-year suspension"</a></li>
+    <li><a href="https://shipandbunker.com/news/emea/932812-container-lines-shift-63-of-far-east-europe-capacity-back-to-suez-canal-alphaliner" target="_blank" rel="noopener">Ship &amp; Bunker &mdash; "Container Lines Shift 63% of Far East-Europe Capacity Back to Suez Canal: Alphaliner"</a></li>
+    <li><a href="https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---12-november-2026" target="_blank" rel="noopener">Lloyd's List Intelligence &mdash; "Red Sea Brief &mdash; 12 November 2026"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var WEEKS_SUEZ = 9;
+    var WEEKS_CAPE = 12;
+    var MAX_SHIPS = WEEKS_CAPE;
+    var SEC_PER_WEEK = 0.65; // animation seconds representing one week of real time
+    var EASE = 0.10;
+
+    var canvas = document.getElementById('lp-canvas');
+    var ctx = canvas.getContext('2d');
+    var routeEl = document.getElementById('lp-route');
+    var weeksEl = document.getElementById('lp-weeks');
+    var shipsEl = document.getElementById('lp-ships');
+    var arrivalsEl = document.getElementById('lp-arrivals');
+    var flashEl = document.getElementById('lp-flash');
+    var btnSuez = document.getElementById('lp-btn-suez');
+    var btnCape = document.getElementById('lp-btn-cape');
+    var runBtn = document.getElementById('lp-run');
+    var resetBtn = document.getElementById('lp-reset');
+
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var route = 'suez';
+    var N = WEEKS_SUEZ;
+    var opacity = new Array(MAX_SHIPS);
+    for (var i = 0; i < MAX_SHIPS; i++) opacity[i] = i < N ? 1 : 0;
+    var rotOffset = 0;
+    var arrivals = 0;
+    var timeSinceArrival = 0;
+    var running = false;
+    var rafId = null;
+    var lastTs = null;
+    var flashTimer = null;
+
+    function hexToRgb(hex) {
+      hex = hex.replace('#', '').trim();
+      var n = parseInt(hex, 16);
+      return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 };
+    }
+    function getColors() {
+      var cs = getComputedStyle(document.documentElement);
+      return {
+        ship: hexToRgb((cs.getPropertyValue('--accent-a').trim() || '#c1571c')),
+        track: cs.getPropertyValue('--border').trim() || '#dde3ea',
+        dock: cs.getPropertyValue('--accent-b').trim() || '#1f6f93',
+        ink: cs.getPropertyValue('--ink').trim() || '#131820'
+      };
+    }
+    var colors = getColors();
+    document.addEventListener('ss-theme-changed', function () { colors = getColors(); draw(); });
+
+    function periodSec() { return (route === 'suez' ? WEEKS_SUEZ : WEEKS_CAPE) * SEC_PER_WEEK; }
+    function omega() { return (2 * Math.PI) / periodSec(); }
+
+    function draw() {
+      var w = canvas.width, h = canvas.height;
+      var cx = w / 2, cy = h / 2, R = w * 0.36;
+      ctx.clearRect(0, 0, w, h);
+
+      // track
+      ctx.beginPath();
+      ctx.arc(cx, cy, R, 0, Math.PI * 2);
+      ctx.strokeStyle = colors.track;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // dock marker (top)
+      var dockAngle = -Math.PI / 2;
+      var dx = cx + R * Math.cos(dockAngle), dy = cy + R * Math.sin(dockAngle);
+      ctx.beginPath();
+      ctx.arc(dx, dy, 7, 0, Math.PI * 2);
+      ctx.fillStyle = colors.dock;
+      ctx.fill();
+      ctx.fillStyle = colors.ink;
+      ctx.font = '10px ui-monospace, monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText('DOCK', cx, cy - R - 12);
+
+      // ships
+      for (var i = 0; i < MAX_SHIPS; i++) {
+        var op = opacity[i];
+        if (op <= 0.02) continue;
+        var angle = rotOffset + i * (2 * Math.PI / N) - Math.PI / 2;
+        var sx = cx + R * Math.cos(angle), sy = cy + R * Math.sin(angle);
+        ctx.beginPath();
+        ctx.arc(sx, sy, 7, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(' + colors.ship.r + ',' + colors.ship.g + ',' + colors.ship.b + ',' + op + ')';
+        ctx.fill();
+      }
+    }
+
+    function updateReadouts() {
+      routeEl.textContent = route === 'suez' ? 'Via Suez' : 'Via Cape';
+      weeksEl.textContent = (route === 'suez' ? WEEKS_SUEZ : WEEKS_CAPE) + ' weeks';
+      shipsEl.textContent = String(N);
+      arrivalsEl.textContent = String(arrivals);
+    }
+
+    function flash(msg) {
+      flashEl.textContent = msg;
+      if (flashTimer) clearTimeout(flashTimer);
+      flashTimer = setTimeout(function () { flashEl.textContent = ''; }, 2600);
+    }
+
+    function setRoute(next, animate) {
+      if (route === next) return;
+      var prevN = N;
+      route = next;
+      N = route === 'suez' ? WEEKS_SUEZ : WEEKS_CAPE;
+      for (var i = 0; i < MAX_SHIPS; i++) {
+        if (!animate) opacity[i] = i < N ? 1 : 0;
+      }
+      btnSuez.setAttribute('aria-pressed', String(route === 'suez'));
+      btnCape.setAttribute('aria-pressed', String(route === 'cape'));
+      var diff = N - prevN;
+      if (diff > 0) flash('+' + diff + ' ships pulled into this loop — the detour tying up capacity.');
+      else if (diff < 0) flash((-diff) + ' ships freed from this loop — that capacity returns to the market.');
+      updateReadouts();
+      if (!animate) draw();
+    }
+
+    function stepOpacityTowardTarget() {
+      var moving = false;
+      for (var i = 0; i < MAX_SHIPS; i++) {
+        var target = i < N ? 1 : 0;
+        var d = target - opacity[i];
+        if (Math.abs(d) > 0.01) { opacity[i] += d * EASE; moving = true; }
+        else opacity[i] = target;
+      }
+      return moving;
+    }
+
+    function frame(ts) {
+      if (lastTs === null) lastTs = ts;
+      var dt = Math.min(0.05, (ts - lastTs) / 1000);
+      lastTs = ts;
+      rotOffset += omega() * dt;
+      stepOpacityTowardTarget();
+      timeSinceArrival += dt;
+      if (timeSinceArrival >= SEC_PER_WEEK) {
+        timeSinceArrival -= SEC_PER_WEEK;
+        arrivals++;
+        arrivalsEl.textContent = String(arrivals);
+      }
+      draw();
+      if (running) rafId = requestAnimationFrame(frame);
+    }
+
+    function start() {
+      if (running) return;
+      running = true;
+      lastTs = null;
+      runBtn.textContent = '⏸ Pause';
+      rafId = requestAnimationFrame(frame);
+    }
+    function stop() {
+      running = false;
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = null;
+      runBtn.textContent = '▶ Run';
+    }
+    function reset() {
+      stop();
+      route = 'suez';
+      N = WEEKS_SUEZ;
+      for (var i = 0; i < MAX_SHIPS; i++) opacity[i] = i < N ? 1 : 0;
+      rotOffset = 0;
+      arrivals = 0;
+      timeSinceArrival = 0;
+      btnSuez.setAttribute('aria-pressed', 'true');
+      btnCape.setAttribute('aria-pressed', 'false');
+      flashEl.textContent = '';
+      updateReadouts();
+      draw();
+    }
+
+    // step mode for reduced motion: one click = one simulated week
+    function stepOneWeek() {
+      arrivals++;
+      arrivalsEl.textContent = String(arrivals);
+      rotOffset += omega() * SEC_PER_WEEK;
+      for (var i = 0; i < MAX_SHIPS; i++) opacity[i] = i < N ? 1 : 0;
+      draw();
+    }
+
+    btnSuez.addEventListener('click', function () { setRoute('suez', !reduced); });
+    btnCape.addEventListener('click', function () { setRoute('cape', !reduced); });
+    resetBtn.addEventListener('click', reset);
+
+    if (reduced) {
+      runBtn.textContent = '▶ Advance 1 week';
+      runBtn.addEventListener('click', stepOneWeek);
+    } else {
+      runBtn.addEventListener('click', function () { if (running) stop(); else start(); });
+    }
+
+    updateReadouts();
+    draw();
+  })();
+</script>
+</body>
+</html>
