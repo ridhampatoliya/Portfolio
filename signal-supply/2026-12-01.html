@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-01","category":"LITHIUM EXTRACTION","headline":"A Single Arkansas Rock Layer May Hold Nine Times the Lithium the World Needs by 2030. Exxon and Chevron Just Bet Oil-Drilling Know-How Can Pull It Out in Days, Not Years","summary":"China's lithium prices hit a one-year low in mid-November while CATL's flagship mine sits in regulatory limbo. Exxon and Chevron are meanwhile betting direct lithium extraction can pull lithium from Arkansas brine in days instead of the 12-18 months evaporation ponds take.","whyItMatters":"Lithium is the one major battery mineral China doesn't dominate the processing of, and direct extraction is the technology that could let US oil majors, not Andean salt flats or Chinese refiners, set its marginal cost for the next decade of EVs and grid batteries."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Arkansas's Ancient Seawater vs. the Lithium Pond</title>
+<meta name="description" content="A 2024 USGS study put 5.1 to 19 million metric tons of lithium in Arkansas's Smackover brine formation &mdash; enough, at the low end, to cover projected 2030 global EV demand ninefold. Exxon and Chevron are now betting direct lithium extraction can pull it out in days instead of the 12-18 months evaporation ponds take, just as China's CATL keeps its own flagship mine stuck in limbo." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #9c4221;
+    --accent-a-tint: #f3ddd1;
+    --accent-b: #1d7a6f;
+    --accent-b-tint: #d9eeea;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e08a5e;
+      --accent-a-tint: #33211a;
+      --accent-b: #4fc2b0;
+      --accent-b-tint: #11302b;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e08a5e;
+    --accent-a-tint: #33211a;
+    --accent-b: #4fc2b0;
+    --accent-b-tint: #11302b;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #9c4221;
+    --accent-a-tint: #f3ddd1;
+    --accent-b: #1d7a6f;
+    --accent-b-tint: #d9eeea;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  /* --- signature visual: the lithium-clock race --- */
+  .cc-header { margin-bottom: 4px; }
+  .cc-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .cc-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .lp-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .lx-svg-wrap svg { width: 100%; height: auto; display: block; }
+  .lx-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .lx-track { fill: var(--border); }
+  .lx-fill-a { fill: var(--accent-a); }
+  .lx-fill-b { fill: var(--accent-b); }
+
+  .lp-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .lp-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .lp-stat-label { display: block; font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 3px; }
+  .lp-stat-value { font-size: 18px; font-weight: 800; }
+  .lp-flash {
+    grid-column: 1 / -1;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent-b);
+    min-height: 16px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+
+  .cc-controls {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .cc-btn {
+    border: 1px solid var(--accent-b);
+    background: transparent;
+    color: var(--accent-b);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 8px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .cc-btn.primary { background: var(--accent-b); color: #fff; border-color: var(--accent-b); }
+  .cc-step-count { font-size: 11px; color: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; margin-left: auto; }
+
+  @media (max-width: 480px) {
+    .cc-step-count { margin-left: 0; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 1, 2026</span>
+    <span class="category-chip">LITHIUM EXTRACTION</span>
+  </div>
+  <h1>A Single Arkansas Rock Layer May Hold Nine Times the Lithium the World Needs by 2030. Exxon and Chevron Just Bet Oil-Drilling Know-How Can Pull It Out in Days, Not Years.</h1>
+  <p class="lede">Most of the world's lithium still comes out of a pond, the slow way. Two oil majors just put real money on a faster one &mdash; underneath the same southern swamp they've been drilling for decades.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    This isn't really a shortage story. By one USGS estimate, a single brine formation under southern Arkansas could hold enough lithium, at the low end, to cover projected 2030 global EV demand ninefold. The reason it hasn't flooded the market is that the standard way to pull lithium from brine takes 12&ndash;18 months and thousands of acres of evaporation ponds. Direct lithium extraction swaps that for a continuous chemical loop measured in hours to days &mdash; which is exactly the bet Exxon and Chevron are making with Smackover brine, just as China's own largest lithium mine sits stuck in regulatory limbo.
+  </div>
+
+  <div class="card">
+    <div class="cc-header">
+      <h2 class="cc-title">Run the clock on two ways to pull lithium out of brine.</h2>
+      <p class="cc-caption mono">Simplified model, not a real plant's schedule: one evaporation-pond batch is modeled at 450 days (the commonly cited 12&ndash;18 months); one direct-lithium-extraction (DLE) sorbent cycle is modeled at 2 days &mdash; illustrative, standing in for the hours-to-a-few-days real sorbent loops typically take, not a spec for any actual site. Advance the clock and watch how many DLE cycles finish before the pond's first batch does.</p>
+    </div>
+
+    <div class="lp-wrap">
+      <div class="lx-svg-wrap">
+        <svg id="lx-svg" viewBox="0 0 600 120" role="img" aria-label="Two progress bars comparing a 450-day evaporation-pond cycle to a 2-day direct lithium extraction cycle">
+          <text x="10" y="18" class="lx-label">Evaporation ponds &mdash; one batch</text>
+          <rect x="10" y="26" width="580" height="18" rx="9" class="lx-track"></rect>
+          <rect id="lx-pond-fill" x="10" y="26" width="0" height="18" rx="9" class="lx-fill-a"></rect>
+          <text x="10" y="76" class="lx-label">Direct lithium extraction &mdash; current cycle</text>
+          <rect x="10" y="84" width="580" height="18" rx="9" class="lx-track"></rect>
+          <rect id="lx-dle-fill" x="10" y="84" width="0" height="18" rx="9" class="lx-fill-b"></rect>
+        </svg>
+      </div>
+
+      <div class="lp-stats" style="margin-top:14px;">
+        <div class="lp-stat">
+          <span class="lp-stat-label">SIMULATED DAY</span>
+          <span class="lp-stat-value tabular" id="lx-day">0 / 450</span>
+        </div>
+        <div class="lp-stat">
+          <span class="lp-stat-label">POND BATCH PROGRESS</span>
+          <span class="lp-stat-value tabular" id="lx-pond-pct">0%</span>
+        </div>
+        <div class="lp-stat">
+          <span class="lp-stat-label">DLE CYCLES COMPLETE</span>
+          <span class="lp-stat-value tabular" id="lx-dle-count">0</span>
+        </div>
+        <div class="lp-stat">
+          <span class="lp-stat-label">LAND FOOTPRINT (TYPICAL)</span>
+          <span class="lp-stat-value" style="font-size:12.5px; font-weight:700;">Ponds: 1,000s of acres &middot; DLE: a few dozen</span>
+        </div>
+        <div class="lp-flash mono" id="lx-flash" aria-live="polite"></div>
+      </div>
+
+      <div class="cc-controls">
+        <button type="button" class="cc-btn primary" id="lx-run">&#9654; Run</button>
+        <button type="button" class="cc-btn" id="lx-step">+15 Days</button>
+        <button type="button" class="cc-btn" id="lx-reset">&#8634; Reset</button>
+        <span class="cc-step-count mono" id="lx-count">Day 0 of 450</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Making lithium the old-fashioned way looks a lot like making salt from seawater: pump up brine (salty underground water), spread it across a shallow pond, and let the sun do the work. Most of the world's lithium &mdash; the metal in every EV, laptop and phone battery &mdash; still comes from ponds like this in Chile, Argentina and Bolivia. It works, but it's slow: 12 to 18 months per batch, across ponds that can stretch for thousands of acres and show up in satellite photos.</p>
+      <p>There's a faster way, and it's why America's two biggest oil companies just got into the lithium business. Direct lithium extraction (DLE) skips the pond: brine gets pumped through a material that selectively grabs lithium atoms and lets everything else pass through, so usable lithium comes out in hours to a few days instead of over a year, from a footprint closer to a parking lot than a sprawling farm. The leftover brine goes right back underground instead of evaporating away.</p>
+      <p>Why would an oil company care about any of this? Because the US Geological Survey thinks a single ancient layer of buried seawater under southern Arkansas &mdash; the Smackover Formation, the same rock oil drillers have tapped for decades to pull out bromine &mdash; holds somewhere between 5.1 and 19 million metric tons of lithium. Even the low end of that range, USGS says, could cover projected global 2030 EV demand roughly nine times over. Exxon and Chevron already know how to drill into Smackover brine; they're now betting DLE chemistry on top of that know-how can turn it into a lithium business &mdash; just as China's CATL keeps its own flagship mine stuck in limbo and lithium prices swing on every rumor about whether it'll reopen.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Conventional continental-brine lithium production (Salar de Atacama, Salar de Uyuni, Hombre Muerto) runs on solar evaporation: brine is pumped through a cascade of ponds over roughly 12&ndash;18 months, progressively concentrating lithium chloride as water evaporates and unwanted salts (sodium, potassium, magnesium, boron) precipitate out, before the concentrate is trucked to a plant for conversion to lithium carbonate or hydroxide. The process is capital-light but land- and time-intensive, and recovery is often well under 50% because lithium co-precipitates with the unwanted salts.</p>
+      <p>Direct lithium extraction (DLE) replaces the evaporation step with a selective separation unit &mdash; most commonly a solid sorbent (lithium-aluminum layered double hydroxide chlorides, or lithium titanium/manganese oxides) that binds Li&#8314; ions from brine on contact, typically releasing a proton in exchange; a wash-and-elution step then strips lithium back off the sorbent into a concentrated solution, after which ion-exchange polishing and membrane steps (nanofiltration, reverse osmosis) remove residual calcium and magnesium before conventional conversion. Depleted brine is reinjected rather than evaporated away. A sorbent loop can run in hours to a few days with a far smaller physical footprint than an equivalent pond system; the tradeoff is higher upfront capital per unit of capacity and sorbent degradation under repeated acid exposure, so operating costs land close to pond economics rather than dramatically below them.</p>
+      <p>That tradeoff is now colliding with a domestic resource estimate. A 2024 USGS/Arkansas Department of Energy and Environment machine-learning study put the in-place lithium resource in the Smackover Formation's brines at 5.1 to 19 million metric tons &mdash; an in-place figure, not a recoverable reserve, but one USGS says could exceed projected 2030 global EV lithium demand roughly ninefold even at the low end. ExxonMobil (via a Tetra Technologies-operated acreage deal plus roughly 120,000 acres held independently) and Chevron have both committed to DLE-based Smackover projects; Standard Lithium, Exxon's partner on the South West Arkansas project, is expected to reach a final investment decision by the end of 2026. Meanwhile, Chinese lithium carbonate prices slumped to a one-year low in mid-November 2026 as CATL's Jianxiawo mine &mdash; suspended since August 2025 in a permit dispute &mdash; stays caught between conflicting restart rumors, a reminder that the demand side of this market is still finding its footing too.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Lithium is the one major battery mineral China doesn't dominate the processing of &mdash; and this new extraction technology is what could let American oil companies, not Andean salt flats or Chinese refiners, end up setting its price for the next decade of EVs and grid batteries.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Lithium is the one major battery mineral China doesn't dominate the processing of, and DLE is the technology that could let US oil majors set its marginal cost for the next decade of EV and grid-storage batteries &mdash; worth tracking independently of the graphite, cobalt and rare-earth chokepoints that usually dominate this space.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.usgs.gov/news/national-news-release/unlocking-arkansas-hidden-treasure-usgs-uses-machine-learning-show-large" target="_blank" rel="noopener">USGS &mdash; "Unlocking Arkansas's Hidden Treasure: USGS Uses Machine Learning to Show Large Lithium Resource in Smackover Formation Brines"</a></li>
+    <li><a href="https://fortune.com/2026/11/07/geologic-freak-smackover-americas-lithium-dependence-china-big-oil/" target="_blank" rel="noopener">Fortune &mdash; "Geologic freak: how the Smackover could end America's lithium dependence on China &mdash; and why Big Oil wants in"</a></li>
+    <li><a href="https://tradingeconomics.com/commodity/lithium/news/601905" target="_blank" rel="noopener">Trading Economics &mdash; "Lithium Slumps to 1-Year Low"</a></li>
+    <li><a href="https://www.mining.com/web/catl-taps-outside-suppliers-for-lithium-ore-as-flagship-mine-stays-closed/" target="_blank" rel="noopener">Mining.com &mdash; "CATL taps outside suppliers for lithium ore as flagship mine stays closed"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var TOTAL_DAYS = 450;
+    var DLE_CYCLE_DAYS = 2;
+    var TRACK_W = 580;
+    var TICK_MS = 140;
+    var TICK_DAYS = 6;
+
+    var pondFill = document.getElementById('lx-pond-fill');
+    var dleFill = document.getElementById('lx-dle-fill');
+    var dayEl = document.getElementById('lx-day');
+    var pondPctEl = document.getElementById('lx-pond-pct');
+    var dleCountEl = document.getElementById('lx-dle-count');
+    var flashEl = document.getElementById('lx-flash');
+    var runBtn = document.getElementById('lx-run');
+    var stepBtn = document.getElementById('lx-step');
+    var resetBtn = document.getElementById('lx-reset');
+    var countEl = document.getElementById('lx-count');
+
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var day = reduced ? TOTAL_DAYS : 0;
+    var running = false;
+    var timer = null;
+    var flashTimer = null;
+
+    function flash(msg) {
+      flashEl.textContent = msg;
+      if (flashTimer) clearTimeout(flashTimer);
+      flashTimer = setTimeout(function () { flashEl.textContent = ''; }, 4200);
+    }
+
+    function render() {
+      var pondPct = Math.min(1, day / TOTAL_DAYS);
+      var dleCycles = Math.floor(day / DLE_CYCLE_DAYS);
+      var dlePartial = (day % DLE_CYCLE_DAYS) / DLE_CYCLE_DAYS;
+
+      pondFill.setAttribute('width', String(pondPct * TRACK_W));
+      dleFill.setAttribute('width', String((day >= TOTAL_DAYS ? 1 : dlePartial) * TRACK_W));
+
+      dayEl.textContent = day + ' / ' + TOTAL_DAYS;
+      pondPctEl.textContent = Math.round(pondPct * 100) + '%';
+      dleCountEl.textContent = String(dleCycles);
+      countEl.textContent = 'Day ' + day + ' of ' + TOTAL_DAYS;
+    }
+
+    function stop() {
+      running = false;
+      if (timer) clearInterval(timer);
+      timer = null;
+      runBtn.textContent = '▶ Run';
+    }
+
+    function setDay(d, announce) {
+      var prevDone = Math.floor(day / DLE_CYCLE_DAYS);
+      day = Math.max(0, Math.min(TOTAL_DAYS, d));
+      render();
+      if (announce && day >= TOTAL_DAYS) {
+        stop();
+        flash('Pond’s first batch is finally ready — DLE has already finished ' + Math.floor(TOTAL_DAYS / DLE_CYCLE_DAYS) + ' cycles in that same stretch of time.');
+      }
+    }
+
+    function tick() {
+      if (day >= TOTAL_DAYS) { stop(); return; }
+      setDay(day + TICK_DAYS, true);
+    }
+
+    function start() {
+      if (running || day >= TOTAL_DAYS) return;
+      running = true;
+      runBtn.textContent = '⏸ Pause';
+      timer = setInterval(tick, TICK_MS);
+    }
+
+    runBtn.addEventListener('click', function () {
+      if (running) stop(); else start();
+    });
+    stepBtn.addEventListener('click', function () {
+      stop();
+      setDay(day + 15, true);
+    });
+    resetBtn.addEventListener('click', function () {
+      stop();
+      flashEl.textContent = '';
+      setDay(reduced ? TOTAL_DAYS : 0, false);
+    });
+
+    if (reduced) {
+      flash('Reduced-motion view: showing the finished state — 450 simulated days in, the pond has one batch; DLE has completed ' + Math.floor(TOTAL_DAYS / DLE_CYCLE_DAYS) + '. Use the buttons to step through it manually.');
+    }
+
+    render();
+  })();
+</script>
+</body>
+</html>
