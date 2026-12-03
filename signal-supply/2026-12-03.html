@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-03","category":"GEOPOLITICS","headline":"Ten Countries Just Signed a Declaration to Protect the AI Supply Chain. The One That Fabricates Most of the World's Advanced Chips Isn't One of Them","summary":"On Nov. 15 the US and nine allies signed the non-binding San Francisco Declaration, pledging to coordinate on the minerals, tools and energy behind AI hardware. Taiwan, home to TSMC, wasn't a signer — it endorsed similar principles separately in January.","whyItMatters":"It's the clearest sign yet the US is building a formal coalition around AI hardware security — with a Taiwan-shaped gap in the middle of it."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; A Pact With a Taiwan-Shaped Gap</title>
+<meta name="description" content="On November 15, the US and nine allies signed the non-binding San Francisco Declaration to coordinate on the minerals, chipmaking tools and energy behind AI hardware. Taiwan, home to TSMC and most of the world's advanced chip fabrication, wasn't one of the ten signers." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #a8711f;
+    --accent-a-tint: #f3e6cd;
+    --accent-b: #1f7a6c;
+    --accent-b-tint: #d9ece8;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e0b05e;
+      --accent-a-tint: #352a16;
+      --accent-b: #5fcab9;
+      --accent-b-tint: #122722;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e0b05e;
+    --accent-a-tint: #352a16;
+    --accent-b: #5fcab9;
+    --accent-b-tint: #122722;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #a8711f;
+    --accent-a-tint: #f3e6cd;
+    --accent-b: #1f7a6c;
+    --accent-b-tint: #d9ece8;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  /* --- signature visual: the coalition node-graph --- */
+  .cc-header { margin-bottom: 4px; }
+  .cc-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .cc-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .ng-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .ng-svg-wrap svg { width: 100%; height: auto; display: block; }
+  .ng-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .ng-hub-ring { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+  .ng-hub-text { font-size: 10.5px; font-weight: 800; fill: var(--ink); text-anchor: middle; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.02em; }
+  .ng-spoke { stroke: var(--accent-a); stroke-width: 1.5; opacity: 0.35; }
+  .ng-spoke.active { stroke-width: 3; opacity: 1; }
+  .ng-spoke-tw { stroke: var(--accent-b); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.55; }
+  .ng-spoke-tw.active { stroke-width: 3; opacity: 1; }
+  .ng-node circle { fill: var(--surface); stroke: var(--accent-a); stroke-width: 2; cursor: pointer; }
+  .ng-node.active circle { stroke-width: 3; fill: var(--accent-a-tint); }
+  .ng-node-tw circle { fill: var(--accent-b-tint); stroke: var(--accent-b); stroke-width: 2; stroke-dasharray: 5 4; cursor: pointer; }
+  .ng-node-tw.active circle { stroke-width: 3; }
+  .ng-flag { font-size: 20px; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+  .ng-code { font-size: 9.5px; text-anchor: middle; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.04em; pointer-events: none; }
+
+  .ng-info {
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 70px;
+  }
+  .ng-info .tag {
+    display: inline-block;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .ng-info .tag.signed { color: var(--accent-a); background: var(--accent-a-tint); }
+  .ng-info .tag.nonsigner { color: var(--accent-b); background: var(--accent-b-tint); }
+  .ng-info .role { font-weight: 700; margin: 2px 0 4px; }
+
+  .ng-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .ng-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .ng-stat-label { display: block; font-size: 9px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .ng-stat-value { font-size: 17px; font-weight: 800; }
+
+  .cc-controls {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .cc-btn {
+    border: 1px solid var(--accent-b);
+    background: transparent;
+    color: var(--accent-b);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .cc-btn.primary { background: var(--accent-b); color: #fff; border-color: var(--accent-b); }
+  .cc-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+  .cc-step-count { font-size: 11px; color: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; margin-left: auto; }
+
+  @media (max-width: 480px) {
+    .ng-stats { grid-template-columns: 1fr 1fr; }
+    .cc-step-count { margin-left: 0; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 3, 2026</span>
+    <span class="category-chip">GEOPOLITICS</span>
+  </div>
+  <h1>Ten Countries Just Signed a Declaration to Protect the AI Supply Chain. The One That Fabricates Most of the World's Advanced Chips Isn't One of Them.</h1>
+  <p class="lede">On November 15, the US and nine allies put their names on a new pact about who gets to coordinate on the minerals, machines and power behind AI chips. Taiwan, where those chips are actually made, signed something else entirely.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    The San Francisco Declaration, signed in San Francisco on November 15 by the US, Australia, India, Israel, Japan, South Korea, Qatar, Singapore, the UAE and the UK, is a non-binding political statement &mdash; not a treaty, not a trade deal, not a new export-control rule. It sets up five working groups that Under Secretary of State Jacob Helberg said should turn shared principles into concrete commitments over roughly six months. Taiwan, home to TSMC and the large majority of the world's most advanced logic-chip fabrication, isn't one of the ten signers; it separately endorsed similar principles in a January 2026 bilateral statement with the US instead. More governments, reportedly including some in Europe, are expected to join in the coming weeks &mdash; unconfirmed as of this writing.
+  </div>
+
+  <div class="card">
+    <div class="cc-header">
+      <h2 class="cc-title">Click a country (or step through) to see what it actually brings to the coalition.</h2>
+      <p class="cc-caption mono">Each spoke is one of the ten signers, arranged for legibility (not geography). Taiwan sits outside the ring, on a dashed line, to show its separate "non-signatory participant" status. Roles are simplified to one line each.</p>
+    </div>
+
+    <div class="ng-wrap">
+      <div class="ng-svg-wrap">
+        <svg id="ng-svg" viewBox="0 0 600 440" role="img" aria-label="Node graph of the ten San Francisco Declaration signatories arranged around a central AI supply chain hub, with Taiwan shown outside the ring as a non-signatory participant">
+          <g id="ng-spokes"></g>
+          <circle class="ng-hub-ring" cx="300" cy="185" r="46"></circle>
+          <text class="ng-hub-text" x="300" y="181">AI HARDWARE</text>
+          <text class="ng-hub-text" x="300" y="195">SUPPLY CHAIN</text>
+          <g id="ng-nodes"></g>
+        </svg>
+      </div>
+
+      <div class="ng-info" id="ng-info">
+        <span class="tag signed" id="ng-tag">SIGNED</span>
+        <div class="role" id="ng-role">United States &mdash; Design, Models &amp; Capital</div>
+        <div id="ng-fact">Home to Nvidia, the hyperscalers and the export-control pen &mdash; the country writing most of the rules this declaration reinforces.</div>
+      </div>
+
+      <div class="ng-stats">
+        <div class="ng-stat">
+          <span class="ng-stat-label">SIGNATORIES</span>
+          <span class="ng-stat-value tabular">10</span>
+        </div>
+        <div class="ng-stat">
+          <span class="ng-stat-label">WORKING GROUPS</span>
+          <span class="ng-stat-value tabular">5</span>
+        </div>
+        <div class="ng-stat">
+          <span class="ng-stat-label">DAYS SINCE SIGNING</span>
+          <span class="ng-stat-value tabular" id="ng-days">&mdash;</span>
+        </div>
+      </div>
+
+      <div class="cc-controls">
+        <button type="button" class="cc-btn" id="ng-prev">&#9664; Prev</button>
+        <button type="button" class="cc-btn primary" id="ng-play">&#9654; Play</button>
+        <button type="button" class="cc-btn" id="ng-next">Next &#9654;</button>
+        <button type="button" class="cc-btn" id="ng-reset">&#8634; Reset</button>
+        <span class="cc-step-count mono" id="ng-count">Node 1 of 11</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>On November 15, ten countries &mdash; the US, Australia, India, Israel, Japan, South Korea, Qatar, Singapore, the UAE and the UK &mdash; stood up in San Francisco and signed something called the "San Francisco Declaration." Strip away the diplomatic phrasing and it says: we're worried about who controls the stuff AI is built from &mdash; the chips, the minerals, the chipmaking equipment, the power &mdash; and we're going to start coordinating so no single rival can quietly choke off the supply.</p>
+      <p>Think of it like ten neighbors starting a group chat about their shared well, right after watching one household try to buy the land underneath it. Each signer brings something real to the table: Japan and South Korea bring chipmaking equipment and memory chips; Australia brings lithium and rare-earth ore; Qatar brings natural gas and helium, used to power data centers and cool chip-fab tools; the UAE brings billions of dollars in AI data-center investment; the UK brings chip-design IP through Arm; Singapore brings the ports and testing facilities everything passes through.</p>
+      <p>Here's the twist: Taiwan &mdash; home to TSMC, the company that fabricates the large majority of the world's most advanced chips &mdash; isn't one of the ten signers. It endorsed similar ideas in a separate agreement back in January, but it stayed out of this particular room. That's a bit like ten people signing a pact to protect a factory's power, water and shipping lanes, while the company that actually owns the factory signs a different, looser piece of paper instead.</p>
+      <p>The declaration also doesn't bind anyone to anything yet &mdash; no new tariffs, no specific export bans, not even China named outright. It just starts five working groups that are supposed to produce real commitments over the next six months. Translation: the coalition exists on paper. Whether it exists in practice is still being written.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>On November 15, 2026, the US and nine partners &mdash; Australia, India, Israel, Japan, South Korea, Qatar, Singapore, the UAE and the UK &mdash; signed the "San Francisco Declaration on the Secure Foundations of Enduring Prosperity" at a Pax Silica Founders Retreat convened by Under Secretary of State for Economic Affairs Jacob Helberg. It's the latest instrument under Pax Silica, the multilateral framework the State Department launched in December 2025 to coordinate supply-chain security across the full compute stack: critical-mineral extraction and refining, semiconductor fabrication and packaging, power generation and AI infrastructure.</p>
+      <p>Structurally, the declaration is non-binding &mdash; a political statement, not a treaty, trade agreement or sanctions instrument. It establishes five working groups tasked with turning shared principles into concrete commitments &mdash; the kinds of things that would actually bite, like joint stockpiling targets, coordinated export-control lists or co-investment vehicles &mdash; over roughly the next two quarters, per Helberg's own framing. Notably, reporting indicates the text avoids naming China directly, instead framing the effort around protecting an expansive, not yet item-by-item category of "sensitive technologies": tools, materials, software and know-how spanning the AI hardware stack.</p>
+      <p>The composition is itself the story. Signatories split roughly into upstream input providers (Australia: lithium/rare-earth ore; Qatar: LNG and helium extraction), midstream equipment and materials suppliers (Japan: lithography-adjacent tools and ultra-pure process chemicals; South Korea: DRAM/HBM), downstream integrators and capital (UAE, Singapore) and IP/design hubs (the UK's Arm; Israel's fabless design centers). Taiwan &mdash; which fabricates the large majority of sub-10nm logic wafers, largely via TSMC &mdash; is a non-signatory; it separately endorsed Pax Silica's principles in a January 27, 2026 bilateral US-Taiwan statement rather than joining this declaration, a distinction that carries real diplomatic weight given Beijing's sensitivity to multilateral framings of Taiwan's status. Additional signatories, potentially including EU member states, have been reported as likely to follow in subsequent weeks, though this remains unconfirmed.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> It's the clearest sign yet that the US is building a formal club around AI hardware security &mdash; but the club currently has a Taiwan-shaped gap in the middle of it.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A non-binding declaration costs nothing to sign and nothing to ignore; the real test is whether the five working groups produce enforceable mechanisms (stockpiles, joint licensing, co-investment) before the next supply shock arrives &mdash; and whether Taiwan's chokepoint status ever gets folded into a binding framework rather than a parallel bilateral one.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.industry.gov.au/publications/san-francisco-declaration-secure-foundations-enduring-prosperity-signed-countries-attending-pax-silica-summit-15-november-2026" target="_blank" rel="noopener">Australian Government, Department of Industry &mdash; "San Francisco Declaration on the Secure Foundations of Enduring Prosperity: signed countries attending Pax Silica Summit, 15 November 2026"</a></li>
+    <li><a href="https://www.state.gov/releases/office-of-the-spokesperson/2025/12/pax-silica-initiative" target="_blank" rel="noopener">U.S. Department of State &mdash; "Pax Silica Initiative"</a></li>
+    <li><a href="https://www.koreajoongangdaily.com/korea/seoul-joins-usled-ai-pact-as-washington-rallies-allies-before-trumpxi-talks/12974938" target="_blank" rel="noopener">Korea JoongAng Daily &mdash; "Seoul joins U.S.-led AI pact as Washington rallies allies before Trump-Xi talks"</a></li>
+    <li><a href="https://stimson.org/2026/all-in-on-ai-how-the-united-states-and-taiwan-are-deepening-their-chip-partnership/" target="_blank" rel="noopener">Stimson Center &mdash; "All-In on AI: How the United States and Taiwan Are Deepening Their Chip Partnership"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var NODES = [
+      { code: 'US', flag: '🇺🇸', name: 'United States', role: 'Design, Models &amp; Capital', fact: "Home to Nvidia, the hyperscalers and the export-control pen — the country writing most of the rules this declaration reinforces.", signed: true },
+      { code: 'UK', flag: '🇬🇧', name: 'United Kingdom', role: 'Chip Architecture', fact: 'Arm, headquartered in Cambridge, licenses the instruction-set architecture inside the vast majority of the world’s mobile and a growing share of AI-accelerator chips.', signed: true },
+      { code: 'IL', flag: '🇮🇱', name: 'Israel', role: 'Chip Design', fact: 'Hosts major R&amp;D and design centers for Intel, Nvidia and Mobileye — Israeli-designed IP sits inside chips with no "Made in Israel" label on the package.', signed: true },
+      { code: 'QA', flag: '🇶🇦', name: 'Qatar', role: 'Energy &amp; Cooling Gases', fact: 'One of the world’s largest helium exporters — a critical coolant for chip-fab tools — plus LNG capacity feeding Gulf AI data centers.', signed: true },
+      { code: 'AE', flag: '🇦🇪', name: 'UAE', role: 'Capital &amp; Data Centers', fact: 'UAE-backed funds like G42 have committed tens of billions of dollars to US-aligned AI data-center buildouts.', signed: true },
+      { code: 'SG', flag: '🇸🇬', name: 'Singapore', role: 'Trade &amp; Testing Hub', fact: 'A top transshipment and chip-testing/packaging hub — and, by its own regulators’ admission, a waypoint smuggled Nvidia chips have reportedly passed through en route to China.', signed: true },
+      { code: 'IN', flag: '🇮🇳', name: 'India', role: 'Workforce &amp; Assembly', fact: 'Building its first advanced packaging and assembly plants under a multibillion-dollar state incentive program, still years from matching East Asian fabs.', signed: true },
+      { code: 'AU', flag: '🇦🇺', name: 'Australia', role: 'Minerals', fact: 'A top global producer of lithium and rare-earth ore — though it still ships most of it overseas, often to China, for refining.', signed: true },
+      { code: 'JP', flag: '🇯🇵', name: 'Japan', role: 'Tools &amp; Materials', fact: 'Tokyo Electron, Shin-Etsu and peers supply chipmaking tools and ultra-pure chemicals no fab currently can do without.', signed: true },
+      { code: 'KR', flag: '🇰🇷', name: 'South Korea', role: 'Memory', fact: 'Samsung and SK hynix together produce the large majority of the world’s HBM, the stacked memory every AI accelerator depends on.', signed: true },
+      { code: 'TW', flag: '🇹🇼', name: 'Taiwan', role: 'Fabrication (non-signatory)', fact: 'TSMC alone is estimated to fabricate the large majority of the world’s most advanced logic chips. Taiwan endorsed Pax Silica’s principles in a separate January 2026 US-Taiwan statement — but isn’t one of this declaration’s ten signers.', signed: false }
+    ];
+
+    var CX = 300, CY = 185, RING_R = 150, TW_R = 205, NODE_R = 22;
+    var N = NODES.length; // 11, last is Taiwan
+
+    function svgNS(tag) { return document.createElementNS('http://www.w3.org/2000/svg', tag); }
+
+    var spokesG = document.getElementById('ng-spokes');
+    var nodesG = document.getElementById('ng-nodes');
+    var positions = [];
+
+    for (var i = 0; i < N; i++) {
+      var isTw = (i === N - 1);
+      var thetaDeg = isTw ? 180 : (210 + i * (300 / 9));
+      var r = isTw ? TW_R : RING_R;
+      var theta = thetaDeg * Math.PI / 180;
+      var x = CX + r * Math.sin(theta);
+      var y = CY - r * Math.cos(theta);
+      positions.push({ x: x, y: y });
+
+      var spoke = svgNS('line');
+      spoke.setAttribute('x1', CX); spoke.setAttribute('y1', CY);
+      spoke.setAttribute('x2', x); spoke.setAttribute('y2', y);
+      spoke.setAttribute('class', isTw ? 'ng-spoke-tw' : 'ng-spoke');
+      spoke.setAttribute('id', 'spoke-' + i);
+      spokesG.appendChild(spoke);
+
+      var g = svgNS('g');
+      g.setAttribute('class', isTw ? 'ng-node-tw' : 'ng-node');
+      g.setAttribute('id', 'node-' + i);
+      g.setAttribute('tabindex', '0');
+      g.setAttribute('role', 'button');
+      g.setAttribute('aria-label', NODES[i].name);
+
+      var c = svgNS('circle');
+      c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', NODE_R);
+      g.appendChild(c);
+
+      var flagText = svgNS('text');
+      flagText.setAttribute('x', x); flagText.setAttribute('y', y - 2);
+      flagText.setAttribute('class', 'ng-flag');
+      flagText.textContent = NODES[i].flag;
+      g.appendChild(flagText);
+
+      var codeText = svgNS('text');
+      codeText.setAttribute('x', x); codeText.setAttribute('y', y + NODE_R + 14);
+      codeText.setAttribute('class', 'ng-code');
+      codeText.textContent = NODES[i].code;
+      g.appendChild(codeText);
+
+      (function (idx) {
+        g.addEventListener('click', function () { stop(); goTo(idx); });
+        g.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); stop(); goTo(idx); }
+        });
+      })(i);
+
+      nodesG.appendChild(g);
+    }
+
+    var tagEl = document.getElementById('ng-tag');
+    var roleEl = document.getElementById('ng-role');
+    var factEl = document.getElementById('ng-fact');
+    var countEl = document.getElementById('ng-count');
+    var daysEl = document.getElementById('ng-days');
+    var prevBtn = document.getElementById('ng-prev');
+    var nextBtn = document.getElementById('ng-next');
+    var playBtn = document.getElementById('ng-play');
+    var resetBtn = document.getElementById('ng-reset');
+
+    try {
+      var signed = new Date('2026-11-15T00:00:00Z');
+      var now = new Date();
+      var diffDays = Math.max(0, Math.floor((now - signed) / 86400000));
+      daysEl.textContent = String(diffDays);
+    } catch (e) { daysEl.textContent = '19'; }
+
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var current = 0;
+    var running = false;
+    var timer = null;
+
+    function render() {
+      for (var i = 0; i < N; i++) {
+        document.getElementById('node-' + i).classList.toggle('active', i === current);
+        document.getElementById('spoke-' + i).classList.toggle('active', i === current);
+      }
+      var n = NODES[current];
+      tagEl.textContent = n.signed ? 'SIGNED' : 'NON-SIGNATORY';
+      tagEl.className = 'tag ' + (n.signed ? 'signed' : 'nonsigner');
+      roleEl.innerHTML = n.name + ' &mdash; ' + n.role;
+      factEl.innerHTML = n.fact;
+      countEl.textContent = 'Node ' + (current + 1) + ' of ' + N;
+      prevBtn.disabled = current === 0;
+      nextBtn.disabled = current === N - 1;
+    }
+
+    function goTo(i) {
+      current = Math.max(0, Math.min(N - 1, i));
+      render();
+      if (current === N - 1) stop();
+    }
+
+    function stop() {
+      running = false;
+      if (timer) clearInterval(timer);
+      timer = null;
+      playBtn.textContent = '▶ Play';
+    }
+
+    function start() {
+      if (running || current >= N - 1) return;
+      running = true;
+      playBtn.textContent = '⏸ Pause';
+      timer = setInterval(function () {
+        if (current >= N - 1) { stop(); return; }
+        goTo(current + 1);
+      }, 1100);
+    }
+
+    prevBtn.addEventListener('click', function () { stop(); goTo(current - 1); });
+    nextBtn.addEventListener('click', function () { stop(); goTo(current + 1); });
+    playBtn.addEventListener('click', function () { if (running) stop(); else start(); });
+    resetBtn.addEventListener('click', function () { stop(); goTo(0); });
+
+    goTo(reduced ? N - 1 : 0);
+  })();
+</script>
+</body>
+</html>
