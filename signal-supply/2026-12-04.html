@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-04","category":"UNDERSEA INFRASTRUCTURE","headline":"A Finnish Court Ruled an Oil Tanker's 100-Kilometer Anchor-Drag Met the Bar for Criminal Sabotage. It Dismissed the Case Anyway — the Cable Broke Outside Finland's 12-Mile Line","summary":"In Dec. 2024 the tanker Eagle S dragged its anchor ~100km across the Gulf of Finland, severing a power cable and four telecom lines. A Helsinki court found the crew's conduct met the bar for criminal sabotage, then dismissed the case — the cut happened in Finland's economic zone, not its territorial waters.","whyItMatters":"The physical layer of the global internet is protected by a legal line drawn in nautical miles, not by anything that actually stops a ship from dragging its anchor across it."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; The 12-Mile Loophole</title>
+<meta name="description" content="In December 2024, the tanker Eagle S dragged its anchor roughly 100 kilometers across the Gulf of Finland, severing a power cable and four telecom lines. A Helsinki court found the crew's conduct met the legal bar for criminal sabotage &mdash; then dismissed the case, because the cut happened outside Finland's territorial waters." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b8562c;
+    --accent-a-tint: #f7e3d6;
+    --accent-b: #1f6fa0;
+    --accent-b-tint: #dcebf3;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e68a5c;
+      --accent-a-tint: #3a2015;
+      --accent-b: #5fb4e0;
+      --accent-b-tint: #0f2531;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e68a5c;
+    --accent-a-tint: #3a2015;
+    --accent-b: #5fb4e0;
+    --accent-b-tint: #0f2531;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b8562c;
+    --accent-a-tint: #f7e3d6;
+    --accent-b: #1f6fa0;
+    --accent-b-tint: #dcebf3;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  /* --- signature visual: the jurisdiction-zone slider --- */
+  .cc-header { margin-bottom: 4px; }
+  .cc-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .cc-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .zs-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .zs-svg-wrap svg { width: 100%; height: auto; display: block; }
+  .zs-band-label { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.04em; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; text-anchor: middle; }
+  .zs-boundary { stroke: var(--border); stroke-width: 1.5; stroke-dasharray: 4 4; }
+  .zs-boundary-label { font-size: 9px; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; text-anchor: middle; }
+  .zs-cable { stroke: var(--ink); stroke-width: 2.5; opacity: 0.55; }
+  .zs-cable-tag { font-size: 9.5px; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.04em; }
+  .zs-break { stroke: var(--accent-a); stroke-width: 3; }
+  .zs-anchorline { stroke: var(--accent-a); stroke-width: 2; }
+  .zs-ship { font-size: 22px; text-anchor: middle; dominant-baseline: central; }
+  .zs-anchor { font-size: 15px; text-anchor: middle; dominant-baseline: central; }
+  .zs-marker-label { font-size: 9px; fill: var(--accent-a); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; text-anchor: middle; }
+
+  .zs-slider-row { margin-top: 16px; }
+  .zs-slider-row input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent-a);
+  }
+  .zs-readout { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+  .zs-info {
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 78px;
+  }
+  .zs-info .tag {
+    display: inline-block;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .zs-info .tag.yes { color: var(--accent-b); background: var(--accent-b-tint); }
+  .zs-info .tag.no { color: var(--accent-a); background: var(--accent-a-tint); }
+  .zs-info .role { font-weight: 700; margin: 2px 0 4px; }
+
+  .zs-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .zs-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .zs-stat-label { display: block; font-size: 9px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .zs-stat-value { font-size: 15px; font-weight: 800; }
+
+  .cc-controls {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .cc-btn {
+    border: 1px solid var(--accent-b);
+    background: transparent;
+    color: var(--accent-b);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 8px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .cc-btn.primary { background: var(--accent-b); color: #fff; border-color: var(--accent-b); }
+
+  @media (max-width: 480px) {
+    .zs-stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 4, 2026</span>
+    <span class="category-chip">UNDERSEA INFRASTRUCTURE</span>
+  </div>
+  <h1>A Finnish Court Ruled an Oil Tanker's 100-Kilometer Anchor-Drag Met the Bar for Criminal Sabotage. It Dismissed the Case Anyway &mdash; the Cable Broke Outside Finland's 12-Mile Line.</h1>
+  <p class="lede">On December 25, 2024, the tanker Eagle S dragged its anchor across the floor of the Gulf of Finland for roughly 100 kilometers, slicing through a power cable and four telecom lines. A Helsinki court agreed the crew's conduct was criminal. Then it let them go &mdash; over where the cable broke, not whether it was cut on purpose.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Helsinki District Court ruled on October 3, 2025 that the Eagle S crew's conduct met the legal threshold for "aggravated criminal damage" &mdash; then dismissed the case for lack of jurisdiction, because the cut occurred in Finland's exclusive economic zone rather than its 12-nautical-mile territorial sea. Under the UN Convention on the Law of the Sea, criminal jurisdiction out there defaults to the ship's flag state. The Eagle S sailed under a Cook Islands flag of convenience. No one expects Cook Islands prosecutors to pick up the case.
+  </div>
+
+  <div class="card">
+    <div class="cc-header">
+      <h2 class="cc-title">Drag the slider to move the ship. Watch who's allowed to prosecute it.</h2>
+      <p class="cc-caption mono">Distance from shore, 0&ndash;220 nautical miles, based on UNCLOS maritime zones. The 24&ndash;200 nm band is compressed to fit on screen &mdash; not to linear scale. Real boundaries in narrow seas (like the Gulf of Finland) are often set closer in by treaty than the 200 nm maximum shown here.</p>
+    </div>
+
+    <div class="zs-wrap">
+      <div class="zs-svg-wrap">
+        <svg id="zs-svg" viewBox="0 0 600 230" role="img" aria-label="Cross-section diagram of maritime jurisdiction zones from shore to high seas, with a ship and anchor positioned by a slider to show which zone it is in">
+          <rect x="40" y="30" width="120" height="150" fill="var(--accent-b-tint)"></rect>
+          <rect x="160" y="30" width="60" height="150" fill="var(--accent-b-tint)" opacity="0.55"></rect>
+          <rect x="220" y="30" width="300" height="150" fill="var(--accent-a-tint)"></rect>
+          <rect x="520" y="30" width="60" height="150" fill="var(--bg)"></rect>
+
+          <line x1="160" y1="30" x2="160" y2="180" class="zs-boundary"></line>
+          <line x1="220" y1="30" x2="220" y2="180" class="zs-boundary"></line>
+          <line x1="520" y1="30" x2="520" y2="180" class="zs-boundary"></line>
+
+          <text x="100" y="46" class="zs-band-label">TERRITORIAL</text>
+          <text x="100" y="57" class="zs-band-label">SEA</text>
+          <text x="190" y="46" class="zs-band-label">CONTIG.</text>
+          <text x="370" y="46" class="zs-band-label">EXCLUSIVE ECONOMIC ZONE</text>
+          <text x="550" y="46" class="zs-band-label">HIGH</text>
+          <text x="550" y="57" class="zs-band-label">SEAS</text>
+
+          <text x="160" y="195" class="zs-boundary-label">12 NM</text>
+          <text x="220" y="195" class="zs-boundary-label">24 NM</text>
+          <text x="520" y="195" class="zs-boundary-label">200 NM</text>
+
+          <line x1="20" y1="180" x2="590" y2="180" class="zs-cable"></line>
+          <text x="25" y="172" class="zs-cable-tag">SUBSEA CABLE</text>
+
+          <g id="zs-marker" opacity="0">
+            <line x1="0" y1="180" x2="0" y2="210" class="zs-boundary"></line>
+            <text x="0" y="222" class="zs-marker-label">EAGLE S, ILLUSTRATIVE</text>
+          </g>
+
+          <g id="zs-ship">
+            <line id="zs-anchorline" x1="0" y1="78" x2="0" y2="180" class="zs-anchorline"></line>
+            <text id="zs-breakmark" x="0" y="184" class="zs-break" style="font-size:16px; text-anchor:middle;">&#10006;</text>
+            <text x="0" y="68" class="zs-ship">&#x1F6A2;</text>
+            <text x="0" y="180" class="zs-anchor">&#x2693;</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="zs-slider-row">
+        <input type="range" id="zs-slider" min="0" max="220" step="1" value="40" aria-label="Distance from shore in nautical miles" />
+        <div class="zs-readout">
+          <span>Shore</span>
+          <span class="mono tabular"><span id="zs-nm">40</span> NM from shore</span>
+          <span>High seas</span>
+        </div>
+      </div>
+
+      <div class="zs-info" id="zs-infobox">
+        <span class="tag no" id="zs-tag">FLAG-STATE ONLY</span>
+        <div class="role" id="zs-role">Exclusive Economic Zone</div>
+        <div id="zs-fact">Finland controls the resources and infrastructure out here &mdash; but not the crew's criminal liability. That belongs to the ship's flag state. This is roughly where the Eagle S case stalled.</div>
+      </div>
+
+      <div class="zs-stats">
+        <div class="zs-stat">
+          <span class="zs-stat-label">CABLES CARRYING &asymp;97&ndash;99% OF OCEAN-CROSSING DATA</span>
+          <span class="zs-stat-value tabular">500+</span>
+        </div>
+        <div class="zs-stat">
+          <span class="zs-stat-label">BALTIC CABLES/PIPELINES CUT SINCE 2023</span>
+          <span class="zs-stat-value tabular">11+</span>
+        </div>
+        <div class="zs-stat">
+          <span class="zs-stat-label">NATO RESPONSE TIME, BEFORE &rarr; NOW</span>
+          <span class="zs-stat-value tabular">17H &rarr; ~1H</span>
+        </div>
+      </div>
+
+      <div class="cc-controls">
+        <button type="button" class="cc-btn" data-nm="6">Territorial (6 nm)</button>
+        <button type="button" class="cc-btn primary" data-nm="40">Eagle S zone (&asymp;40 nm)</button>
+        <button type="button" class="cc-btn" data-nm="210">High seas (210 nm)</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Almost everything you do online travels most of its distance through roughly 500 fiber-optic cables lying on the ocean floor, each one not much thicker than a garden hose. Together they carry an estimated 97&ndash;99% of the data that crosses an ocean. There's no backup internet waiting in the wings if enough of them go down in the wrong place at once.</p>
+      <p>Cutting one doesn't take a saboteur with wire cutters. It takes a cargo ship that simply doesn't haul its anchor back up. Drag it along the seabed for a few dozen miles and it will eventually snag a cable and shear it clean through &mdash; which looks almost identical, from the outside, to an honest accident.</p>
+      <p>That ambiguity is the loophole everyone's now testing, intentionally or not. On December 25, 2024, the tanker Eagle S dragged its anchor roughly 100 kilometers across the floor of the Gulf of Finland, severing an undersea power cable and four telecom lines along the way. Finnish investigators built a real case, and in October 2025 a Helsinki court agreed the crew's conduct met the legal bar for "aggravated criminal damage." Then it threw the case out anyway &mdash; because the cut happened past Finland's 12-nautical-mile territorial waters, inside its wider "exclusive economic zone." Out there, a decades-old sea-law treaty hands criminal jurisdiction to the ship's flag state, not the country whose cable got cut. The Eagle S flew a Cook Islands flag. Nobody's betting on Cook Islands prosecutors.</p>
+      <p>The same pattern has repeated near Taiwan, where ships have severed cables multiple times since 2023 without a single conviction. NATO's answer so far is faster patrols, not better law &mdash; and a faster patrol can catch a ship in the act. It still can't put anyone in prison for it.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>An estimated 500-plus active submarine fiber-optic cables carry roughly 97&ndash;99% of intercontinental internet traffic; satellite constellations, Starlink included, carry a small fraction and can't yet absorb a major reroute. Severing one is almost always mechanical rather than deliberate sabotage in any cinematic sense: a vessel fails to fully retrieve its anchor, the flukes catch the seabed, and as the hull keeps moving, drag tension exceeds the cable's armored breaking strength and parts both the steel sheath and the fiber core in one motion. A single anchor dragged for tens of kilometers can cross several cable routes in one transit.</p>
+      <p>Forensic teams distinguish intent from accident using seabed drag-mark surveys, AIS transponder logs (frequently dark or spoofed during the relevant window), and calculations of bollard pull and anchor weight against the recorded drag distance &mdash; asking whether a multi-hour, multi-ton drag plausibly went unnoticed on the bridge. Even a strong forensic case runs into a separate, purely legal wall. Under the UN Convention on the Law of the Sea, a coastal state holds full criminal jurisdiction only within its 12-nautical-mile territorial sea. From there out to 200 nautical miles &mdash; the exclusive economic zone &mdash; it holds sovereign rights over resources and infrastructure, but general criminal jurisdiction over a foreign-flagged crew defaults to the ship's flag state.</p>
+      <p>That's exactly where Finland's Eagle S prosecution collapsed: Helsinki District Court ruled on October 3, 2025 that the crew's conduct met the threshold for aggravated criminal damage, then dismissed the case because the December 2024 incident &mdash; a roughly 100-kilometer anchor drag that severed the Estlink2 power cable and four telecom lines &mdash; occurred in Finland's EEZ rather than its territorial sea. The Eagle S sailed under a Cook Islands flag of convenience, a registry with no apparent interest in prosecuting.</p>
+      <p>Documented damage includes at least 11 Baltic cables and pipelines cut since 2023, plus at least three Taiwan Strait incidents since then, most recently a March 2026 case Taiwanese prosecutors declined to pursue that July. NATO's Baltic Sentry mission, stood up in January 2025, has reportedly cut average incident-response time from roughly 17 hours to about one &mdash; faster detection, same jurisdictional dead end.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> The physical layer of the global internet is protected by a legal line drawn in nautical miles &mdash; not by anything that actually stops a ship from dragging its anchor across it.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Faster NATO patrols change detection odds, not prosecution odds &mdash; until coastal states close the EEZ jurisdiction gap or flag-of-convenience registries face real consequences, anchor-drag damage to the cables carrying nearly all intercontinental data traffic stays a near-zero-risk way to cause real disruption.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://maritime-executive.com/article/helsinki-court-dismisses-charges-in-case-of-cable-damage-by-tanker-eagle-s" target="_blank" rel="noopener">The Maritime Executive &mdash; "Helsinki Court Dismisses Charges in Case of Cable Damage by Tanker Eagle S"</a></li>
+    <li><a href="https://www.aljazeera.com/news/2025/1/14/nato-launches-new-baltic-sea-mission-to-protect-undersea-cables" target="_blank" rel="noopener">Al Jazeera &mdash; "NATO launches new Baltic Sea mission to protect undersea cables"</a></li>
+    <li><a href="https://www.rfa.org/english/china/2025/02/25/taiwan-detain-china-cargo-cable/" target="_blank" rel="noopener">Radio Free Asia &mdash; "Taiwan detains Chinese cargo ship suspected of damaging undersea cable"</a></li>
+    <li><a href="https://focustaiwan.tw/society/202607150019" target="_blank" rel="noopener">Focus Taiwan &mdash; prosecutors decline to charge crew of barge that damaged Taiwan-Matsu subsea cable</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    function scaleX(nm) {
+      nm = Math.max(0, Math.min(220, nm));
+      if (nm <= 12) return 40 + (nm / 12) * 120;
+      if (nm <= 24) return 160 + ((nm - 12) / 12) * 60;
+      if (nm <= 200) return 220 + ((nm - 24) / 176) * 300;
+      return 520 + ((nm - 200) / 20) * 60;
+    }
+
+    function zoneFor(nm) {
+      if (nm <= 12) {
+        return {
+          tag: 'COASTAL STATE', cls: 'yes', role: 'Territorial Sea (0–12 nm)',
+          fact: 'Full criminal jurisdiction, any flag. If investigators can show intent here, they can prosecute like any ordinary crime.'
+        };
+      }
+      if (nm <= 24) {
+        return {
+          tag: 'FLAG-STATE ONLY', cls: 'no', role: 'Contiguous Zone (12–24 nm)',
+          fact: 'The coastal state can only enforce customs, immigration and sanitary law here — not general criminal jurisdiction over cable damage by a foreign-flagged crew.'
+        };
+      }
+      if (nm <= 200) {
+        return {
+          tag: 'FLAG-STATE ONLY', cls: 'no', role: 'Exclusive Economic Zone (24–200 nm)',
+          fact: 'The coastal state controls the resources and infrastructure out here — but not the crew’s criminal liability. That belongs to the ship’s flag state. This is roughly where the Eagle S case stalled.'
+        };
+      }
+      return {
+        tag: 'FLAG-STATE ONLY', cls: 'no', role: 'High Seas (200 nm+)',
+        fact: 'Only the ship’s flag state can prosecute. Shadow-fleet vessels often fly flags — Cook Islands, Cameroon, Gabon — chosen partly because those registries rarely do.'
+      };
+    }
+
+    var slider = document.getElementById('zs-slider');
+    var ship = document.getElementById('zs-ship');
+    var marker = document.getElementById('zs-marker');
+    var nmEl = document.getElementById('zs-nm');
+    var tagEl = document.getElementById('zs-tag');
+    var roleEl = document.getElementById('zs-role');
+    var factEl = document.getElementById('zs-fact');
+
+    marker.setAttribute('transform', 'translate(' + scaleX(40) + ',0)');
+    marker.setAttribute('opacity', '1');
+
+    function render(nm) {
+      var x = scaleX(nm);
+      ship.setAttribute('transform', 'translate(' + x + ',0)');
+      nmEl.textContent = String(Math.round(nm));
+      var z = zoneFor(nm);
+      tagEl.textContent = z.tag;
+      tagEl.className = 'tag ' + z.cls;
+      roleEl.textContent = z.role;
+      factEl.textContent = z.fact;
+    }
+
+    slider.addEventListener('input', function () { render(Number(slider.value)); });
+
+    var presetBtns = document.querySelectorAll('.cc-btn[data-nm]');
+    for (var i = 0; i < presetBtns.length; i++) {
+      presetBtns[i].addEventListener('click', function (e) {
+        var nm = Number(e.currentTarget.getAttribute('data-nm'));
+        slider.value = String(nm);
+        render(nm);
+      });
+    }
+
+    render(Number(slider.value));
+  })();
+</script>
+</body>
+</html>
