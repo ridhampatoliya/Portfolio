@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-05","category":"FOUNDRY ECONOMICS","headline":"Intel Signed Its First Outside Chipmaking Customer. It Won't Say Who, Which Process, or What '70% Yield' Means","summary":"Intel's CEO announced Intel Foundry's first outside customer for its 18A-class process on Nov. 18 — without naming the customer, the order size, or what his '70% yield' claim measures. The same day's real, specific win, Microsoft, was for packaging, not the leading-edge node itself.","whyItMatters":"Intel Foundry's entire pitch to the chip industry is ‘trust us with your most valuable design, at scale’ — and its biggest announced proof point so far is a customer it won't name, on a yield number it won't define."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; The Unnamed Customer Problem</title>
+<meta name="description" content="Intel's CEO announced Intel Foundry's first outside customer for its advanced 18A-class chip process on November 18, 2026 &mdash; without naming the customer, the order size, or what his '70% yield' claim actually measures. The real, specific announcement that day, from Microsoft, was about packaging, not the leading-edge node." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b04e1f;
+    --accent-a-tint: #f8ddc9;
+    --accent-b: #1c6f84;
+    --accent-b-tint: #d9edf2;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #ef9a5c;
+      --accent-a-tint: #3a2415;
+      --accent-b: #5fc2db;
+      --accent-b-tint: #0f2b31;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #ef9a5c;
+    --accent-a-tint: #3a2415;
+    --accent-b: #5fc2db;
+    --accent-b-tint: #0f2b31;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b04e1f;
+    --accent-a-tint: #f8ddc9;
+    --accent-b: #1c6f84;
+    --accent-b-tint: #d9edf2;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  /* --- signature visual: the power-delivery flip --- */
+  .pv-header { margin-bottom: 4px; }
+  .pv-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .pv-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .pv-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .pv-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .pv-toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .pv-toggle-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+    padding: 7px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 700;
+  }
+  .pv-toggle-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+  .pv-svg-wrap svg { width: 100%; height: auto; display: block; }
+  .pv-band-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.03em; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; text-anchor: middle; }
+  .pv-band-label.light { fill: #fff; font-weight: 700; }
+  .pv-die { }
+  .pv-signal { fill: var(--accent-b-tint); stroke: var(--accent-b); stroke-width: 1; }
+  .pv-transistor { fill: var(--ink); opacity: 0.08; }
+
+  .pv-power-group { transform: translateY(0); transition: transform 0.7s ease; }
+  .pv-power-group.pv-back { transform: translateY(98px); }
+  @media (prefers-reduced-motion: reduce) {
+    .pv-power-group { transition: none; }
+  }
+  .pv-power { fill: var(--accent-a); stroke: none; transition: opacity 0.4s ease, stroke-dasharray 0.4s ease; }
+  .pv-power-group.pv-front .pv-power { opacity: 0.6; stroke: var(--accent-a); stroke-width: 1.5; stroke-dasharray: 5 3; }
+  .pv-power-group.pv-back .pv-power { opacity: 1; }
+
+  .pv-readout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .pv-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .pv-stat-label { display: block; font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .pv-stat-value { font-size: 16px; font-weight: 800; }
+
+  .pv-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 76px;
+  }
+
+  @media (max-width: 480px) {
+    .pv-readout { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 5, 2026</span>
+    <span class="category-chip">FOUNDRY ECONOMICS</span>
+  </div>
+  <h1>Intel Signed Its First Outside Chipmaking Customer. It Won't Say Who, Which Process, or What "70% Yield" Means.</h1>
+  <p class="lede">On November 18, Intel's CEO told a conference in Austin that Intel Foundry had landed its first outside customer willing to bet on its newest chipmaking process. No name. No order size. No clear definition of the yield number he quoted. The same day's real, specific announcement &mdash; from Microsoft &mdash; was about something else entirely.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    At the TomorrowX Summit on November 18, 2026, Intel CEO Lip-Bu Tan said Intel Foundry had signed its first outside customer for the 18A generation, without naming the customer, the node precisely (Intel's CTO later clarified it as 18A-P, a derivative that entered risk production in June), the order volume, or expected revenue. Tan separately said yield is "now at 70%" without specifying which metric or which process it describes. That same day, Microsoft announced it would use Intel's EMIB packaging technology for future Azure silicon &mdash; a real, named, specific deal, but for chip packaging, not for manufacturing the leading-edge logic die itself.
+  </div>
+
+  <div class="card">
+    <div class="pv-header">
+      <h2 class="pv-title">Toggle where the power wiring lives. Watch what happens to the signal layer.</h2>
+      <p class="pv-caption mono">Simplified cross-section, not to scale. The +30% frequency figure is Intel's own reported result on a gate-all-around test chip at VLSI 2026, measured at 0.5V &mdash; a research result, not a guarantee for any shipped product.</p>
+    </div>
+
+    <div class="pv-wrap" id="pv-wrap" tabindex="0" role="group" aria-label="Backside power delivery toggle. Use left and right arrow keys, or the buttons below, to switch between front-side and backside power delivery.">
+      <div class="pv-toggle" role="group" aria-label="Power delivery architecture">
+        <button type="button" class="pv-toggle-btn" id="pv-btn-front" aria-pressed="false">Front-side power (traditional)</button>
+        <button type="button" class="pv-toggle-btn" id="pv-btn-back" aria-pressed="true">Backside power (PowerVia)</button>
+      </div>
+
+      <div class="pv-svg-wrap">
+        <svg viewBox="0 0 600 210" role="img" aria-label="Cross-section of a chip showing signal wiring and power wiring, with power wiring moving from the front side (sharing space with signal wiring) to the back side (its own separate layer) when backside power delivery is toggled on">
+          <rect class="pv-die" x="40" y="14" width="520" height="182" rx="8" fill="none" stroke="var(--border)"></rect>
+
+          <rect class="pv-signal" x="60" y="28" width="480" height="30"></rect>
+          <text class="pv-band-label" x="300" y="48">SIGNAL METAL (ROUTING)</text>
+
+          <rect class="pv-transistor" x="60" y="88" width="480" height="28"></rect>
+          <text class="pv-band-label" x="300" y="106">TRANSISTOR LAYER</text>
+
+          <text class="pv-band-label" x="300" y="182" opacity="0.6">SUBSTRATE / BACKSIDE</text>
+
+          <g id="pv-power-group" class="pv-power-group pv-back">
+            <rect class="pv-power" x="60" y="28" width="480" height="30"></rect>
+            <text class="pv-band-label light" id="pv-power-label" x="300" y="48">POWER METAL</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="pv-readout">
+        <div class="pv-stat">
+          <span class="pv-stat-label">ROUTING CONGESTION</span>
+          <span class="pv-stat-value" id="pv-congestion">LOW</span>
+        </div>
+        <div class="pv-stat">
+          <span class="pv-stat-label">CORE FREQ. AT 0.5V (RELATIVE)</span>
+          <span class="pv-stat-value tabular" id="pv-freq">130%</span>
+        </div>
+      </div>
+
+      <div class="pv-detail" id="pv-detail">Backside power delivery moves the power network to the other side of the wafer, behind the transistors. Signal wiring on the front gets the whole layer to itself, and power wiring can be made thicker and lower-resistance since it no longer shares space with it &mdash; Intel reported roughly 30% higher core frequency at 0.5V in gate-all-around test chips presented at VLSI 2026.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Making an advanced computer chip the way TSMC does it for Apple, Nvidia and basically everyone else is a trust business as much as a manufacturing one. A customer hands over its most valuable design secrets and bets hundreds of millions of dollars that a factory it doesn't own will deliver working chips, on time, at a price that makes sense. Intel wants in on that business &mdash; it used to only make its own chips, and now wants to manufacture other companies' designs too, the way TSMC does.</p>
+      <p>On November 18, at a conference in Austin, Intel's CEO announced the company had signed its first outside customer willing to make that bet on Intel's newest, most advanced manufacturing process. He didn't say who the customer is. He didn't say how many chips, or how much money. He said yields &mdash; the share of chips off a production line that actually work &mdash; are "now at 70%," without saying exactly what that number measures.</p>
+      <p>That vagueness matters more than it sounds like it should. The whole pitch for becoming a serious contract chipmaker is proof you can be trusted with someone else's chip, at scale, reliably. An unnamed customer and an unspecified yield number is the opposite of proof &mdash; it's a promise. The same day, Microsoft said it would use a different Intel manufacturing technology (for packaging multiple chip pieces together, not making the core chip itself) for future Azure hardware. That one's real and specific. The 18A customer still isn't.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Intel's 18A process is its first in volume production to use backside power delivery, branded PowerVia: moving the metal layers that deliver electrical power to transistors from the front of the wafer &mdash; where they've always run tangled together with the much denser signal-routing wires &mdash; to the back. Separating the two lets both be optimized independently: power delivery can use thicker, lower-resistance wires without competing for space with signal routing, cutting resistive (IR) voltage drop and, per Intel's VLSI 2026 presentation, improving core frequency by roughly 30% at 0.5V in gate-all-around transistor test designs. Panther Lake, Intel's new client CPU line, is reportedly the first mass-produced chip shipping with it. TSMC's competing approach, Super Power Rail on its A16 node, is targeted for production by the end of 2026 &mdash; meaning Intel, for once, has a real claim to leading on a specific manufacturing technique rather than trailing TSMC's node cadence.</p>
+      <p>That technical lead collided with a trust problem on November 18, when CEO Lip-Bu Tan told the TomorrowX Summit in Austin that Intel Foundry had signed its first outside customer for the 18A generation. He did not name the customer, disclose order volume, or specify revenue. Intel's CTO later clarified the deal covers 18A-P &mdash; a derivative node that entered risk production in June &mdash; rather than the base 18A. Tan separately said yield is "now at 70%" without specifying which measurement (die yield, defect density, a specific SKU) or node that figure describes.</p>
+      <p>The same day, Intel announced Microsoft as the first named customer for its EMIB-T advanced packaging technology, covering future Azure silicon and confirming multi-year Xeon supply capacity, including the upcoming Diamond Rapids server CPU. That is a real, specific commitment &mdash; but for packaging, not for manufacturing the leading-edge logic die itself. For a foundry business built on convincing outside customers to trust unproven numbers over TSMC's multi-decade external-manufacturing track record, an anonymous customer and an unspecified yield metric is a weaker signal than it was framed as.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Intel Foundry's entire pitch is "trust us with your next chip" &mdash; and its biggest announced proof point so far is a customer it won't name, on a yield number it won't define.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A genuine process-technology lead (backside power delivery, ahead of TSMC's own timeline) doesn't by itself solve Intel Foundry's structural problem: external customers allocate billions of dollars of design and wafer commitments years in advance, and an undisclosed customer on an unspecified yield metric gives competitors little to actually benchmark against.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://gcn.com/18a-chip-process-intel-signs-first/23486/" target="_blank" rel="noopener">GCN &mdash; "Intel signs first outside customer for its 18A chip process"</a></li>
+    <li><a href="https://www.datacenterdynamics.com/en/news/microsoft-becomes-first-company-to-use-intels-emib-packaging-technology-for-azure-hardware" target="_blank" rel="noopener">Data Center Dynamics &mdash; "Microsoft becomes first company to use Intel's EMIB packaging technology for Azure hardware"</a></li>
+    <li><a href="https://semiengineering.com/vlsi-2026-intel-18a-platform-momentum-from-devices-to-routed-designs/" target="_blank" rel="noopener">SemiEngineering &mdash; "VLSI 2026: Intel 18A Platform Momentum From Devices To Routed Designs"</a></li>
+    <li><a href="https://www.anandtech.com/show/21369" target="_blank" rel="noopener">AnandTech &mdash; "TSMC's 1.6nm Technology Announced for Late 2026: A16 with 'Super Power Rail' Backside Power"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var FRONT_TEXT = 'Traditional chips route power and signal wiring on the same front side of the wafer, competing for the same limited space. Power wires get squeezed thinner and more resistive, and voltage sags ("IR drop") the further current has to travel from the supply.';
+    var BACK_TEXT = 'Backside power delivery moves the power network to the other side of the wafer, behind the transistors. Signal wiring on the front gets the whole layer to itself, and power wiring can be made thicker and lower-resistance since it no longer shares space with it — Intel reported roughly 30% higher core frequency at 0.5V in gate-all-around test chips presented at VLSI 2026.';
+
+    var wrap = document.getElementById('pv-wrap');
+    var btnFront = document.getElementById('pv-btn-front');
+    var btnBack = document.getElementById('pv-btn-back');
+    var powerGroup = document.getElementById('pv-power-group');
+    var congestionEl = document.getElementById('pv-congestion');
+    var freqEl = document.getElementById('pv-freq');
+    var detailEl = document.getElementById('pv-detail');
+
+    function setState(state) {
+      var isBack = state === 'back';
+      btnFront.setAttribute('aria-pressed', String(!isBack));
+      btnBack.setAttribute('aria-pressed', String(isBack));
+      powerGroup.classList.toggle('pv-back', isBack);
+      powerGroup.classList.toggle('pv-front', !isBack);
+      congestionEl.textContent = isBack ? 'LOW' : 'HIGH';
+      freqEl.textContent = isBack ? '130%' : '100%';
+      detailEl.textContent = isBack ? BACK_TEXT : FRONT_TEXT;
+    }
+
+    btnFront.addEventListener('click', function () { setState('front'); });
+    btnBack.addEventListener('click', function () { setState('back'); });
+
+    wrap.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { setState('front'); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { setState('back'); e.preventDefault(); }
+    });
+
+    setState(reduceMotion ? 'back' : 'front');
+  })();
+</script>
+</body>
+</html>
