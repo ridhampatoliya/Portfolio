@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-06","category":"ARCTIC LOGISTICS","headline":"China's Arctic Shortcut to Europe Is a One-Way Street. The Ships Still Go Home via Suez","summary":"Russia's Northern Sea Route just carried a record 40 million-plus tonnes of cargo, and a Chinese carrier cut its China-to-UK run from 40 days to about 19 using the Arctic ice gap. But the route only opens westbound, for roughly nine weeks a year — so the ships sail home the long way, through Suez.","whyItMatters":"Everyone watching Red Sea risk wants an Arctic backup route for container trade. The one that exists this year only runs one direction, for about two months, and still depends on Russian nuclear icebreakers — a release valve, not a replacement."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; The One-Way Arctic Shortcut</title>
+<meta name="description" content="Russia's Northern Sea Route just carried a record 40 million-plus tonnes of cargo, and a Chinese carrier cut its China-to-UK run from 40 days to about 19 using the Arctic ice gap. But the ships sail home the long way, through Suez &mdash; because the shortcut only opens westbound, for roughly nine weeks a year." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c1562a;
+    --accent-a-tint: #f7ddc9;
+    --accent-b: #1a7fa3;
+    --accent-b-tint: #d7eef5;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f08a5c;
+      --accent-a-tint: #3a2216;
+      --accent-b: #5fd0ef;
+      --accent-b-tint: #0f2b33;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f08a5c;
+    --accent-a-tint: #3a2216;
+    --accent-b: #5fd0ef;
+    --accent-b-tint: #0f2b33;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c1562a;
+    --accent-a-tint: #f7ddc9;
+    --accent-b: #1a7fa3;
+    --accent-b-tint: #d7eef5;
+    --shadow: 0 1px 2px rgba(20, 22, 26, 0.04), 0 8px 24px rgba(20, 22, 26, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  /* --- signature visual: the Arctic one-way race --- */
+  .rt-header { margin-bottom: 4px; }
+  .rt-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .rt-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .rt-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .rt-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .rt-months {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 3px;
+    margin-bottom: 14px;
+  }
+  .rt-month-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 10px;
+    letter-spacing: 0.02em;
+    padding: 6px 2px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+  }
+  .rt-month-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  .rt-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  .rt-run-btn {
+    border: none;
+    background: var(--accent-b);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .rt-day-readout { font-size: 13px; color: var(--muted); }
+  .rt-day-readout span { color: var(--ink); font-weight: 700; }
+
+  .rt-svg-wrap svg { width: 100%; height: auto; display: block; }
+  .rt-lane-label { font-size: 11px; font-weight: 700; fill: var(--ink); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .rt-lane-sub { font-size: 9.5px; fill: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .rt-track { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+  .rt-track.rt-frozen { fill: color-mix(in srgb, var(--accent-b-tint) 70%, var(--bg)); }
+  .rt-progress-suez { fill: var(--accent-a); opacity: 0.35; }
+  .rt-progress-cape { fill: var(--muted); opacity: 0.3; }
+  .rt-progress-arctic { fill: var(--accent-b); opacity: 0.4; }
+  .rt-finish { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 3 3; opacity: 0.5; }
+  .rt-ship { font-size: 15px; text-anchor: middle; }
+  .rt-status-tag { font-size: 9.5px; font-weight: 700; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: 0.03em; }
+
+  .rt-readout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .rt-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .rt-stat-label { display: block; font-size: 9px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .rt-stat-value { font-size: 14px; font-weight: 800; }
+
+  .rt-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .rt-readout { grid-template-columns: 1fr; }
+    .rt-months { grid-template-columns: repeat(6, 1fr); }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 6, 2026</span>
+    <span class="category-chip">ARCTIC LOGISTICS</span>
+  </div>
+  <h1>China's Arctic Shortcut to Europe Is a One-Way Street. The Ships Still Go Home via Suez</h1>
+  <p class="lede">On November 17, Russia's state nuclear operator announced its Arctic shipping lane had carried more cargo than ever &mdash; a record 40 million-plus tonnes. A Chinese container line spent the same season proving why that route still isn't a real substitute for the Suez Canal: it only runs fast in one direction, for about nine weeks a year.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Rosatom says cargo on Russia's Northern Sea Route (NSR) passed 40 million tonnes for the first time on November 17, 2026, up from roughly 37 million in 2025. Separately, Chinese carrier Sea Legend ran seven ice-strengthened boxships on eight sailings between mid-August and mid-October, cutting the Ningbo-to-UK transit from Suez's roughly 40 days to about 19&ndash;20 days. But by Sea Legend's own plan, the ships don't sail the Arctic home &mdash; they reposition to Asia via the Suez Canal, because the ice-free window is too short for a round trip and there isn't enough eastbound cargo to justify trying.
+  </div>
+
+  <div class="card">
+    <div class="rt-header">
+      <h2 class="rt-title">Pick a month. See which route to Europe is actually open.</h2>
+      <p class="rt-caption mono">Simplified model, not a literal map. Lane length stands for reported transit days, not geographic distance, and assumes each ship holds a constant speed. Arctic season bands (open Aug&ndash;Oct, escort-only Jul &amp; Nov, frozen the rest of the year) are a simplified read of 2026 reporting on Russia's Northern Sea Route &mdash; actual ice edges shift year to year.</p>
+    </div>
+
+    <div class="rt-wrap" id="rt-wrap" tabindex="0" role="group" aria-label="Arctic shipping season simulator. Use the month buttons to pick a month, then press Run to race three ships from China to Europe.">
+      <div class="rt-months" id="rt-months" role="group" aria-label="Select a month"></div>
+
+      <div class="rt-controls">
+        <button type="button" class="rt-run-btn" id="rt-run-btn">Run the race</button>
+        <span class="rt-day-readout">Day <span class="tabular" id="rt-day-counter">0</span> of voyage</span>
+      </div>
+
+      <div class="rt-svg-wrap">
+        <svg viewBox="0 0 600 190" role="img" aria-label="Three horizontal lanes showing a ship sailing from China to Europe via Suez, via the Cape of Good Hope, and via the Arctic Northern Sea Route, with the Arctic lane shown as open, escort-only, or frozen depending on the selected month">
+          <text class="rt-lane-label" x="10" y="18">SUEZ CANAL</text>
+          <text class="rt-lane-sub" x="10" y="30">~40 days, open year-round</text>
+          <rect class="rt-track" x="10" y="36" width="580" height="22" rx="6"></rect>
+          <rect class="rt-progress-suez" id="rt-bar-suez" x="10" y="36" width="0" height="22" rx="6"></rect>
+          <line class="rt-finish" id="rt-finish-suez" x1="0" y1="34" x2="0" y2="60"></line>
+          <text class="rt-ship" id="rt-ship-suez" x="10" y="52">&#128674;</text>
+
+          <text class="rt-lane-label" x="10" y="86">CAPE OF GOOD HOPE</text>
+          <text class="rt-lane-sub" x="10" y="98">~50 days, open year-round</text>
+          <rect class="rt-track" x="10" y="104" width="580" height="22" rx="6"></rect>
+          <rect class="rt-progress-cape" id="rt-bar-cape" x="10" y="104" width="0" height="22" rx="6"></rect>
+          <line class="rt-finish" id="rt-finish-cape" x1="0" y1="102" x2="0" y2="128"></line>
+          <text class="rt-ship" id="rt-ship-cape" x="10" y="120">&#128674;</text>
+
+          <text class="rt-lane-label" x="10" y="154">ARCTIC (NORTHERN SEA ROUTE)</text>
+          <text class="rt-lane-sub" id="rt-arctic-sub" x="10" y="166">&ndash;</text>
+          <rect class="rt-track" id="rt-track-arctic" x="10" y="172" width="580" height="22" rx="6"></rect>
+          <rect class="rt-progress-arctic" id="rt-bar-arctic" x="10" y="172" width="0" height="22" rx="6"></rect>
+          <line class="rt-finish" id="rt-finish-arctic" x1="0" y1="170" x2="0" y2="196"></line>
+          <text class="rt-ship" id="rt-ship-arctic" x="10" y="188">&#128674;</text>
+        </svg>
+      </div>
+
+      <div class="rt-readout">
+        <div class="rt-stat">
+          <span class="rt-stat-label">SUEZ</span>
+          <span class="rt-stat-value tabular" id="rt-stat-suez">40 days</span>
+        </div>
+        <div class="rt-stat">
+          <span class="rt-stat-label">CAPE</span>
+          <span class="rt-stat-value tabular" id="rt-stat-cape">50 days</span>
+        </div>
+        <div class="rt-stat">
+          <span class="rt-stat-label">ARCTIC</span>
+          <span class="rt-stat-value tabular" id="rt-stat-arctic">&ndash;</span>
+        </div>
+      </div>
+      <div class="rt-detail" id="rt-detail">Select a month above, then press Run to race three ships from China to Europe.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>There are three ways to sail a container from a Chinese port to Europe. The normal way is south through the Suez Canal, the same water Houthi missile fire has made container lines nervous about for years &mdash; call it 40 days. The backup way is around the bottom of Africa past the Cape of Good Hope, roughly 50 days, burning more fuel. And then there's the new way: straight across the top of the world, along Russia's Arctic coast, on what's called the Northern Sea Route.</p>
+      <p>This year, Chinese carrier Sea Legend ran seven ice-strengthened ships on that Arctic route and got from Ningbo to the UK in about 19 days &mdash; roughly half the Suez trip. Russia says its whole Arctic shipping lane just carried a record 40 million-plus tonnes of cargo in 2026, the most ever. That sounds like exactly the alternate route everyone watching Red Sea risk has been hoping for.</p>
+      <p>Here's the part that doesn't make the "new trade route" headlines: that lane is a frozen highway, thawed enough for ordinary cargo ships for about nine weeks a year, mid-August to mid-October. Outside that window you need a nuclear icebreaker escort &mdash; which Russia has, and China is only now building its first. So the ships that sailed the shortcut west didn't sail it back east. By Sea Legend's own plan, they came home through Suez, because there wasn't enough ice-free season left for a round trip, and Europe doesn't ship nearly as much cargo back to China as China ships out.</p>
+      <p>The Arctic route is real, and busier each year. It just isn't a Suez replacement &mdash; it's a seasonal release valve, one direction, two months, still borrowing someone else's icebreakers.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>The Northern Sea Route (NSR) runs along Russia's Arctic coast from the Barents Sea to the Bering Strait. Its usable season is set by summer sea-ice retreat: standard Polar Class ice-strengthened vessels transit without escort only during the open-water window, which 2026 reporting puts at roughly nine weeks, mid-August to mid-October. Outside that window, transit needs a permit and an icebreaker escort from Rosatom, Russia's state nuclear agency, which controls NSR scheduling and operates the world's only nuclear-powered icebreaker fleet (Project 22220 Arktika-class). China operates three icebreakers and is building its first nuclear one; the US operates one heavy and one medium icebreaker.</p>
+      <p>Rosatom CEO Alexey Likhachev said total NSR cargo crossed 40 million tonnes on November 17, 2026, for the first time &mdash; up roughly 10% from about 37 million tonnes in 2025, itself a decline from a 2024 record near 38 million tonnes. A newly approved Russian Arctic strategy targets 70&ndash;109.1 million tonnes by 2030 and 110&ndash;150.6 million by 2035, nearly doubling 2026 throughput within four years; Russia has missed comparable targets before (a 2018 decree's 80-million-tonne-by-2024 goal went unmet).</p>
+      <p>The container-specific case is Sea Legend's "Arctic Express": seven ice-strengthened boxships, eight sailings in the 2026 window, moving on the order of 14,000 TEU from Ningbo-Zhoushan, Shanghai, Taicang and Qingdao to UK ports including Felixstowe and Teesport, cutting nominal transit from roughly 40 days via Suez to about 19&ndash;20 days. Trade press reporting indicates only one of the seven vessels returned to Asia via the NSR; the rest were scheduled, by the carrier's own plan, to reposition via Suez. That reflects two constraints stacking together: the short window makes a same-season round trip impractical for most departures, and eastbound China-bound demand from Europe is structurally thinner than westbound demand, so a return transit would sail mostly empty regardless of route. The NSR is added one-way peak capacity and a hedge against Red Sea disruption, not a substitute for Suez-dependent lanes, which stay exposed to chokepoint risk the other ten months of the year.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Everyone watching Red Sea risk wants an Arctic backup route for container trade. The one that exists this year only runs one direction, for about two months, and still depends on Russian nuclear icebreakers &mdash; a release valve, not a replacement.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A seasonal, escort-dependent, one-way lane adds peak capacity and optionality, but it doesn't change the underlying exposure: electronics and goods shipments that depend on Suez transit remain exposed to chokepoint risk for roughly ten months of the year, regardless of how good the Arctic numbers look in August.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://gcaptain.com/russias-northern-sea-route-breaks-40-million-tonne-barrier-for-first-time/" target="_blank" rel="noopener">gCaptain &mdash; "Russia's Northern Sea Route Breaks 40 Million Tonne Barrier For First Time"</a></li>
+    <li><a href="https://marineinsight.com/china-completes-8-northern-sea-route-sailings-transporting-14000-teus-before-winter-closure" target="_blank" rel="noopener">Marine Insight &mdash; "China Completes 8 Northern Sea Route Sailings, Transporting 14,000 TEUs, Before Winter Closure"</a></li>
+    <li><a href="https://www.seatrade-maritime.com/containers/china-arctic-service-container-ship-returns-to-asia-via-suez" target="_blank" rel="noopener">Seatrade Maritime &mdash; "China Arctic Service Container Ship Returns to Asia via Suez"</a></li>
+    <li><a href="https://www.themoscowtimes.com/2026/02/09/russias-northern-sea-route-cargo-volumes-fall-for-second-straight-year-a91895" target="_blank" rel="noopener">The Moscow Times &mdash; "Russia's Northern Sea Route Cargo Volumes Fall for Second Straight Year"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var MONTHS = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+    // 0 = frozen (no regular service), 1 = escort-only (icebreaker required), 2 = open (standard ice-class)
+    var SEASON = [0,0,0,0,0,0,1,2,2,2,1,0];
+    var SEASON_INFO = {
+      0: { tag: 'FROZEN', days: null, sub: 'no regular container service', color: 'frozen' },
+      1: { tag: 'ESCORT ONLY', days: 24, sub: '~24 days, needs a Rosatom nuclear icebreaker', color: 'escort' },
+      2: { tag: 'OPEN', days: 19, sub: '~19 days, standard ice-class ship, no escort needed', color: 'open' }
+    };
+
+    var SUEZ_DAYS = 40, CAPE_DAYS = 50, MAX_DAYS = 50;
+    var TRACK_X = 10, TRACK_W = 580, SHIP_PAD = 14;
+
+    var wrap = document.getElementById('rt-wrap');
+    var monthsEl = document.getElementById('rt-months');
+    var runBtn = document.getElementById('rt-run-btn');
+    var dayCounterEl = document.getElementById('rt-day-counter');
+    var detailEl = document.getElementById('rt-detail');
+
+    var shipSuez = document.getElementById('rt-ship-suez');
+    var shipCape = document.getElementById('rt-ship-cape');
+    var shipArctic = document.getElementById('rt-ship-arctic');
+    var barSuez = document.getElementById('rt-bar-suez');
+    var barCape = document.getElementById('rt-bar-cape');
+    var barArctic = document.getElementById('rt-bar-arctic');
+    var finishSuez = document.getElementById('rt-finish-suez');
+    var finishCape = document.getElementById('rt-finish-cape');
+    var finishArctic = document.getElementById('rt-finish-arctic');
+    var trackArctic = document.getElementById('rt-track-arctic');
+    var arcticSub = document.getElementById('rt-arctic-sub');
+    var statSuez = document.getElementById('rt-stat-suez');
+    var statCape = document.getElementById('rt-stat-cape');
+    var statArctic = document.getElementById('rt-stat-arctic');
+
+    var selectedMonth = 11; // December, today's month
+    var monthButtons = [];
+    var raf = null;
+
+    function trackX(days) {
+      return TRACK_X + SHIP_PAD + (days / MAX_DAYS) * (TRACK_W - SHIP_PAD * 2);
+    }
+
+    function buildMonths() {
+      MONTHS.forEach(function (m, i) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'rt-month-btn';
+        btn.textContent = m;
+        btn.setAttribute('aria-pressed', String(i === selectedMonth));
+        btn.addEventListener('click', function () { selectMonth(i); });
+        monthsEl.appendChild(btn);
+        monthButtons.push(btn);
+      });
+    }
+
+    function selectMonth(i) {
+      selectedMonth = i;
+      monthButtons.forEach(function (b, idx) { b.setAttribute('aria-pressed', String(idx === i)); });
+      resetRace();
+    }
+
+    function currentArcticInfo() {
+      return SEASON_INFO[SEASON[selectedMonth]];
+    }
+
+    function layout(days, finishEl, shipEl, barEl) {
+      var x = days === null ? TRACK_X + SHIP_PAD : trackX(days);
+      finishEl.setAttribute('x1', String(x));
+      finishEl.setAttribute('x2', String(x));
+      shipEl.setAttribute('x', String(x));
+      barEl.setAttribute('width', '0');
+    }
+
+    function resetRace() {
+      if (raf) { cancelAnimationFrame(raf); raf = null; }
+      var arctic = currentArcticInfo();
+
+      layout(SUEZ_DAYS, finishSuez, shipSuez, barSuez);
+      layout(CAPE_DAYS, finishCape, shipCape, barCape);
+      layout(arctic.days, finishArctic, shipArctic, barArctic);
+
+      trackArctic.classList.toggle('rt-frozen', arctic.days === null);
+      arcticSub.textContent = arctic.sub;
+      statSuez.textContent = SUEZ_DAYS + ' days';
+      statCape.textContent = CAPE_DAYS + ' days';
+      statArctic.textContent = arctic.days === null ? 'Frozen' : arctic.days + ' days';
+      dayCounterEl.textContent = '0';
+
+      if (arctic.days === null) {
+        detailEl.textContent = MONTHS[selectedMonth] + ': the Arctic lane is frozen — no regular container service. Only Suez and the Cape stay open this month.';
+      } else if (arctic.days === 24) {
+        detailEl.textContent = MONTHS[selectedMonth] + ': the Arctic lane is open only with a nuclear icebreaker escort, which slows the transit and limits how many ships can use it.';
+      } else {
+        detailEl.textContent = MONTHS[selectedMonth] + ': the Arctic lane is in its open season — standard ice-strengthened ships can sail it unescorted, cutting the trip roughly in half versus Suez.';
+      }
+
+      if (reduceMotion) {
+        setStatic(arctic);
+      }
+    }
+
+    function setStatic(arctic) {
+      setBarsAtDay(Math.max(SUEZ_DAYS, CAPE_DAYS, arctic.days || 0));
+      dayCounterEl.textContent = String(Math.max(SUEZ_DAYS, CAPE_DAYS, arctic.days || 0));
+    }
+
+    function setBarsAtDay(day) {
+      var arctic = currentArcticInfo();
+      setLane(day, SUEZ_DAYS, barSuez, shipSuez);
+      setLane(day, CAPE_DAYS, barCape, shipCape);
+      if (arctic.days !== null) setLane(day, arctic.days, barArctic, shipArctic);
+    }
+
+    function setLane(elapsed, totalDays, barEl, shipEl) {
+      var d = Math.min(elapsed, totalDays);
+      var x = trackX(d);
+      barEl.setAttribute('width', String(Math.max(0, x - TRACK_X)));
+      shipEl.setAttribute('x', String(x));
+    }
+
+    function runRace() {
+      if (raf) return;
+      var arctic = currentArcticInfo();
+
+      if (reduceMotion) {
+        setStatic(arctic);
+        detailEl.textContent = 'Reduced motion is on, so the race shows its finished state directly: Suez and the Cape finish every month; the Arctic lane only finishes when it is open or escorted.';
+        return;
+      }
+
+      var start = null;
+      var DAYS_PER_SECOND = 9;
+
+      function frame(ts) {
+        if (!start) start = ts;
+        var elapsedSec = (ts - start) / 1000;
+        var simDay = Math.min(MAX_DAYS, elapsedSec * DAYS_PER_SECOND);
+        setBarsAtDay(simDay);
+        dayCounterEl.textContent = String(Math.round(simDay));
+
+        if (simDay < MAX_DAYS) {
+          raf = requestAnimationFrame(frame);
+        } else {
+          raf = null;
+          if (arctic.days === null) {
+            detailEl.textContent = 'Suez and the Cape both finished. The Arctic ship never left — ' + MONTHS[selectedMonth] + ' has no regular container service on the Northern Sea Route.';
+          } else {
+            detailEl.textContent = 'The Arctic ship finished first, on day ' + arctic.days + '. By its own schedule, it still returns to Asia via Suez, not back across the Arctic.';
+          }
+        }
+      }
+      raf = requestAnimationFrame(frame);
+    }
+
+    runBtn.addEventListener('click', runRace);
+
+    buildMonths();
+    resetRace();
+  })();
+</script>
+</body>
+</html>
