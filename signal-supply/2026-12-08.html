@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-08","category":"EXPORT COMPLIANCE","headline":"Washington Flagged 5 Countries for Chip Smuggling. Nvidia's Fix Just Froze AI Server Shipments Everywhere","summary":"The U.S. added 5 countries to its chip-export watchlist to stop GPU smuggling to China. Nvidia's fix: re-run its entire order book through one compliance team. That review reportedly takes ~8 weeks — long enough to push shipments into Nvidia's next fiscal quarter.","whyItMatters":"A single compliance bottleneck, not a chip or factory shortage, is reportedly gating delivery of the world's most in-demand hardware."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Washington Flagged 5 Countries for Chip Smuggling. Nvidia's Fix Just Froze AI Server Shipments Everywhere</title>
+<meta name="description" content="A new export rule named 5 countries. Nvidia reportedly responded by re-running its entire order book through one compliance review line &mdash; an 8-week process long enough to push shipments into the next fiscal quarter." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c07a1f;
+    --accent-a-tint: #f7e6c9;
+    --accent-b: #3a5fa0;
+    --accent-b-tint: #dce4f5;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e8a84a;
+      --accent-a-tint: #3a2c12;
+      --accent-b: #7fa0e0;
+      --accent-b-tint: #1a2740;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e8a84a;
+    --accent-a-tint: #3a2c12;
+    --accent-b: #7fa0e0;
+    --accent-b-tint: #1a2740;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c07a1f;
+    --accent-a-tint: #f7e6c9;
+    --accent-b: #3a5fa0;
+    --accent-b-tint: #dce4f5;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .cq-header { margin-bottom: 4px; }
+  .cq-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .cq-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .cq-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .cq-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .cq-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .cq-run-btn {
+    border: none;
+    background: var(--accent-b);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .cq-run-btn:disabled { opacity: 0.6; cursor: default; }
+  .cq-slider-wrap { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 10px; }
+  .cq-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .cq-slider:disabled { opacity: 0.5; cursor: default; }
+  .cq-capacity-readout { font-size: 13px; color: var(--ink); font-weight: 700; min-width: 64px; text-align: right; }
+
+  .cq-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .cq-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .cq-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .cq-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .cq-stat-value { font-size: 15px; font-weight: 800; }
+
+  .cq-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .cq-readout { grid-template-columns: repeat(2, 1fr); }
+    .cq-controls { flex-direction: column; align-items: stretch; }
+    .cq-slider-wrap { width: 100%; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 8, 2026</span>
+    <span class="category-chip">EXPORT COMPLIANCE</span>
+  </div>
+  <h1>Washington Flagged 5 Countries for Chip Smuggling. Nvidia's Fix Just Froze AI Server Shipments Everywhere.</h1>
+  <p class="lede">On November 19, 2026, a new U.S. export rule added licensing requirements for advanced AI chips and servers headed to five countries. Nvidia's reported response wasn't a five-country fix &mdash; it was reportedly to send nearly its whole order book back through one shared compliance line.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Nikkei Asia reports that Nvidia directed server-making partners to halt shipments broadly after a Nov. 19 Bureau of Industry and Security rule added license requirements for advanced AI hardware bound for Indonesia, Malaysia, Singapore, Thailand and Brazil. Because the rule forces even previously cleared orders back through Nvidia's internal Global Trade Compliance review &mdash; a process reported to take about eight weeks &mdash; and because Nvidia's fiscal quarter reportedly closes around January 26, 2027, orders re-entering that single review line now risk missing the close, sliding revenue into the next fiscal year rather than erasing it. Nvidia has not issued its own public statement confirming the scope.
+  </div>
+
+  <div class="card">
+    <div class="cq-header">
+      <h2 class="cq-title">Run the line. Watch how one shared review gate decides who ships on time.</h2>
+      <p class="cq-caption mono">A simplified model: 24 illustrative orders (5 tagged as bound for the newly flagged countries, 19 for everywhere else) queue for ONE shared compliance review line, reported to take about 8 simulated weeks (56 days) per order. The dashed marker is Nvidia's reported fiscal-quarter close, ~68 simulated days out. Drag "review capacity" &mdash; how many orders the compliance team can work at once &mdash; then press Run. Order count and exact capacity are illustrative stand-ins; Nvidia hasn't disclosed its real order volume or team size. The point is the mechanic: a single serial gate, not the five named countries, decides how much backs up.</p>
+    </div>
+
+    <div class="cq-wrap" id="cq-wrap" tabindex="0" role="group" aria-label="Simulation of 24 orders queuing through one shared compliance review line with adjustable capacity, versus a day-68 deadline.">
+      <div class="cq-controls">
+        <button type="button" class="cq-run-btn" id="cq-run-btn">Run</button>
+        <div class="cq-slider-wrap">
+          <input type="range" class="cq-slider" id="cq-slider" min="2" max="12" step="1" value="4" aria-label="Compliance review capacity, concurrent orders" />
+          <span class="cq-capacity-readout mono tabular" id="cq-capacity-readout">4 slots</span>
+        </div>
+      </div>
+
+      <div class="cq-canvas-wrap">
+        <canvas id="cq-canvas" width="1160" height="460" role="img" aria-label="Diagram showing orders moving from a queue through a shared review line into either an on-time or slipped pile, against a day-68 deadline marker"></canvas>
+      </div>
+
+      <div class="cq-readout">
+        <div class="cq-stat">
+          <span class="cq-stat-label">Sim. day</span>
+          <span class="cq-stat-value tabular" id="cq-stat-day">0 / 100</span>
+        </div>
+        <div class="cq-stat">
+          <span class="cq-stat-label">Cleared on time</span>
+          <span class="cq-stat-value tabular" id="cq-stat-ontime" style="color:var(--accent-b);">0</span>
+        </div>
+        <div class="cq-stat">
+          <span class="cq-stat-label">Slipped past close</span>
+          <span class="cq-stat-value tabular" id="cq-stat-late" style="color:var(--accent-a);">0</span>
+        </div>
+        <div class="cq-stat">
+          <span class="cq-stat-label">Still queued</span>
+          <span class="cq-stat-value tabular" id="cq-stat-queued">24</span>
+        </div>
+      </div>
+      <div class="cq-detail mono" id="cq-detail">Press Run to send 24 orders through the line, or drag the capacity slider first.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Think of every Nvidia AI server as a shipping container trying to cross one border checkpoint. On November 19, 2026, the U.S. added five countries &mdash; Indonesia, Malaysia, Singapore, Thailand and Brazil &mdash; to the list of places that now need an export license before advanced AI chips and servers can ship there. The goal: stop GPUs from reaching China through friendly-looking middlemen in Southeast Asia.</p>
+      <p>Nvidia's reported reaction wasn't "add an extra stamp for shipments to those five countries." According to a Nikkei Asia report, the company told its server-making partners to halt shipments broadly, because the new rule means every pending order &mdash; including ones already cleared under the old rules &mdash; has to go back through Nvidia's internal compliance team for a fresh review. That team doesn't appear to have five separate lanes for five flagged countries. It has one lane, for everyone.</p>
+      <p>And that one lane is reportedly slow: the review is said to take around eight weeks per order. Nvidia's current financial quarter is reported to close around January 26. Do the math &mdash; an order re-entering the line now might not clear until well past that date. That doesn't erase the sale, but it does push the revenue into the next quarter. Multiple reports suggest the freeze reaches well beyond the five flagged countries, because the review line is shared by everyone.</p>
+      <p>The stakes: AI data centers worldwide are waiting on these servers. A single compliance bottleneck &mdash; not a chip shortage, not a factory problem &mdash; is, by these reports, rippling through the world's most valuable supply chain. Server suppliers are reportedly asking for up to 100% payment upfront just to keep building while they wait.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>On November 19, 2026, a Bureau of Industry and Security interim rule imposed new Export Administration Regulations license requirements on advanced AI accelerators and servers destined for Indonesia, Malaysia, Singapore, Thailand and Brazil &mdash; jurisdictions BIS has treated as transshipment risk points where hardware has allegedly been rerouted toward restricted end users in China. Under the EAR, a license determination isn't a simple destination-country lookup; exporters must assess end-user and end-use risk across the downstream chain, which is a judgment call rather than a fixed table.</p>
+      <p>Because that judgment sits with Nvidia's own Global Trade Compliance (GTC) function rather than an automated per-country system, Nikkei Asia reported that Nvidia directed manufacturing partners to halt server shipments broadly and re-run essentially its active order book &mdash; including orders already cleared under the pre-November 19 rules &mdash; back through GTC. That reads as a rational response to asymmetric risk: following an August 2026 Taiwan indictment of an Nvidia employee and eight others over alleged server smuggling to China, and a December Senate Banking Committee hearing where CEO Jensen Huang acknowledged supply-chain "leakages," the cost of a false clearance (civil penalties, possible criminal referral, reputational damage) now plausibly outweighs the cost of over-cautious delay.</p>
+      <p>GTC's review throughput is finite &mdash; reported at roughly eight weeks per cohort, covering documentation audit and counterparty due diligence. Nvidia's fiscal Q4 FY2027 is reported to close around January 26, 2027; under ASC 606, revenue recognizes on transfer of control, so any order re-entering review after roughly mid-December cannot complete an eight-week cycle before that date, shifting &mdash; not canceling &mdash; recognized revenue into fiscal 2028. Nvidia's own SEC filing discloses a new board-level National Security and Export Control Committee and an active search for a chief compliance officer, which reads as an attempt to scale what is, for now, a capacity-constrained serial bottleneck. Caveat: most operational details (halt scope, order volumes, review duration) trace to a single Nikkei Asia report that Nvidia has not independently confirmed on the record.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A single compliance bottleneck, not a chip or factory shortage, is reportedly gating delivery of the world's most in-demand hardware.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> In a regulated global hardware supply chain, the limiting resource isn't always silicon or assembly capacity &mdash; by these accounts, it's the review bandwidth of a compliance team.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://theinference.org/article/nikkei-nvidia-chip-shipments-have-effectively-halted-amid-us-export-control-checks" target="_blank" rel="noopener">The Inference, summarizing Nikkei Asia &mdash; "Nvidia chip shipments have effectively halted amid US export-control checks"</a></li>
+    <li><a href="https://www.benzinga.com/markets/tech/26/12/63827684/nvidia-ai-server-shipments-supply-chain" target="_blank" rel="noopener">Benzinga &mdash; "Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt"</a></li>
+    <li><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/" target="_blank" rel="noopener">TechCrunch &mdash; "Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling"</a></li>
+    <li><a href="https://cryptobriefing.com/nvidia-ai-server-suppliers-upfront-payments-export" target="_blank" rel="noopener">Crypto Briefing &mdash; "Nvidia AI server suppliers seek up to 100% upfront payments amid export delays"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var TOTAL_ORDERS = 24;
+    var FLAGGED_COUNT = 5;
+    var REVIEW_DURATION = 56;
+    var DEADLINE_DAY = 68;
+    var SIM_END_DAY = 100;
+    var ARRIVAL_SPAN_DAYS = 46;
+    var LOGICAL_W = 1160, LOGICAL_H = 460;
+    var STEP_MS = 85;
+
+    var canvas = document.getElementById('cq-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('cq-slider');
+    var capacityReadout = document.getElementById('cq-capacity-readout');
+    var runBtn = document.getElementById('cq-run-btn');
+    var statDay = document.getElementById('cq-stat-day');
+    var statOntime = document.getElementById('cq-stat-ontime');
+    var statLate = document.getElementById('cq-stat-late');
+    var statQueued = document.getElementById('cq-stat-queued');
+    var detailEl = document.getElementById('cq-detail');
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function seededRandom(seed) {
+      var x = Math.sin(seed * 999.17 + 12.9898) * 43758.5453;
+      return x - Math.floor(x);
+    }
+
+    function buildOrders() {
+      var flags = [];
+      for (var i = 0; i < TOTAL_ORDERS; i++) flags.push(i < FLAGGED_COUNT);
+      for (var j = flags.length - 1; j > 0; j--) {
+        var k = Math.floor(seededRandom(j) * (j + 1));
+        var tmp = flags[j]; flags[j] = flags[k]; flags[k] = tmp;
+      }
+      var list = [];
+      for (var n = 0; n < TOTAL_ORDERS; n++) {
+        list.push({
+          id: n,
+          flagged: flags[n],
+          arrivalDay: Math.round((n / (TOTAL_ORDERS - 1)) * ARRIVAL_SPAN_DAYS),
+          daysInReview: 0,
+          reviewStartDay: 0,
+          state: 'pending'
+        });
+      }
+      return list;
+    }
+
+    var orders, queue, slots, day, ontimeCount, lateCount, running, animId, capacity, lastStepTime;
+
+    function resetState() {
+      if (animId) { cancelAnimationFrame(animId); animId = null; }
+      orders = buildOrders();
+      queue = [];
+      day = 0;
+      ontimeCount = 0;
+      lateCount = 0;
+      running = false;
+      capacity = Number(slider.value);
+      slots = new Array(capacity).fill(null);
+      lastStepTime = null;
+    }
+
+    function tickDay() {
+      orders.forEach(function (o) {
+        if (o.state === 'pending' && o.arrivalDay === day) {
+          o.state = 'queued';
+          queue.push(o);
+        }
+      });
+      for (var s = 0; s < slots.length; s++) {
+        if (!slots[s] && queue.length) {
+          var o2 = queue.shift();
+          o2.state = 'review';
+          o2.reviewStartDay = day;
+          slots[s] = o2;
+        }
+      }
+      for (var s2 = 0; s2 < slots.length; s2++) {
+        var ord = slots[s2];
+        if (ord) {
+          ord.daysInReview = day - ord.reviewStartDay;
+          if (ord.daysInReview >= REVIEW_DURATION) {
+            ord.state = 'cleared';
+            if (day <= DEADLINE_DAY) { ontimeCount++; } else { lateCount++; }
+            slots[s2] = null;
+          }
+        }
+      }
+      day++;
+      if (day > SIM_END_DAY) {
+        var remaining = queue.length + slots.filter(Boolean).length;
+        lateCount += remaining;
+        queue = [];
+        slots = slots.map(function () { return null; });
+      }
+    }
+
+    function allClear() {
+      return queue.length === 0 && slots.every(function (s) { return !s; }) &&
+        !orders.some(function (o) { return o.state === 'pending'; });
+    }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textBaseline = 'alphabetic';
+
+      ctx.fillText('QUEUED (' + queue.length + ')', 24, 26);
+      ctx.fillText('IN REVIEW — SHARED LINE (capacity ' + capacity + ')', 330, 26);
+      ctx.fillText('CLEARED ON TIME', 790, 26);
+
+      var qx = 24, qy = 40, tile = 17, gap = 4, cols = 13;
+      queue.forEach(function (o, idx) {
+        var col = idx % cols, row = Math.floor(idx / cols);
+        var x = qx + col * (tile + gap), y = qy + row * (tile + gap);
+        ctx.fillStyle = c.surface;
+        ctx.fillRect(x, y, tile, tile);
+        ctx.lineWidth = o.flagged ? 2 : 1;
+        ctx.strokeStyle = o.flagged ? c.accentA : c.border;
+        ctx.strokeRect(x + 0.5, y + 0.5, tile - 1, tile - 1);
+      });
+
+      var rx = 330, ry = 40, rw = 430, rh = 330;
+      var slotH = rh / capacity;
+      for (var s = 0; s < capacity; s++) {
+        var sy = ry + s * slotH, pad = Math.min(3, slotH * 0.12);
+        var ord = slots[s];
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 1;
+        ctx.strokeRect(rx, sy + pad, rw, slotH - pad * 2);
+        if (ord) {
+          var tagSize = Math.min(14, slotH - pad * 4);
+          ctx.fillStyle = c.surface;
+          ctx.fillRect(rx + 6, sy + (slotH - tagSize) / 2, tagSize, tagSize);
+          ctx.lineWidth = ord.flagged ? 2 : 1;
+          ctx.strokeStyle = ord.flagged ? c.accentA : c.border;
+          ctx.strokeRect(rx + 6 + 0.5, sy + (slotH - tagSize) / 2 + 0.5, tagSize - 1, tagSize - 1);
+
+          var barX = rx + 6 + tagSize + 10, barW = rw - (tagSize + 10) - 90;
+          var barY = sy + slotH / 2 - 4, barH = 8;
+          ctx.fillStyle = c.border;
+          ctx.fillRect(barX, barY, barW, barH);
+          var frac = Math.min(1, ord.daysInReview / REVIEW_DURATION);
+          ctx.fillStyle = c.accentB;
+          ctx.fillRect(barX, barY, barW * frac, barH);
+
+          ctx.fillStyle = c.ink;
+          ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+          ctx.fillText('day ' + ord.daysInReview + '/' + REVIEW_DURATION, barX + barW + 8, sy + slotH / 2 + 3);
+        } else {
+          ctx.fillStyle = c.muted;
+          ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+          ctx.fillText('idle', rx + 10, sy + slotH / 2 + 3);
+        }
+      }
+
+      var cx = 790, topY = 40, topH = 155, botY = 225, botH = 155;
+      ctx.fillStyle = c.muted;
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillText('SLIPPED PAST CLOSE', cx, botY - 14);
+      ctx.strokeStyle = c.border;
+      ctx.beginPath();
+      ctx.moveTo(cx, botY - 24);
+      ctx.lineTo(1136, botY - 24);
+      ctx.stroke();
+
+      function drawPile(count, startX, startY, width, color) {
+        var pTile = 14, pGap = 3, pCols = Math.floor(width / (pTile + pGap));
+        for (var i = 0; i < count; i++) {
+          var col = i % pCols, row = Math.floor(i / pCols);
+          var x = startX + col * (pTile + pGap), y = startY + row * (pTile + pGap);
+          if (y > startY + 120) return;
+          ctx.fillStyle = color;
+          ctx.fillRect(x, y, pTile, pTile);
+        }
+      }
+      drawPile(ontimeCount, cx, topY + 10, 340, c.accentB);
+      drawPile(lateCount, cx, botY - 4, 340, c.accentA);
+
+      var tlY = 418, tlX0 = 24, tlX1 = 1136;
+      ctx.strokeStyle = c.border;
+      ctx.beginPath();
+      ctx.moveTo(tlX0, tlY);
+      ctx.lineTo(tlX1, tlY);
+      ctx.stroke();
+      ctx.fillStyle = c.muted;
+      ctx.font = '9px ui-monospace, SFMono-Regular, Menlo, monospace';
+      [0, 20, 40, 60, 80, 100].forEach(function (d) {
+        var x = tlX0 + (d / SIM_END_DAY) * (tlX1 - tlX0);
+        ctx.beginPath();
+        ctx.moveTo(x, tlY - 3);
+        ctx.lineTo(x, tlY + 3);
+        ctx.stroke();
+        ctx.fillText('d' + d, x - 8, tlY + 16);
+      });
+
+      var deadlineX = tlX0 + (DEADLINE_DAY / SIM_END_DAY) * (tlX1 - tlX0);
+      ctx.save();
+      ctx.setLineDash([4, 4]);
+      ctx.strokeStyle = c.accentA;
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(deadlineX, 32);
+      ctx.lineTo(deadlineX, tlY + 3);
+      ctx.stroke();
+      ctx.restore();
+      ctx.fillStyle = c.accentA;
+      ctx.font = 'bold 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillText('Q4 CLOSE (~JAN 26)', deadlineX - 58, 30);
+
+      var playX = tlX0 + (Math.min(day, SIM_END_DAY) / SIM_END_DAY) * (tlX1 - tlX0);
+      ctx.strokeStyle = c.ink;
+      ctx.lineWidth = 1.3;
+      ctx.beginPath();
+      ctx.moveTo(playX, 395);
+      ctx.lineTo(playX, tlY + 3);
+      ctx.stroke();
+
+      statDay.textContent = Math.min(day, SIM_END_DAY) + ' / ' + SIM_END_DAY;
+      statOntime.textContent = String(ontimeCount);
+      statLate.textContent = String(lateCount);
+      statQueued.textContent = String(queue.length + slots.filter(Boolean).length);
+    }
+
+    function finalMessage() {
+      return 'With ' + capacity + ' review slot' + (capacity === 1 ? '' : 's') + ': ' + ontimeCount + ' of ' + TOTAL_ORDERS +
+        ' orders cleared before the Jan 26 close. ' + lateCount + ' slipped into the next fiscal quarter — even though only ' + FLAGGED_COUNT +
+        ' of the 24 were ever bound for the newly flagged countries.';
+    }
+
+    function animate(ts) {
+      if (!running) return;
+      if (lastStepTime === null) lastStepTime = ts;
+      if (ts - lastStepTime >= STEP_MS) {
+        lastStepTime = ts;
+        tickDay();
+        draw();
+        if (day > SIM_END_DAY || allClear()) {
+          running = false;
+          runBtn.textContent = 'Reset';
+          runBtn.disabled = false;
+          detailEl.textContent = finalMessage();
+          return;
+        }
+      }
+      animId = requestAnimationFrame(animate);
+    }
+
+    slider.addEventListener('input', function () {
+      var v = slider.value;
+      capacityReadout.textContent = v + (v === '1' ? ' slot' : ' slots');
+      if (runBtn.textContent !== 'Running…') {
+        resetState();
+        draw();
+        runBtn.textContent = 'Run';
+        detailEl.textContent = 'Press Run to send ' + TOTAL_ORDERS + ' orders through the line, or drag the capacity slider first.';
+      }
+    });
+
+    runBtn.addEventListener('click', function () {
+      if (runBtn.textContent === 'Reset') {
+        resetState();
+        draw();
+        runBtn.textContent = 'Run';
+        slider.disabled = false;
+        detailEl.textContent = 'Press Run to send ' + TOTAL_ORDERS + ' orders through the line, or drag the capacity slider first.';
+        return;
+      }
+      if (reduceMotion) {
+        while (!(day > SIM_END_DAY || allClear())) { tickDay(); }
+        draw();
+        runBtn.textContent = 'Reset';
+        detailEl.textContent = finalMessage();
+        return;
+      }
+      running = true;
+      slider.disabled = true;
+      runBtn.textContent = 'Running…';
+      lastStepTime = null;
+      animId = requestAnimationFrame(animate);
+    });
+
+    document.addEventListener('ss-theme-changed', draw);
+
+    setupCanvasDPR();
+    resetState();
+    if (reduceMotion) {
+      while (!(day > SIM_END_DAY || allClear())) { tickDay(); }
+      runBtn.textContent = 'Reset';
+      detailEl.textContent = finalMessage();
+    }
+    draw();
+  })();
+</script>
+</body>
+</html>
