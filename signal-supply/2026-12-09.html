@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-09","category":"AI INFRASTRUCTURE","headline":"Americans Have Blocked or Delayed $198 Billion in AI Data Centers This Year. None of It Was China's Doing","summary":"Local opposition — zoning fights, water-rights objections, outright bans — blocked or delayed at least $198 billion in U.S. AI data-center projects in H1 2026, already surpassing all of 2025. Unlike this year's chip, mineral, and tariff stories, this bottleneck is entirely domestic: city councils, not Beijing.","whyItMatters":"The AI boom's most consistent 2026 bottleneck wasn't a chip, a mineral, or a tariff — it was a city council vote, and that unpredictability is now priced into where hyperscalers build."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Americans Have Blocked or Delayed $198 Billion in AI Data Centers This Year. None of It Was China's Doing</title>
+<meta name="description" content="Local zoning fights and bans blocked or delayed $198 billion in U.S. AI data-center projects in six months &mdash; already more than all of 2025. No chip shortage, no export rule, no China. Just neighbors." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b1472c;
+    --accent-a-tint: #f4ddd3;
+    --accent-b: #2f6f68;
+    --accent-b-tint: #d9ece9;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e08a68;
+      --accent-a-tint: #3a2419;
+      --accent-b: #6fc9bd;
+      --accent-b-tint: #16302c;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e08a68;
+    --accent-a-tint: #3a2419;
+    --accent-b: #6fc9bd;
+    --accent-b-tint: #16302c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b1472c;
+    --accent-a-tint: #f4ddd3;
+    --accent-b: #2f6f68;
+    --accent-b-tint: #d9ece9;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .tl-header { margin-bottom: 4px; }
+  .tl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .tl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .tl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .tl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .tl-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .tl-run-btn {
+    border: none;
+    background: var(--accent-b);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .tl-run-btn:disabled { opacity: 0.6; cursor: default; }
+  .tl-slider-wrap { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 10px; }
+  .tl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .tl-date-readout { font-size: 13px; color: var(--ink); font-weight: 700; min-width: 90px; text-align: right; }
+
+  .tl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .tl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .tl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .tl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .tl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .tl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .tl-readout { grid-template-columns: repeat(2, 1fr); }
+    .tl-controls { flex-direction: column; align-items: stretch; }
+    .tl-slider-wrap { width: 100%; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 9, 2026</span>
+    <span class="category-chip">AI INFRASTRUCTURE</span>
+  </div>
+  <h1>Americans Have Blocked or Delayed $198 Billion in AI Data Centers This Year. None of It Was China's Doing.</h1>
+  <p class="lede">In the first six months of 2026 alone, at least 120 U.S. data-center projects worth a combined $198 billion were blocked or delayed &mdash; not by a chip shortage, an export rule, or a tariff, but by neighbors showing up to zoning meetings. The tally is still climbing, and nobody in Beijing had anything to do with it.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Every AI data center eventually has to clear a local approval gauntlet &mdash; a planning commission, a water utility, a county board, sometimes a town-wide referendum &mdash; and that gauntlet has more veto points than almost any other link in the AI supply chain. Data Center Watch, a tracking group whose numbers are cited across multiple outlets, counted at least 75 U.S. projects worth $130 billion blocked or delayed in Q1 2026 alone &mdash; already matching all of 2025 &mdash; plus another 45 projects worth $68 billion in Q2, for a six-month total near $198 billion. A Gallup poll in March found 71% of Americans opposed building a data center in their own area, and by May at least 69 local governments had passed outright bans or moratoriums. None of that requires a shortage of anything: a few dozen residents at one public hearing can do what an embargo cannot.
+  </div>
+
+  <div class="card">
+    <div class="tl-header">
+      <h2 class="tl-title">Watch six months of local pushback add up</h2>
+      <p class="tl-caption mono">A running tally built from the two confirmed Data Center Watch checkpoints: $130B blocked/delayed across 75 projects by the end of Q1 2026, rising to a cumulative $198B across 120 projects by the end of Q2/H1. The line between those two checkpoints is a straight-line estimate &mdash; the underlying reports only publish quarterly, not weekly. Past June the line turns dashed: H2 2026 totals haven't been published as of this writing, so nothing further is claimed. Drag the scrubber to any date or press Play.</p>
+    </div>
+
+    <div class="tl-wrap" id="tl-wrap" tabindex="0" role="group" aria-label="Timeline chart of cumulative dollar value of U.S. data center projects blocked or delayed by local opposition through 2026, with a scrubber control">
+      <div class="tl-controls">
+        <button type="button" class="tl-run-btn" id="tl-run-btn">Play</button>
+        <div class="tl-slider-wrap">
+          <input type="range" class="tl-slider" id="tl-slider" min="1" max="343" step="1" value="1" aria-label="Day of 2026, from January 1 to December 9" />
+          <span class="tl-date-readout mono tabular" id="tl-date-readout">Jan 1</span>
+        </div>
+      </div>
+
+      <div class="tl-canvas-wrap">
+        <canvas id="tl-canvas" width="1160" height="420" role="img" aria-label="Area chart of cumulative dollars blocked or delayed, climbing from zero in January to $198 billion by end of June, then continuing dashed and flat through December since newer totals are not yet published"></canvas>
+      </div>
+
+      <div class="tl-readout">
+        <div class="tl-stat">
+          <span class="tl-stat-label">Blocked / delayed</span>
+          <span class="tl-stat-value tabular" id="tl-stat-dollars" style="color:var(--accent-a);">$0B</span>
+        </div>
+        <div class="tl-stat">
+          <span class="tl-stat-label">Projects affected</span>
+          <span class="tl-stat-value tabular" id="tl-stat-projects">0</span>
+        </div>
+        <div class="tl-stat">
+          <span class="tl-stat-label">Gallup: oppose nearby</span>
+          <span class="tl-stat-value tabular" id="tl-stat-gallup">&mdash;</span>
+        </div>
+        <div class="tl-stat">
+          <span class="tl-stat-label">Local bans in place</span>
+          <span class="tl-stat-value tabular" id="tl-stat-bans" style="color:var(--accent-b);">0</span>
+        </div>
+      </div>
+      <div class="tl-detail mono" id="tl-detail">Press Play to run the year forward, or drag the scrubber to any date.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Picture a company trying to build a billion-dollar facility. It has the money, the land, the equipment on order. The one thing it doesn't fully control is a Tuesday-night meeting at the county courthouse. That's the position dozens of AI data-center developers found themselves in throughout 2026. Data Center Watch, a group that tracks public records nationwide, counted at least 75 U.S. data-center projects worth about $130 billion that got blocked or delayed in just the first three months of the year &mdash; already as many as all of 2025 combined. By the end of June, the running total had grown to roughly 120 projects worth $198 billion.</p>
+      <p>What's driving it isn't sabotage or a supply crunch. It's ordinary neighbors worried about three things: their electricity bill (a nearby data center can push up local power rates), their water (some cooling systems draw millions of gallons a day), and the constant hum of industrial cooling fans next door. A Gallup poll in March found 71% of Americans opposed having a data center built in their own area, and by May at least 69 towns and counties had passed outright bans or pauses.</p>
+      <p>The twist: this isn't one big national "no." Neighboring towns often land on opposite answers &mdash; Cheyenne, Wyoming voted down a moratorium 9-1 the same year Apex, North Carolina passed one unanimously. That unpredictability, more than any single ban, is what's rattling developers: you can price in a tariff in advance, but you can't easily price in which of thousands of county boards turns against you next.</p>
+      <p>The stakes: every gigawatt of AI compute that Nvidia, OpenAI, and the hyperscalers are planning still needs a physical home. In 2026, the hardest part of finding one increasingly wasn't the chips or the power plant &mdash; it was convincing the people next door to say yes.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Siting a hyperscale data center requires clearing a sequence of independent, often uncoordinated approval gates: local zoning or special-use permits, water allocation agreements (frequently with a separate municipal or regional utility), electrical interconnection review, and in many jurisdictions a discretionary county-commission or city-council vote, sometimes paired with a ballot referendum. Each gate is a distinct veto point, and unlike a federal permitting track, there's no single standard a developer can satisfy once and reuse nationwide. Data Center Watch's tracking &mdash; cited across Tom's Hardware, Forbes, and Yahoo Finance &mdash; put Q1 2026 blocked-or-delayed project value at roughly $130 billion across 75 projects, with another $68 billion across 45 projects added in Q2, for a six-month cumulative total near $198 billion. Those are the only two confirmed quarterly checkpoints as of this writing; H2 figures have not been published.</p>
+      <p>What makes this bottleneck structurally different from an export-control rule is that opposition capture requires no supermajority: a motivated minority turning out at a single hearing can delay or kill a project a majority of residents might otherwise tolerate. Gallup's March 2026 survey found 71% national opposition to local siting in the abstract, yet outcomes at the municipal level are wildly inconsistent &mdash; Cheyenne, WY rejected a moratorium 9-1; Memphis split 6-6; Apex, NC passed a 12-month ban unanimously; a developer in Monterey Park, CA withdrew voluntarily after sustained pushback. That variance, not a uniform rejection rate, is the real signal: it makes siting risk difficult to underwrite, which is itself a cost.</p>
+      <p>Scale matters for context: Industrial Info Resources estimates the announced U.S. data-center investment pipeline at roughly $2.4 trillion through 2028, so $198 billion blocked or delayed is still a minority of total planned capital. But the figure nearly doubled quarter-over-quarter in cumulative terms (adding $68B on top of $130B), and local bans went from scattered to at least 69 jurisdictions by May. Developers are responding by shifting toward lower-opposition sites &mdash; former industrial land, rural counties with existing transmission &mdash; and front-loading community-benefit agreements before filing permits, treating local consent as a line item rather than a formality.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> The AI boom's most consistent 2026 bottleneck wasn't a chip, a mineral, or a tariff &mdash; it was a city council vote, and developers are now building that unpredictability into where they site projects.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Local consent, not component availability, was 2026's most variance-heavy input to data-center delivery timelines &mdash; and unlike a tariff schedule, it can't be modeled from a single national number.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/more-than-75-data-center-build-outs-worth-usd130-billion-have-been-successfully-blocked-in-the-first-four-months-of-2026-bipartisan-opposition-mounts-nationwide-over-fears-of-soaring-power-and-water-costs" target="_blank" rel="noopener">Tom's Hardware &mdash; "More Than 75 Data Center Build-Outs Worth $130 Billion Have Been Successfully Blocked"</a></li>
+    <li><a href="https://finance.yahoo.com/technology/ai/articles/ai-data-centers-face-68-163938652.html" target="_blank" rel="noopener">Yahoo Finance &mdash; "AI Data Centers Face $68 Billion Wave of Community Opposition"</a></li>
+    <li><a href="https://www.digitalinformationworld.com/2026/11/us-data-center-projects-face-198.html" target="_blank" rel="noopener">Digital Information World &mdash; "U.S. Data Center Projects Face $198 Billion Setback Amid Local Opposition"</a></li>
+    <li><a href="https://www.forbes.com/sites/robertszczerba/2026/07/22/130-billion-in-ai-data-centers-stalled-the-bottleneck-is-consent/" target="_blank" rel="noopener">Forbes &mdash; "$130 Billion In AI Data Centers Stalled. The Bottleneck Is Consent"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var DAY_Q1 = 90;   // Mar 31, 2026
+    var DAY_H1 = 181;  // Jun 30, 2026
+    var DAY_TODAY = 343; // Dec 9, 2026
+    var DOLLARS_Q1 = 130, PROJECTS_Q1 = 75;
+    var DOLLARS_H1 = 198, PROJECTS_H1 = 120;
+    var GALLUP_DAY = 75;   // mid-March 2026
+    var BANS_DAY = 151;    // end of May 2026
+    var BANS_COUNT = 69;
+    var LOGICAL_W = 1160, LOGICAL_H = 420;
+    var STEP_MS = 30;
+    var DAYS_PER_FRAME = 2;
+
+    var MONTH_TICKS = [
+      { day: 1, label: 'Jan' }, { day: 32, label: 'Feb' }, { day: 60, label: 'Mar' },
+      { day: 91, label: 'Apr' }, { day: 121, label: 'May' }, { day: 152, label: 'Jun' },
+      { day: 182, label: 'Jul' }, { day: 213, label: 'Aug' }, { day: 244, label: 'Sep' },
+      { day: 274, label: 'Oct' }, { day: 305, label: 'Nov' }, { day: 335, label: 'Dec' }
+    ];
+
+    var canvas = document.getElementById('tl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('tl-slider');
+    var dateReadout = document.getElementById('tl-date-readout');
+    var runBtn = document.getElementById('tl-run-btn');
+    var statDollars = document.getElementById('tl-stat-dollars');
+    var statProjects = document.getElementById('tl-stat-projects');
+    var statGallup = document.getElementById('tl-stat-gallup');
+    var statBans = document.getElementById('tl-stat-bans');
+    var detailEl = document.getElementById('tl-detail');
+
+    var day = 1, running = false, animId = null;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function dollarsAt(d) {
+      if (d <= DAY_Q1) return DOLLARS_Q1 * (d / DAY_Q1);
+      if (d <= DAY_H1) return DOLLARS_Q1 + (DOLLARS_H1 - DOLLARS_Q1) * ((d - DAY_Q1) / (DAY_H1 - DAY_Q1));
+      return DOLLARS_H1;
+    }
+    function projectsAt(d) {
+      if (d <= DAY_Q1) return PROJECTS_Q1 * (d / DAY_Q1);
+      if (d <= DAY_H1) return PROJECTS_Q1 + (PROJECTS_H1 - PROJECTS_Q1) * ((d - DAY_Q1) / (DAY_H1 - DAY_Q1));
+      return PROJECTS_H1;
+    }
+
+    function dayToLabel(d) {
+      var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      var cum = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334, 365];
+      for (var m = 0; m < 12; m++) {
+        if (d <= cum[m + 1]) return months[m] + ' ' + (d - cum[m]);
+      }
+      return 'Dec 31';
+    }
+
+    function xForDay(d, plotX0, plotX1) {
+      return plotX0 + (d / DAY_TODAY) * (plotX1 - plotX0);
+    }
+    function yForDollars(v, plotY0, plotY1, maxVal) {
+      return plotY1 - (v / maxVal) * (plotY1 - plotY0);
+    }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var plotX0 = 50, plotX1 = 1130, plotY0 = 30, plotY1 = 330;
+      var maxVal = 250;
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText('CUMULATIVE $ BLOCKED / DELAYED (BILLIONS)', plotX0, 18);
+
+      [0, 50, 100, 150, 200, 250].forEach(function (v) {
+        var y = yForDollars(v, plotY0, plotY1, maxVal);
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(plotX0, y);
+        ctx.lineTo(plotX1, y);
+        ctx.stroke();
+        ctx.fillStyle = c.muted;
+        ctx.fillText('$' + v + 'B', 4, y + 3);
+      });
+
+      MONTH_TICKS.forEach(function (t) {
+        var x = xForDay(t.day, plotX0, plotX1);
+        ctx.strokeStyle = c.border;
+        ctx.beginPath();
+        ctx.moveTo(x, plotY1);
+        ctx.lineTo(x, plotY1 + 4);
+        ctx.stroke();
+        ctx.fillStyle = c.muted;
+        ctx.fillText(t.label, x - 8, plotY1 + 16);
+      });
+
+      // solid confirmed segment: day 1 -> DAY_H1
+      ctx.beginPath();
+      ctx.moveTo(xForDay(1, plotX0, plotX1), yForDollars(0, plotY0, plotY1, maxVal));
+      for (var d = 1; d <= DAY_H1; d += 2) {
+        ctx.lineTo(xForDay(d, plotX0, plotX1), yForDollars(dollarsAt(d), plotY0, plotY1, maxVal));
+      }
+      ctx.lineTo(xForDay(DAY_H1, plotX0, plotX1), plotY1);
+      ctx.lineTo(xForDay(1, plotX0, plotX1), plotY1);
+      ctx.closePath();
+      ctx.fillStyle = c.accentATint;
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.moveTo(xForDay(1, plotX0, plotX1), yForDollars(0, plotY0, plotY1, maxVal));
+      for (var d2 = 1; d2 <= DAY_H1; d2 += 2) {
+        ctx.lineTo(xForDay(d2, plotX0, plotX1), yForDollars(dollarsAt(d2), plotY0, plotY1, maxVal));
+      }
+      ctx.strokeStyle = c.accentA;
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      // dashed open-ended segment: DAY_H1 -> DAY_TODAY (flat, unconfirmed)
+      ctx.save();
+      ctx.setLineDash([5, 5]);
+      ctx.strokeStyle = c.accentA;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(xForDay(DAY_H1, plotX0, plotX1), yForDollars(DOLLARS_H1, plotY0, plotY1, maxVal));
+      ctx.lineTo(xForDay(DAY_TODAY, plotX0, plotX1), yForDollars(DOLLARS_H1, plotY0, plotY1, maxVal));
+      ctx.stroke();
+      ctx.restore();
+
+      ctx.fillStyle = c.muted;
+      ctx.font = '9px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillText('H2 totals not yet published', xForDay(DAY_H1, plotX0, plotX1) + 6, yForDollars(DOLLARS_H1, plotY0, plotY1, maxVal) - 8);
+
+      // checkpoint markers
+      [{ d: DAY_Q1, v: DOLLARS_Q1, label: 'Q1 close: $130B / 75 projects' },
+       { d: DAY_H1, v: DOLLARS_H1, label: 'H1 close: $198B / 120 projects' }].forEach(function (cp) {
+        var x = xForDay(cp.d, plotX0, plotX1), y = yForDollars(cp.v, plotY0, plotY1, maxVal);
+        ctx.fillStyle = c.accentA;
+        ctx.beginPath();
+        ctx.arc(x, y, 4, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      // annotation flags
+      [{ d: GALLUP_DAY, label: 'Gallup: 71% oppose' }, { d: BANS_DAY, label: '69 local bans' }].forEach(function (a) {
+        var x = xForDay(a.d, plotX0, plotX1);
+        ctx.strokeStyle = c.accentB;
+        ctx.lineWidth = 1;
+        ctx.setLineDash([2, 3]);
+        ctx.beginPath();
+        ctx.moveTo(x, plotY0);
+        ctx.lineTo(x, plotY1);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.save();
+        ctx.translate(x + 10, plotY0 + 10);
+        ctx.rotate(0);
+        ctx.fillStyle = c.accentB;
+        ctx.font = 'bold 9px ui-monospace, SFMono-Regular, Menlo, monospace';
+        ctx.fillText(a.label, 0, 0);
+        ctx.restore();
+      });
+
+      // playhead
+      var playX = xForDay(Math.min(day, DAY_TODAY), plotX0, plotX1);
+      ctx.strokeStyle = c.ink;
+      ctx.lineWidth = 1.3;
+      ctx.beginPath();
+      ctx.moveTo(playX, plotY0);
+      ctx.lineTo(playX, plotY1);
+      ctx.stroke();
+      ctx.fillStyle = c.ink;
+      ctx.beginPath();
+      ctx.arc(playX, yForDollars(dollarsAt(day), plotY0, plotY1, maxVal), 4, 0, Math.PI * 2);
+      ctx.fill();
+
+      var dollars = dollarsAt(day), projects = projectsAt(day);
+      statDollars.textContent = '$' + Math.round(dollars) + 'B';
+      statProjects.textContent = String(Math.round(projects));
+      statGallup.textContent = day >= GALLUP_DAY ? '71%' : '—';
+      statBans.textContent = day >= BANS_DAY ? String(BANS_COUNT) : '0';
+      dateReadout.textContent = dayToLabel(day);
+    }
+
+    function finalMessage() {
+      return 'By end of H1 2026: $198B across 120 projects blocked or delayed — already more than all of 2025, with 69 local bans in place and 71% of Americans opposed to a data center nearby. H2 figures were not yet published as of Dec 9.';
+    }
+
+    function animate() {
+      if (!running) return;
+      day += DAYS_PER_FRAME;
+      if (day >= DAY_TODAY) {
+        day = DAY_TODAY;
+        slider.value = day;
+        draw();
+        running = false;
+        runBtn.textContent = 'Reset';
+        detailEl.textContent = finalMessage();
+        return;
+      }
+      slider.value = day;
+      draw();
+      animId = setTimeout(animate, STEP_MS);
+    }
+
+    slider.addEventListener('input', function () {
+      day = Number(slider.value);
+      if (running) { running = false; runBtn.textContent = 'Play'; if (animId) clearTimeout(animId); }
+      draw();
+      detailEl.textContent = day >= DAY_TODAY ? finalMessage() : 'Scrubbing to ' + dayToLabel(day) + '. Press Play to keep running forward.';
+    });
+
+    runBtn.addEventListener('click', function () {
+      if (runBtn.textContent === 'Reset') {
+        day = 1;
+        slider.value = 1;
+        draw();
+        runBtn.textContent = 'Play';
+        detailEl.textContent = 'Press Play to run the year forward, or drag the scrubber to any date.';
+        return;
+      }
+      if (reduceMotion) {
+        day = DAY_TODAY;
+        slider.value = day;
+        draw();
+        runBtn.textContent = 'Reset';
+        detailEl.textContent = finalMessage();
+        return;
+      }
+      running = true;
+      runBtn.textContent = 'Running…';
+      animate();
+    });
+
+    document.addEventListener('ss-theme-changed', draw);
+
+    setupCanvasDPR();
+    if (reduceMotion) {
+      day = DAY_TODAY;
+      slider.value = day;
+      runBtn.textContent = 'Reset';
+      detailEl.textContent = finalMessage();
+    }
+    draw();
+  })();
+</script>
+</body>
+</html>
