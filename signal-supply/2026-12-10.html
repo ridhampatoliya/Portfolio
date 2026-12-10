@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-10","category":"SUBSTRATE MATERIALS","headline":"AI Chips Have Outgrown Plastic. The World's Only Glass-Substrate Factory Is Still Cracking Hundreds of Panels at a Time","summary":"AI chip packages have outgrown the plastic substrate underneath them — bigger packages bow and crack solder joints as chip and substrate expand at different rates when heated. Glass fixes the mismatch, but the world's only dedicated glass-substrate factory, in Georgia, has reportedly been breaking hundreds of panels at a time getting there.","whyItMatters":"Whoever solves glass-substrate manufacturing first owns a brand-new chokepoint sitting underneath every future AI chip package — and right now that's one struggling factory in Georgia."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; AI Chips Have Outgrown Plastic. The World's Only Glass-Substrate Factory Is Still Cracking Hundreds of Panels at a Time</title>
+<meta name="description" content="AI chip packages have grown too big for their plastic substrate &mdash; the mismatch bows the package and cracks solder joints. Glass fixes it, but the world's only dedicated glass-substrate plant keeps breaking its own panels getting there." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #ad6a1f;
+    --accent-a-tint: #f3e3cd;
+    --accent-b: #3c7ea4;
+    --accent-b-tint: #d9eaf1;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e3a765;
+      --accent-a-tint: #3a2a14;
+      --accent-b: #7ec4e3;
+      --accent-b-tint: #152a35;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e3a765;
+    --accent-a-tint: #3a2a14;
+    --accent-b: #7ec4e3;
+    --accent-b-tint: #152a35;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #ad6a1f;
+    --accent-a-tint: #f3e3cd;
+    --accent-b: #3c7ea4;
+    --accent-b-tint: #d9eaf1;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .wl-run-btn {
+    border: none;
+    background: var(--accent-b);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-run-btn:disabled { opacity: 0.6; cursor: default; }
+  .wl-material-toggle { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; padding: 3px; background: var(--surface); gap: 2px; flex-shrink: 0; }
+  .wl-material-toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .wl-material-toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .wl-slider-wrap { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 10px; }
+  .wl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .wl-size-readout { font-size: 13px; color: var(--ink); font-weight: 700; min-width: 70px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+    .wl-material-toggle { align-self: flex-start; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 10, 2026</span>
+    <span class="category-chip">SUBSTRATE MATERIALS</span>
+  </div>
+  <h1>AI Chips Have Outgrown Plastic. The World's Only Glass-Substrate Factory Is Still Cracking Hundreds of Panels at a Time.</h1>
+  <p class="lede">For sixty years, every chip has ridden on a plastic-and-fiberglass board that flexes a little under heat and gets away with it. AI packages have finally outgrown that tolerance &mdash; so glass, proposed as a substrate material for over a decade, is going into production for real, starting at one $600 million plant in Covington, Georgia that keeps breaking its own product.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Every chip package has to expand and contract in step with the silicon sitting on top of it as it heats to roughly 250&deg;C during soldering and cools back down. Plastic substrates expand four to five times faster than silicon does; past roughly a credit-card-sized footprint, that mismatch bows the whole package enough to pop solder joints. Glass can be engineered to expand almost exactly like silicon instead &mdash; which is why Absolics' factory in Georgia, Intel, Samsung, and three of the world's glass majors (Corning, AGC, Nippon Electric Glass) are all racing to make it manufacturable at AI-chip scale. Whoever gets there first owns a brand-new chokepoint sitting underneath every advanced chip package that follows.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Warp Lab: watch a chip package bend during solder reflow</h2>
+      <p class="wl-caption mono">Bow is modeled as proportional to the chip&ndash;substrate CTE mismatch &times; the temperature swing &times; package size squared &mdash; a simplified, illustrative formula, not a literal engineering simulation, calibrated so organic and glass land near Intel's reported February 2026 test figures at a 100mm span (glass &lt;20&micro;m, organic &gt;50&micro;m). Bend on screen is exaggerated roughly 250&times; to be visible at all. Pick a material, drag the size slider, and press Run to heat the package up to a simulated reflow peak (~250&deg;C). Press Reset to cool it back to room temperature and try another size or material.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Interactive diagram of a chip package bowing during a simulated thermal reflow cycle, with controls for substrate material and package size">
+      <div class="wl-controls">
+        <button type="button" class="wl-run-btn" id="wl-run-btn">Run reflow cycle</button>
+        <div class="wl-material-toggle" role="group" aria-label="Substrate material">
+          <button type="button" id="wl-btn-organic" aria-pressed="true">Organic (ABF)</button>
+          <button type="button" id="wl-btn-glass" aria-pressed="false">Glass core</button>
+        </div>
+        <div class="wl-slider-wrap">
+          <input type="range" class="wl-slider" id="wl-slider" min="40" max="140" step="5" value="100" aria-label="Package size in millimeters, from 40 to 140" />
+          <span class="wl-size-readout mono tabular" id="wl-size-readout">100mm</span>
+        </div>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="360" role="img" aria-label="Side view of a chip package bowing as temperature rises during simulated solder reflow and falls back during cooling, with solder-ball markers along the substrate edge"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Temperature</span>
+          <span class="wl-stat-value tabular" id="wl-stat-temp">25&deg;C</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">CTE mismatch</span>
+          <span class="wl-stat-value tabular" id="wl-stat-cte">12 ppm/&deg;C</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Package bow</span>
+          <span class="wl-stat-value tabular" id="wl-stat-bow" style="color:var(--accent-a);">0&micro;m</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Status</span>
+          <span class="wl-stat-value" id="wl-stat-status" style="color:var(--accent-b);">Flat</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">Press Run to heat the package through a simulated reflow cycle, or drag the slider to change package size.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Every chip sits on a little circuit board of its own called a substrate &mdash; it fans thousands of microscopic connections from the chip's underside out to pads big enough for the motherboard below to grab onto. That substrate has almost always been a sandwich of woven fiberglass cloth and epoxy resin: cheap, decent, boring in the best way. The problem: when you solder a chip onto it, the whole thing gets heated to around 250&deg;C and then cooled back to room temperature. Silicon barely changes size when that happens. The plastic substrate underneath it changes size four or five times more. Over a small chip, that mismatch doesn't matter. Past roughly the footprint of a credit card, the whole package starts to bow &mdash; like a drying leaf curling at the edges &mdash; and the solder joints at the edges can crack open.</p>
+      <p>That used to be a niche problem, because most chips were small. AI accelerators aren't: a single modern AI chip package can combine several compute dies with towers of stacked memory, spread across an area well beyond that old safe zone. The fix the industry has landed on is swapping the plastic core for glass, which can be engineered to expand almost exactly like silicon &mdash; so the bow problem mostly goes away, even on a much bigger package.</p>
+      <p>The catch: making glass substrates at the size and volume AI chips need is hard, and right now almost nobody can do it. The one dedicated factory trying, run by a company called Absolics (a joint venture tied to Korea's SKC) in Covington, Georgia, got $75 million in CHIPS Act funding toward its $600 million build-out. According to MIT Technology Review's reporting, its early production runs broke hundreds of glass panels every couple of days &mdash; glass is brittle, and the copper wiring drilled through it expands at a different rate than the glass itself, cracking it from the inside. Absolics says it's targeting real mass production by the end of this year.</p>
+      <p>Intel, Samsung, and the glass industry's own giants &mdash; Corning, AGC, and Nippon Electric Glass &mdash; are all chasing the same prize. Whoever reliably mass-produces this first becomes the next company standing between you and your next AI chip.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>The underlying problem is a coefficient-of-thermal-expansion (CTE) mismatch. Silicon's CTE runs roughly 2.6&ndash;3.1 ppm/&deg;C; the epoxy-resin, woven-glass-fiber (ABF-type) organic substrates used in advanced packaging today run roughly 12&ndash;17 ppm/&deg;C &mdash; four to five times higher. Through reflow soldering (~245&ndash;260&deg;C) and subsequent thermal cycling in service, die and substrate expand and contract at different rates. Below roughly a 70&times;70mm footprint &mdash; a reliability limit cited by at least one substrate vendor &mdash; the resulting strain is tolerable. Beyond it, differential expansion bows the whole assembly, concentrating stress at peripheral solder joints until they open. AI packages, which now combine multiple compute tiles with stacked HBM across ever-larger reticle-exceeding areas, are running straight into that ceiling.</p>
+      <p>Glass is attractive because its CTE is tunable through composition to sit close to silicon's &mdash; roughly 5&ndash;8 ppm/&deg;C depending on formulation &mdash; cutting the mismatch to roughly a third of organic's or less. Intel reported its "Thick Core" glass substrate held warpage under 20 micrometers across a 100mm span in internal February 2026 testing, versus more than 50 micrometers for an equivalent organic substrate; Amkor and STATS ChipPAC separately reported 30&ndash;40% lower substrate-level warpage with a thinner glass core versus their organic baseline, per a SemiAnalysis conference review. Glass panels are also flatter and smoother at scale, allowing finer, denser redistribution-layer routing without the stitching and yield penalties organic substrates incur at large sizes.</p>
+      <p>Glass isn't a clean upgrade, though. It's brittle, and copper through-glass vias (TGVs) &mdash; needed to route signals vertically through the core &mdash; expand faster than the surrounding glass under heat, a secondary CTE mismatch that can crack the glass from the inside out. That's reportedly a factor in why Absolics' Covington, GA line &mdash; the first dedicated glass-substrate factory, backed by $600M in capital including $75M in CHIPS Act funds &mdash; broke hundreds of panels every couple of days during early production runs, per MIT Technology Review. Absolics is targeting mass production by end-2026, with reported (unconfirmed by primary sources) qualification work tied to AMD and AWS. Intel, Samsung/Rapidus, and upstream glass suppliers Corning, AGC, Nippon Electric Glass, and Schott are converging on similar large-panel formats &mdash; NEG has targeted 2026 samples and practical 600mm substrates by 2028 &mdash; each racing to own what becomes the next single-source-prone layer in AI chip manufacturing.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Whoever solves glass-substrate manufacturing first owns a brand-new chokepoint sitting underneath every future AI chip package &mdash; and right now that's one struggling factory in Georgia.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A material swap one layer below the chip itself &mdash; not the fab, not the mineral, not the tariff &mdash; is quietly becoming 2026's next advanced-packaging bottleneck, and the qualified-supplier list is currently one factory long.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.technologyreview.com/2026/03/13/1134230/future-ai-chips-could-be-built-on-glass/" target="_blank" rel="noopener">MIT Technology Review &mdash; "Future AI chips could be built on glass"</a></li>
+    <li><a href="https://www.tomshardware.com/tech-industry/manufacturing/glass-substrate-roadmap-examined" target="_blank" rel="noopener">Tom's Hardware &mdash; "Glass substrate roadmaps examined &mdash; Absolics in final qualification and a first product that keeps slipping"</a></li>
+    <li><a href="https://www.manufacturingdive.com/news/absolics-to-receive-75-million-chips-act-funding-covington-georgia/717242/" target="_blank" rel="noopener">Manufacturing Dive &mdash; "Absolics to receive $75M in CHIPS funding"</a></li>
+    <li><a href="https://eng.sk.com/news/absolics-and-u-s-department-of-commerce-announce-75-million-in-chips-and-science-act-funding-to-support-manufacturing-of-breakthrough-semiconductor-material" target="_blank" rel="noopener">SK Group &mdash; "Absolics and U.S. Department of Commerce Announce $75 Million in CHIPS and Science Act Funding"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Simplified, illustrative bow model: bowMicrons = C * dCTE(material) * deltaT * (size/100)^2
+    // Calibrated to Intel's reported Feb 2026 figures at a 100mm span: organic >50um, glass <20um.
+    var CTE_SI = 3, CTE_ORGANIC = 15, CTE_GLASS = 6;
+    var C = 0.0204;
+    var ROOM_T = 25, REFLOW_T = 250;
+    var LOGICAL_W = 1160, LOGICAL_H = 360;
+    var CYCLE_MS = 2000;
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('wl-slider');
+    var sizeReadout = document.getElementById('wl-size-readout');
+    var runBtn = document.getElementById('wl-run-btn');
+    var btnOrganic = document.getElementById('wl-btn-organic');
+    var btnGlass = document.getElementById('wl-btn-glass');
+    var statTemp = document.getElementById('wl-stat-temp');
+    var statCte = document.getElementById('wl-stat-cte');
+    var statBow = document.getElementById('wl-stat-bow');
+    var statStatus = document.getElementById('wl-stat-status');
+    var detailEl = document.getElementById('wl-detail');
+
+    var material = 'organic';
+    var sizeMm = 100;
+    var tempC = ROOM_T;
+    var running = false;
+    var animId = null;
+    var animStart = 0;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function dCTE() {
+      return material === 'organic' ? (CTE_ORGANIC - CTE_SI) : (CTE_GLASS - CTE_SI);
+    }
+
+    function bowMicrons(t) {
+      var dt = t - ROOM_T;
+      return C * dCTE() * dt * Math.pow(sizeMm / 100, 2);
+    }
+
+    function statusFor(bow) {
+      if (bow < 20) return { text: 'Within glass’s reported range', color: cssVar('--accent-b') };
+      if (bow < 50) return { text: 'Elevated — approaching failure zone', color: cssVar('--accent-a') };
+      return { text: 'Likely solder-joint opens', color: '#c0392b' };
+    }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText('PACKAGE CROSS-SECTION — BEND EXAGGERATED ~250× FOR VISIBILITY', 24, 22);
+
+      var baselineY = 210;
+      var boardX0 = 80, boardX1 = 1080;
+      // fixed PCB board below
+      ctx.fillStyle = c.surface;
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.rect(boardX0, baselineY + 40, boardX1 - boardX0, 26);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = c.muted;
+      ctx.font = '9px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillText('MOTHERBOARD (FIXED)', boardX0 + 8, baselineY + 57);
+
+      // dashed flat reference line
+      ctx.save();
+      ctx.setLineDash([4, 4]);
+      ctx.strokeStyle = c.border;
+      ctx.beginPath();
+      ctx.moveTo(boardX0, baselineY);
+      ctx.lineTo(boardX1, baselineY);
+      ctx.stroke();
+      ctx.restore();
+
+      var bow = bowMicrons(tempC);
+      var scale = 0.34; // px per micron of bow, visually exaggerated
+      var bowPx = Math.max(0, bow) * scale;
+
+      var pxPerMm = 4.6;
+      var halfWidth = (sizeMm * pxPerMm) / 2;
+      var cx = (boardX0 + boardX1) / 2;
+      var subX0 = cx - halfWidth, subX1 = cx + halfWidth;
+
+      // substrate: bowed strip, edges sagging down relative to center (dome/corner-lift warp)
+      var segments = 60;
+      var topPts = [], botPts = [];
+      var thickness = 16;
+      for (var i = 0; i <= segments; i++) {
+        var fx = i / segments;
+        var x = subX0 + fx * (subX1 - subX0);
+        var rel = (fx - 0.5) * 2; // -1..1
+        var yOff = bowPx * rel * rel; // edges sag more than center
+        var yTop = baselineY - thickness - yOff;
+        var yBot = baselineY - yOff;
+        topPts.push([x, yTop]);
+        botPts.push([x, yBot]);
+      }
+      ctx.beginPath();
+      ctx.moveTo(topPts[0][0], topPts[0][1]);
+      for (i = 1; i < topPts.length; i++) ctx.lineTo(topPts[i][0], topPts[i][1]);
+      for (i = botPts.length - 1; i >= 0; i--) ctx.lineTo(botPts[i][0], botPts[i][1]);
+      ctx.closePath();
+      ctx.fillStyle = material === 'organic' ? c.accentATint : c.accentBTint;
+      ctx.fill();
+      ctx.strokeStyle = material === 'organic' ? c.accentA : c.accentB;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // chip die on top center
+      var dieW = Math.min(halfWidth * 0.9, 150);
+      var dieYoff = bowPx * 0 * 0; // center, minimal local offset
+      var dieTopY = baselineY - thickness - 22;
+      ctx.fillStyle = c.ink;
+      ctx.globalAlpha = 0.85;
+      ctx.fillRect(cx - dieW / 2, dieTopY, dieW, 20);
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = c.bg;
+      ctx.font = 'bold 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText('AI CHIP DIE', cx, dieTopY + 14);
+      ctx.textAlign = 'left';
+
+      // solder balls along the edges of the substrate's bottom, colored by local gap risk
+      var ballCount = 14;
+      var failRisk = bow >= 50;
+      var midRisk = bow >= 20 && bow < 50;
+      for (i = 0; i <= ballCount; i++) {
+        var bf = i / ballCount;
+        var bx = subX0 + bf * (subX1 - subX0);
+        var brel = (bf - 0.5) * 2;
+        var byOff = bowPx * brel * brel;
+        var by = baselineY - byOff + 6;
+        var edgeFactor = Math.abs(brel);
+        var ballColor = c.accentB;
+        if (edgeFactor > 0.55) {
+          if (failRisk) ballColor = '#c0392b';
+          else if (midRisk) ballColor = c.accentA;
+        }
+        ctx.beginPath();
+        ctx.arc(bx, by, 4.5, 0, Math.PI * 2);
+        ctx.fillStyle = ballColor;
+        ctx.fill();
+      }
+
+      // temperature readout bar
+      var barX0 = boardX0, barX1 = boardX1, barY = 300, barH = 10;
+      ctx.fillStyle = c.border;
+      ctx.fillRect(barX0, barY, barX1 - barX0, barH);
+      var tFrac = (tempC - ROOM_T) / (REFLOW_T - ROOM_T);
+      ctx.fillStyle = c.accentA;
+      ctx.fillRect(barX0, barY, (barX1 - barX0) * tFrac, barH);
+      ctx.fillStyle = c.muted;
+      ctx.font = '9px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillText('ROOM TEMP (25°C)', barX0, barY + 24);
+      ctx.textAlign = 'right';
+      ctx.fillText('REFLOW PEAK (250°C)', barX1, barY + 24);
+      ctx.textAlign = 'left';
+
+      statTemp.textContent = Math.round(tempC) + '°C';
+      statCte.textContent = dCTE() + ' ppm/°C';
+      statBow.textContent = Math.round(bow) + 'µm';
+      var st = statusFor(bow);
+      statStatus.textContent = bow < 1 ? 'Flat' : st.text;
+      statStatus.style.color = bow < 1 ? c.muted : st.color;
+    }
+
+    function finalMessage() {
+      var bow = bowMicrons(tempC);
+      var matLabel = material === 'organic' ? 'organic (ABF)' : 'glass-core';
+      return 'At ' + sizeMm + 'mm and peak reflow (~250°C), the ' + matLabel + ' model shows ' + Math.round(bow) + 'µm of bow. ' + (bow >= 50 ? 'That is above Intel’s reported organic reference (>50µm at 100mm) — the zone where solder joints commonly open.' : bow < 20 ? 'That is below Intel’s reported glass reference (<20µm at 100mm).' : 'That sits between the two reported reference points.') + ' Press Reset to cool it back down.';
+    }
+
+    function animate(ts) {
+      if (!running) return;
+      if (!animStart) animStart = ts;
+      var elapsed = ts - animStart;
+      if (elapsed < CYCLE_MS) {
+        tempC = ROOM_T + (REFLOW_T - ROOM_T) * (elapsed / CYCLE_MS);
+        draw();
+        animId = requestAnimationFrame(animate);
+      } else {
+        tempC = REFLOW_T;
+        draw();
+        running = false;
+        animStart = 0;
+        runBtn.textContent = 'Reset';
+        detailEl.textContent = finalMessage();
+      }
+    }
+
+    function updateSizeReadout() {
+      sizeReadout.textContent = sizeMm + 'mm';
+    }
+
+    function stopAndFlatten(label) {
+      running = false;
+      animStart = 0;
+      if (animId) cancelAnimationFrame(animId);
+      tempC = ROOM_T;
+      runBtn.textContent = label;
+      draw();
+    }
+
+    slider.addEventListener('input', function () {
+      sizeMm = Number(slider.value);
+      updateSizeReadout();
+      if (running || runBtn.textContent === 'Reset' || runBtn.textContent === 'Reset to room temp') {
+        stopAndFlatten(reduceMotion ? 'Show peak reflow' : 'Run reflow cycle');
+      } else {
+        draw();
+      }
+      detailEl.textContent = 'Package size set to ' + sizeMm + 'mm. Press Run to heat it through reflow.';
+    });
+
+    function setMaterial(m) {
+      material = m;
+      btnOrganic.setAttribute('aria-pressed', String(m === 'organic'));
+      btnGlass.setAttribute('aria-pressed', String(m === 'glass'));
+      if (running || runBtn.textContent === 'Reset' || runBtn.textContent === 'Reset to room temp') {
+        stopAndFlatten(reduceMotion ? 'Show peak reflow' : 'Run reflow cycle');
+      } else {
+        draw();
+      }
+    }
+    btnOrganic.addEventListener('click', function () { setMaterial('organic'); detailEl.textContent = 'Switched to organic (ABF) substrate. Press Run to heat it through reflow.'; });
+    btnGlass.addEventListener('click', function () { setMaterial('glass'); detailEl.textContent = 'Switched to glass-core substrate. Press Run to heat it through reflow.'; });
+
+    runBtn.addEventListener('click', function () {
+      if (reduceMotion) {
+        var atPeak = tempC >= REFLOW_T - 1;
+        tempC = atPeak ? ROOM_T : REFLOW_T;
+        draw();
+        runBtn.textContent = atPeak ? 'Show peak reflow' : 'Reset to room temp';
+        detailEl.textContent = atPeak ? 'Showing room temperature (flat state). Press the button to jump to peak reflow.' : finalMessage();
+        return;
+      }
+      if (runBtn.textContent === 'Reset') {
+        tempC = ROOM_T;
+        draw();
+        runBtn.textContent = 'Run reflow cycle';
+        detailEl.textContent = 'Back to room temperature. Press Run to heat the package through reflow again.';
+        return;
+      }
+      running = true;
+      animStart = 0;
+      runBtn.textContent = 'Running…';
+      animId = requestAnimationFrame(animate);
+    });
+
+    document.addEventListener('ss-theme-changed', draw);
+
+    setupCanvasDPR();
+    updateSizeReadout();
+    if (reduceMotion) {
+      tempC = REFLOW_T;
+      runBtn.textContent = 'Reset to room temp';
+      detailEl.textContent = finalMessage();
+    }
+    draw();
+  })();
+</script>
+</body>
+</html>
