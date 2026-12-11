@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-11","category":"COMPUTE EXPORTS","headline":"China Can't Import America's Best AI Chips. An Estimated 23% of Its Access to Them Now Comes From Renting Them Overseas Instead","summary":"Chinese firms can't legally import banned Nvidia AI chips, so they've been renting them by the hour from overseas data centers instead. A new US rule closes that loophole above a 12-million-TPP compute threshold — but gave physical chip shipments a 32-day grace period it denied entirely to remote access.","whyItMatters":"Export controls built around shipping manifests just collided with compute that can cross a border as a login instead of a shipment."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; China Can't Import America's Best AI Chips. An Estimated 23% of Its Access to Them Now Comes From Renting Them Overseas Instead.</title>
+<meta name="description" content="Chinese firms can't import banned Nvidia AI chips &mdash; so they rent them by the hour from overseas data centers instead. A new US rule closes that loophole above a 12-million-TPP threshold, but gave physical shipments a grace period it denied to remote access." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b8391f;
+    --accent-a-tint: #f7ddd5;
+    --accent-b: #2f6fa3;
+    --accent-b-tint: #dbe8f0;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #ff8a65;
+      --accent-a-tint: #3a2018;
+      --accent-b: #6ab4e0;
+      --accent-b-tint: #142635;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #ff8a65;
+    --accent-a-tint: #3a2018;
+    --accent-b: #6ab4e0;
+    --accent-b-tint: #142635;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.4);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b8391f;
+    --accent-a-tint: #f7ddd5;
+    --accent-b: #2f6fa3;
+    --accent-b-tint: #dbe8f0;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .wl-run-btn {
+    border: none;
+    background: var(--accent-b);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-run-btn:disabled { opacity: 0.6; cursor: default; }
+  .wl-slider-wrap { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 10px; }
+  .wl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .wl-size-readout { font-size: 13px; color: var(--ink); font-weight: 700; min-width: 86px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 11, 2026</span>
+    <span class="category-chip">COMPUTE EXPORTS</span>
+  </div>
+  <h1>China Can't Import America's Best AI Chips. An Estimated 23% of Its Access to Them Now Comes From Renting Them Overseas Instead.</h1>
+  <p class="lede">On November 19, Washington's export-control agency finally admitted what traders have exploited for two years: you can't buy a banned AI chip, but you can still rent one, instantly, from a data center you've never set foot in. The new rule aimed at that workaround gave physical chip shipments already crossing the ocean a month to finish their trip under the old rules. It gave remote access zero days &mdash; and that grace period for ships runs out ten days from now.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    BIS's rule adds a US export-license requirement for selling advanced chips or servers to any overseas data center once that facility gives companies headquartered in China, Macau, or other restricted countries combined compute access above 12 million TPP (Total Processing Performance) &mdash; whether or not a single chip ever physically crosses into those countries. It also catches indirect access: a non-Chinese cloud customer training or serving AI models on behalf of a Chinese firm now counts toward the threshold too. Separately, it adds standalone licensing for direct chip shipments to five countries &mdash; Malaysia, Singapore, Indonesia, Thailand, and Brazil &mdash; flagged as smuggling waypoints, and formally kills the Biden-era three-tier "AI Diffusion Rule" it replaces.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Threshold Lab: find the point where renting chips needs a US license</h2>
+      <p class="wl-caption mono">Each tile below stands for one illustrative GPU unit rented by China-linked customers from an overseas data center, assumed at a flat 500,000 TPP per tile &mdash; a simplified round number for this demo, not any single real chip's rated TPP. The 12,000,000 TPP line and the license trigger it crosses are real, from BIS's November 2026 rule. The two grace-period bars use today's real date against the rule's real November 19 effective date and December 21 savings-clause deadline. Drag the slider or press Run to ramp up rentals and watch the data center cross the line.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Interactive diagram of GPU units rented remotely by China-linked customers from an overseas data center, with a TPP compute meter, a license-trigger threshold, and two grace-period comparison bars">
+      <div class="wl-controls">
+        <button type="button" class="wl-run-btn" id="wl-run-btn">Run rental ramp</button>
+        <div class="wl-slider-wrap">
+          <input type="range" class="wl-slider" id="wl-slider" min="0" max="30" step="1" value="0" aria-label="GPUs rented remotely by China-linked customers, from 0 to 30" />
+          <span class="wl-size-readout mono tabular" id="wl-size-readout">0 GPUs</span>
+        </div>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="460" role="img" aria-label="Row of GPU tiles lighting up as rentals increase, a TPP compute meter with a 12 million TPP license-trigger marker, and two bars comparing the grace period given to physical chip shipments versus remote access"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">GPUs rented remotely</span>
+          <span class="wl-stat-value tabular" id="wl-stat-count">0</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Aggregate TPP (illustrative)</span>
+          <span class="wl-stat-value tabular" id="wl-stat-tpp">0</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">License status</span>
+          <span class="wl-stat-value" id="wl-stat-status" style="color:var(--accent-b);">Not required</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Physical-shipment grace left</span>
+          <span class="wl-stat-value tabular" id="wl-stat-grace" style="color:var(--accent-a);">10 days</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">Press Run to ramp rentals up to 30 GPUs, or drag the slider yourself.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Washington has banned Chinese companies from importing Nvidia's most powerful AI chips for years. What it didn't clearly ban, until recently, was renting them. A Chinese AI lab can't legally bring a restricted chip across its own border &mdash; but it can log into a cloud account, pay by the hour, and run its models on that exact same chip sitting in a data center in, say, Malaysia or Singapore, owned by Amazon, Microsoft, or a local operator. No customs officer inspects anything, because nothing physical ever moves. It's the chip version of being banned from owning a car but free to rent one indefinitely from a lot just across the border.</p>
+      <p>Reporters and researchers have documented this workaround for over a year, with Chinese firms reportedly renting Nvidia-powered capacity through major cloud platforms. One estimate cited by the Center for a New American Security says that by the end of 2026, this kind of remote rental could supply roughly 23% of all the restricted AI computing power Chinese companies effectively get their hands on &mdash; not bad for a loophole nobody explicitly wrote into any law.</p>
+      <p>On November 19, regulators tried to close it. The new rule says: if you're a US company selling advanced chips to a data center overseas, and that data center lets Chinese (or similarly restricted) customers rent enough combined computing power &mdash; measured in a technical unit called TPP, past 12 million of them &mdash; you now need a government license before selling it more chips, even though those chips never leave friendly territory.</p>
+      <p>Here's the part worth noticing. Chips already on container ships when the rule dropped got a month-long grace period to finish their trip under the old, looser rules. Remote access got none &mdash; it became a violation the instant the rule was published. For two decades, export control has been built around things you can inspect crossing a border. This is the first rule that admits compute doesn't need a border crossing at all &mdash; a login is enough.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>On November 16, 2026, Commerce's Bureau of Industry and Security (BIS) published an interim final rule, "Addressing Remote Access to Advanced Semiconductors," effective November 19 upon Federal Register publication. It targets a well-documented gap in the advanced-computing export regime governed by ECCN 3A090/4A090: entities headquartered in China, Macau, or other restricted ("D:5") jurisdictions cannot legally import Nvidia's H100-, H200-, or Blackwell-class accelerators, but can access functionally identical hardware by renting compute from third-country data centers run by AWS, Microsoft Azure, Google Cloud, or regional operators in Malaysia and Singapore. Reuters and SemiAnalysis have both reported this channel; CNAS cites an estimate that remote rental could supply roughly 23% of China's effective access to restricted accelerators by end-2026.</p>
+      <p>The rule's mechanism amends &sect;742.6(a)(6): a US export license is now required before shipping advanced chips or servers to any data center whose aggregate compute accessible to D:5-headquartered customers exceeds 12 million TPP &mdash; Total Processing Performance, a composite metric defined in the ECCN 3A090 technical notes as roughly twice a processing unit's peak throughput ("MacTOPS") multiplied by operand bit-length, summed across a system's processing units. The rule also closes an indirect-access gap: a non-Chinese customer that is itself training or serving AI models on behalf of a D:5 entity now counts toward the threshold too, not only direct Chinese accounts. Separately, it extends standalone license requirements to direct chip exports bound for Indonesia, Malaysia, Singapore, Thailand, and Brazil &mdash; all flagged as diversion-risk destinations &mdash; and formally rescinds the Biden-era three-tier AI Diffusion Rule.</p>
+      <p>The asymmetry worth tracking: BIS's own FAQ (published December 1) confirms a savings clause letting physical shipments already en route as of November 19 complete delivery under the prior rules through December 21 &mdash; a 32-day window. No equivalent grace period applies to remote access itself; providing a D:5 entity compute above the TPP threshold became a violation the instant the rule took effect, with zero transition period. That asymmetry exists because BIS is still leaning on its existing jurisdiction over chip exports as the enforcement lever, not direct statutory authority over remote access itself &mdash; authority the stalled Remote Access Security Act, passed by the House 369&ndash;22 and parked in the Senate Banking Committee, would grant explicitly.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Export rules built to stop a box crossing a border just ran into compute you can rent with a credit card &mdash; and for ten more days, the penalty for renting it is harsher than the penalty for shipping it.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> The regime's real unit of enforcement has quietly shifted from the shipping manifest to the TPP meter on a rack most compliance teams will never see cross a customs line.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule" target="_blank" rel="noopener">Center for a New American Security &mdash; "Unpacking the Remote Access Rule"</a></li>
+    <li><a href="https://www.akingump.com/en/insights/alerts/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-semiconductors-adding-five-countries-to-advanced-computing-license-requirements-and-formally-rescinding-ai-diffusion-rule" target="_blank" rel="noopener">Akin Gump &mdash; "BIS Issues Interim Final Rule Restricting Remote Access to Advanced Semiconductors"</a></li>
+    <li><a href="https://www.orrick.com/en/Insights/2026/11/US-Government-Establishes-Export-Controls-to-Address-China-AI-Remote-Access-Concerns" target="_blank" rel="noopener">Orrick &mdash; "U.S. Government Establishes Export Controls to Address China AI 'Remote Access' Concerns"</a></li>
+    <li><a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf" target="_blank" rel="noopener">Bureau of Industry and Security &mdash; Remote Access Rule FAQ (Dec. 1, 2026)</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var TPP_PER_GPU = 500000;
+    var THRESHOLD = 12000000;
+    var MAX_COUNT = 30;
+    var SCALE_MAX = MAX_COUNT * TPP_PER_GPU; // 15,000,000
+    var GRACE_DAYS_TOTAL = 32;
+    var GRACE_DAYS_LEFT = 10;
+    var LOGICAL_W = 1160, LOGICAL_H = 460;
+    var CYCLE_MS = 2600;
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('wl-slider');
+    var countReadout = document.getElementById('wl-size-readout');
+    var runBtn = document.getElementById('wl-run-btn');
+    var statCount = document.getElementById('wl-stat-count');
+    var statTpp = document.getElementById('wl-stat-tpp');
+    var statStatus = document.getElementById('wl-stat-status');
+    var statGrace = document.getElementById('wl-stat-grace');
+    var detailEl = document.getElementById('wl-detail');
+
+    var count = 0;
+    var running = false;
+    var animId = null;
+    var animStart = 0;
+    var animFrom = 0;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function fmt(n) {
+      return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    }
+
+    function tppFor(c) { return c * TPP_PER_GPU; }
+    function overThreshold(c) { return tppFor(c) >= THRESHOLD; }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var over = overThreshold(count);
+      var liveColor = over ? c.accentA : c.accentB;
+      var liveTint = over ? c.accentATint : c.accentBTint;
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText('OVERSEAS DATA CENTER — COMPUTE ACCESSIBLE TO CHINA-LINKED CUSTOMERS', 24, 22);
+
+      // GPU tile row
+      var tileW = 24, gap = 4;
+      var totalTileW = MAX_COUNT * tileW + (MAX_COUNT - 1) * gap;
+      var tileX0 = (LOGICAL_W - totalTileW) / 2;
+      var tileY = 46;
+      for (var i = 0; i < MAX_COUNT; i++) {
+        var tx = tileX0 + i * (tileW + gap);
+        ctx.beginPath();
+        ctx.rect(tx, tileY, tileW, tileW);
+        if (i < count) {
+          ctx.fillStyle = liveTint;
+          ctx.fill();
+          ctx.strokeStyle = liveColor;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        } else {
+          ctx.fillStyle = c.surface;
+          ctx.fill();
+          ctx.strokeStyle = c.border;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+      }
+
+      // TPP meter bar
+      var barX0 = 80, barX1 = 1080, barY = 118, barH = 36;
+      ctx.fillStyle = c.border;
+      ctx.fillRect(barX0, barY, barX1 - barX0, barH);
+      var fillFrac = Math.min(1, tppFor(count) / SCALE_MAX);
+      ctx.fillStyle = liveColor;
+      ctx.fillRect(barX0, barY, (barX1 - barX0) * fillFrac, barH);
+
+      // threshold marker
+      var threshX = barX0 + (THRESHOLD / SCALE_MAX) * (barX1 - barX0);
+      ctx.save();
+      ctx.setLineDash([5, 4]);
+      ctx.strokeStyle = c.ink;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(threshX, barY - 10);
+      ctx.lineTo(threshX, barY + barH + 10);
+      ctx.stroke();
+      ctx.restore();
+      ctx.font = 'bold 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.textAlign = 'center';
+      ctx.fillText('12M TPP — LICENSE TRIGGER', threshX, barY - 16);
+      ctx.textAlign = 'left';
+
+      ctx.font = '9px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('0 TPP', barX0, barY + barH + 22);
+      ctx.textAlign = 'right';
+      ctx.fillText('15M TPP', barX1, barY + barH + 22);
+      ctx.textAlign = 'left';
+
+      // status pill
+      ctx.font = 'bold 14px system-ui, -apple-system, sans-serif';
+      ctx.fillStyle = liveColor;
+      var statusLabel = over ? '⚠ License now required to ship this data center more chips' : '✓ Within limit — no license needed yet';
+      ctx.fillText(statusLabel, barX0, 212);
+
+      // divider
+      ctx.strokeStyle = c.border;
+      ctx.beginPath();
+      ctx.moveTo(barX0, 236);
+      ctx.lineTo(barX1, 236);
+      ctx.stroke();
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('GRACE PERIOD GIVEN TO EACH PATHWAY, AS OF TODAY', barX0, 262);
+
+      // Bar A: physical shipments
+      var rowY1 = 278, rowH = 26;
+      ctx.font = '11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.fillText('PHYSICAL CHIPS EN ROUTE (NOV 19)', barX0, rowY1 - 6);
+      ctx.fillStyle = c.border;
+      ctx.fillRect(barX0, rowY1, barX1 - barX0, rowH);
+      var elapsedFrac = (GRACE_DAYS_TOTAL - GRACE_DAYS_LEFT) / GRACE_DAYS_TOTAL;
+      ctx.fillStyle = c.muted;
+      ctx.globalAlpha = 0.35;
+      ctx.fillRect(barX0, rowY1, (barX1 - barX0) * elapsedFrac, rowH);
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = c.accentB;
+      ctx.fillRect(barX0 + (barX1 - barX0) * elapsedFrac, rowY1, (barX1 - barX0) * (1 - elapsedFrac), rowH);
+      ctx.font = 'bold 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.textAlign = 'right';
+      ctx.fillText(GRACE_DAYS_LEFT + ' DAYS LEFT, TO DEC 21', barX1, rowY1 + rowH + 16);
+      ctx.textAlign = 'left';
+
+      // Bar B: remote access
+      var rowY2 = rowY1 + rowH + 36;
+      ctx.font = '11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.fillText('REMOTE ACCESS TO THE SAME CHIPS', barX0, rowY2 - 6);
+      ctx.fillStyle = c.accentA;
+      ctx.fillRect(barX0, rowY2, barX1 - barX0, rowH);
+      ctx.font = 'bold 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.textAlign = 'right';
+      ctx.fillText('0 DAYS — EFFECTIVE NOV 19 INSTANTLY', barX1, rowY2 + rowH + 16);
+      ctx.textAlign = 'left';
+
+      statCount.textContent = count;
+      statTpp.textContent = fmt(tppFor(count));
+      statStatus.textContent = over ? 'Required' : 'Not required';
+      statStatus.style.color = liveColor;
+      statGrace.textContent = GRACE_DAYS_LEFT + ' days';
+    }
+
+    function message(forCount) {
+      var tpp = tppFor(forCount);
+      var over = tpp >= THRESHOLD;
+      return 'At ' + forCount + ' GPUs (~' + fmt(tpp) + ' TPP), this data center ' +
+        (over
+          ? 'has crossed 12,000,000 TPP — the US exporter now needs a BIS license before selling it another chip.'
+          : 'is still under 12,000,000 TPP — no license needed yet.');
+    }
+
+    function updateReadout() {
+      countReadout.textContent = count + ' GPUs';
+    }
+
+    function animate(ts) {
+      if (!running) return;
+      if (!animStart) animStart = ts;
+      var elapsed = ts - animStart;
+      if (elapsed < CYCLE_MS) {
+        var frac = elapsed / CYCLE_MS;
+        count = Math.round(animFrom + (MAX_COUNT - animFrom) * frac);
+        slider.value = count;
+        updateReadout();
+        draw();
+        animId = requestAnimationFrame(animate);
+      } else {
+        count = MAX_COUNT;
+        slider.value = count;
+        updateReadout();
+        draw();
+        running = false;
+        animStart = 0;
+        runBtn.textContent = 'Reset';
+        detailEl.textContent = message(count);
+      }
+    }
+
+    slider.addEventListener('input', function () {
+      count = Number(slider.value);
+      updateReadout();
+      running = false;
+      if (animId) cancelAnimationFrame(animId);
+      draw();
+      runBtn.textContent = reduceMotion ? 'Show full ramp' : 'Run rental ramp';
+      detailEl.textContent = message(count);
+    });
+
+    runBtn.addEventListener('click', function () {
+      if (reduceMotion) {
+        var atMax = count >= MAX_COUNT;
+        count = atMax ? 0 : MAX_COUNT;
+        slider.value = count;
+        updateReadout();
+        draw();
+        runBtn.textContent = atMax ? 'Show full ramp' : 'Reset';
+        detailEl.textContent = atMax ? 'Reset to 0 GPUs. Press the button to jump straight to 30.' : message(count);
+        return;
+      }
+      if (runBtn.textContent === 'Reset') {
+        count = 0;
+        slider.value = 0;
+        updateReadout();
+        draw();
+        runBtn.textContent = 'Run rental ramp';
+        detailEl.textContent = 'Back to 0 GPUs rented. Press Run to ramp up again.';
+        return;
+      }
+      running = true;
+      animStart = 0;
+      animFrom = count;
+      runBtn.textContent = 'Running…';
+      animId = requestAnimationFrame(animate);
+    });
+
+    document.addEventListener('ss-theme-changed', draw);
+
+    setupCanvasDPR();
+    updateReadout();
+    if (reduceMotion) {
+      count = MAX_COUNT;
+      slider.value = count;
+      runBtn.textContent = 'Reset';
+      detailEl.textContent = message(count);
+    }
+    draw();
+  })();
+</script>
+</body>
+</html>
