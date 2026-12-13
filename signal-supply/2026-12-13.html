@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-13","category":"TRANSMISSION CABLES","headline":"Europe's Offshore Wind Buildout Is Short 22,000 Kilometers of High-Voltage Cable. AI Data Centers Just Joined the Line for the Same Factories","summary":"Analysts project Europe will fall roughly 22,000 km short of the high-voltage subsea cable its offshore-wind plans need by 2040. The bottleneck isn't copper — it's a handful of factories with tower-sized curing machines, and AI data centers are now competing for the same scarce slots.","whyItMatters":"Power deals and permits move in months; the physical cable needed to deliver that power is made by a handful of factories running years behind — a real ceiling on how fast AI and clean-energy infrastructure can actually come online."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Europe's Offshore Wind Buildout Is Short 22,000 Kilometers of High-Voltage Cable. AI Data Centers Just Joined the Line for the Same Factories.</title>
+<meta name="description" content="Analysts project Europe will fall roughly 22,000 km short of the high-voltage subsea cable its offshore-wind plans need by 2040. The bottleneck is a handful of factories with tower-sized curing machines &mdash; and AI data centers now want the same scarce slots." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b05a2a;
+    --accent-a-tint: #f3e3d6;
+    --accent-b: #1c8a98;
+    --accent-b-tint: #d9eef0;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e08a52;
+      --accent-a-tint: #2e2016;
+      --accent-b: #4fc3d1;
+      --accent-b-tint: #122a2d;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e08a52;
+    --accent-a-tint: #2e2016;
+    --accent-b: #4fc3d1;
+    --accent-b-tint: #122a2d;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b05a2a;
+    --accent-a-tint: #f3e3d6;
+    --accent-b: #1c8a98;
+    --accent-b-tint: #d9eef0;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .wl-run-btn {
+    border: none;
+    background: var(--accent-b);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-run-btn:disabled { opacity: 0.6; cursor: default; }
+  .wl-slider-wrap { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 10px; }
+  .wl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .wl-size-readout { font-size: 13px; color: var(--ink); font-weight: 700; min-width: 86px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 13, 2026</span>
+    <span class="category-chip">TRANSMISSION CABLES</span>
+  </div>
+  <h1>Europe's Offshore Wind Buildout Is Short 22,000 Kilometers of High-Voltage Cable. AI Data Centers Just Joined the Line for the Same Factories</h1>
+  <p class="lede">A TGS/4C Offshore analysis finds Europe's offshore-wind plans could run roughly 22,000&ndash;22,800 km short of qualifying subsea high-voltage cable by 2040 &mdash; the actual wire that carries power from turbines, and across borders. It isn't a raw-materials shortage. It's that only a handful of factories on Earth can make this cable, and AI data centers &mdash; whose global electricity demand grew 17% in 2025 alone &mdash; are now asking for a slot in the same production queue.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    TGS/4C Offshore's modeling of the EU's 100-GW cross-border offshore-wind target (the Hamburg Declaration) projects a cumulative shortfall of roughly 22,000&ndash;22,800 km of qualifying subsea HVDC cable through 2040, with lead times of 4&ndash;6 years before a cable is even installed; European manufacturers already hold about 91% of EU subsea-cable contracts. A second constraint compounds it: fewer than 50 vessels worldwide are equipped to lay this cable. The US has almost no domestic HVDC cable manufacturing of its own; the flagship fix, LS Cable &amp; System's $681 million plant in Chesapeake, Virginia, is being built around a 201-meter curing tower &mdash; reportedly the tallest structure in the state &mdash; with vertical construction underway since 2026. Meanwhile global data-center electricity demand rose 17% in 2025 (IEA), and grid operator PJM expects data centers to drive roughly 30 of the next 32 gigawatts of US peak-demand growth through 2030 &mdash; new load that still needs this same scarce cable to reach it.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Cable Backlog: watch the gap between demand and factory capacity grow</h2>
+      <p class="wl-caption mono">An illustrative model of cumulative demand for qualifying HVDC cable (offshore wind + grid interconnectors + AI-driven transmission buildout) against cumulative global factory capacity, 2026&ndash;2040. Annual figures are simplified for display, but the total gap at 2040 (~22,000 km) is calibrated to match TGS/4C Offshore's published shortfall estimate. The marked event shows new capacity (e.g., LS Cable's Chesapeake, VA plant) coming online &mdash; the exact year is approximate; it slows the backlog's growth but doesn't close it. Drag the slider or press Run to watch the gap widen year by year.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Interactive chart comparing simplified cumulative demand for high-voltage cable against cumulative factory capacity from 2026 to 2040, with a slider to step through years and watch the backlog grow">
+      <div class="wl-controls">
+        <button type="button" class="wl-run-btn" id="wl-run-btn">Run sweep</button>
+        <div class="wl-slider-wrap">
+          <input type="range" class="wl-slider" id="wl-slider" min="2026" max="2040" step="1" value="2026" aria-label="Year, from 2026 to 2040" />
+          <span class="wl-size-readout mono tabular" id="wl-size-readout">2026</span>
+        </div>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="480" role="img" aria-label="Chart from 2026 to 2040 showing two rising lines, cumulative cable demand and cumulative cable factory capacity, with the growing gap between them shaded as a backlog, reaching about 22,000 kilometers by 2040"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Year</span>
+          <span class="wl-stat-value tabular" id="wl-stat-year">2026</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Cumulative demand</span>
+          <span class="wl-stat-value tabular" id="wl-stat-demand" style="color:var(--accent-a);">0 km</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Cumulative capacity</span>
+          <span class="wl-stat-value tabular" id="wl-stat-capacity" style="color:var(--accent-b);">0 km</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Backlog</span>
+          <span class="wl-stat-value tabular" id="wl-stat-backlog">0 km</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">2026: no backlog yet &mdash; demand and capacity start from the same point. Drag the slider forward to watch orders outrun the factories.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Here's a bottleneck nobody puts on a hype slide: wire. Not the thin kind in your walls &mdash; the kind that carries huge amounts of electricity hundreds of miles, often buried under the ocean floor, known as HVDC (high-voltage direct current) cable. It's what connects offshore wind farms to the mainland, links power grids across borders, and increasingly is what a new AI data center needs to actually receive the electricity it was promised.</p>
+      <p>An industry analysis from TGS/4C Offshore found that Europe alone could come up short by more than 22,000 kilometers of this cable between now and 2040 &mdash; enough to wrap most of the way around the Earth &mdash; if it wants to hit its offshore-wind targets. The reason isn't a shortage of copper or aluminum. It's that making this cable requires an extraordinary piece of equipment: a "vertical continuous vulcanization tower," basically a skyscraper-tall oven that cures a cable's insulation in one unbroken vertical pour, because doing it sideways lets gravity introduce tiny defects that can fail years later under enormous voltage.</p>
+      <p>Only a handful of companies on Earth know how to build and run one. A South Korean company, LS Cable, started building a 201-meter version in Chesapeake, Virginia in 2026 &mdash; tall enough to reportedly be the tallest structure in the state &mdash; at a cost of $681 million, part of a broader push to build cable closer to US customers.</p>
+      <p>Meanwhile, global electricity demand from data centers jumped 17% in 2025 alone, and US grid operator PJM expects roughly 30 of the next 32 gigawatts of peak demand growth through 2030 to come from data centers. All of that power still has to travel on cable from a short list of factories &mdash; the same factories offshore wind and cross-border grid projects are already queuing for.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>HVDC is preferred over AC for three reasons relevant here: over long distances, AC suffers reactive/capacitive losses that make it impractical past roughly 50&ndash;80 km for subsea cable; HVDC links can join grids that aren't frequency- or phase-synchronized; and for bulk point-to-point delivery, DC avoids the inflated resistive losses AC incurs at scale. Converter stations (typically IGBT-based voltage-source converters on newer projects) handle the AC-DC conversion at each end &mdash; but right now the cable itself, not the electronics, is the physical constraint.</p>
+      <p>Modern HVDC cable uses XLPE (cross-linked polyethylene) insulation, extruded onto the conductor and cured in a Vertical Continuous Vulcanization (VCV) tower. Curing vertically matters because in a horizontal process, molten insulation sags under its own weight before fully cross-linking, introducing micro-voids and eccentricity that concentrate electrical stress and become failure points under sustained voltage. A VCV tower avoids that by running the cable straight through the curing process &mdash; which means the tower must be as tall as the process requires, hence LS Cable &amp; System's 201-meter (660-ft) tower in Chesapeake, Virginia, reportedly the world's largest, part of a $681 million plant where vertical construction began in 2026. Few manufacturers run VCV towers at all: Prysmian, Nexans, Sumitomo Electric, LS Cable &amp; System, and Hellenic Cables account for most global HVDC cable capacity.</p>
+      <p>Demand has outpaced that fixed, slow-to-expand base. TGS/4C Offshore's white paper modeling the EU's Hamburg Declaration (100 GW of cross-border offshore wind by 2050) found a cumulative shortfall of roughly 22,000&ndash;22,800 km of qualifying subsea cable through 2040, with cable lead times of 4&ndash;6 years before installation even begins &mdash; and European manufacturers already hold about 91% of EU subsea contracts, reflecting a preference for cable made close to where it's laid. A second constraint compounds the first: fewer than 50 vessels worldwide are equipped to lay heavy armored HVDC cable, so finished cable can still queue for a ship. Meanwhile, data-center electricity demand grew 17% globally in 2025 (IEA), and PJM's long-term forecast attributes roughly 30 of 32 GW of projected 2024&ndash;2030 peak load growth to data centers &mdash; new load that ultimately needs the same scarce transmission cable to reach it.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Permits and power contracts can move in months. The wire that actually delivers that power is made by a handful of factories already years behind on orders &mdash; which makes a decades-old manufacturing bottleneck one of the real ceilings on how fast AI power, and clean energy, can actually get built.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A signed interconnection agreement is a legal event; a cross-linked, defect-free HVDC conductor is a 4-to-6-year industrial process run by fewer than half a dozen companies &mdash; and that mismatch, not permitting or politics, increasingly sets the real delivery date for new transmission capacity.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://w.media/europe-faces-potential-shortfall-in-high-voltage-subsea-cables-tgs-4c-analysis/" target="_blank" rel="noopener">W.Media &mdash; "Europe Faces Potential Shortfall in High-Voltage Subsea Cables: TGS | 4C Analysis"</a></li>
+    <li><a href="https://www.tgs.com/press-releases/hamburg-declaration-white-paper" target="_blank" rel="noopener">TGS &mdash; Hamburg Declaration white paper on subsea cable supply and demand</a></li>
+    <li><a href="https://www.businesswire.com/news/home/20260505794903/en/LS-GreenLink-Begins-Vertical-Construction-on-Virginias-Tallest-Building-at-its-Manufacturing-and-Pier-Complex-in-Chesapeake" target="_blank" rel="noopener">Business Wire &mdash; "LS GreenLink Begins Vertical Construction on Virginia's Tallest Building at its Manufacturing and Pier Complex in Chesapeake"</a></li>
+    <li><a href="https://www.datamintelligence.com/blogs/us-high-voltage-cable-shortage-transmission-supply-chain" target="_blank" rel="noopener">DataM Intelligence &mdash; "The Domestic High-Voltage Cable Crunch: The Next Constraint for Inter-Regional U.S. Transmission"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var YEAR_MIN = 2026, YEAR_MAX = 2040;
+    var EVENT_YEAR = 2029;
+    var LOGICAL_W = 1160, LOGICAL_H = 480;
+    var CYCLE_MS = 3200;
+
+    // Illustrative cumulative totals (km), simplified for display.
+    // Calibrated so the 2040 gap (~22,000 km) matches TGS/4C Offshore's
+    // published cumulative subsea-cable shortfall estimate.
+    var DEMAND = [0, 4500, 9000, 13500, 17582, 21664, 25746, 29828, 33910, 37992, 42074, 46156, 50238, 54320, 58402];
+    var CAPACITY = [0, 2600, 5200, 7800, 10400, 13000, 15600, 18200, 20800, 23400, 26000, 28600, 31200, 33800, 36400];
+
+    function idx(year) { return year - YEAR_MIN; }
+    function demandAt(year) { return DEMAND[idx(year)]; }
+    function capacityAt(year) { return CAPACITY[idx(year)]; }
+    function backlogAt(year) { return demandAt(year) - capacityAt(year); }
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('wl-slider');
+    var sizeReadout = document.getElementById('wl-size-readout');
+    var runBtn = document.getElementById('wl-run-btn');
+    var statYear = document.getElementById('wl-stat-year');
+    var statDemand = document.getElementById('wl-stat-demand');
+    var statCapacity = document.getElementById('wl-stat-capacity');
+    var statBacklog = document.getElementById('wl-stat-backlog');
+    var detailEl = document.getElementById('wl-detail');
+
+    var exploreYear = reduceMotion ? YEAR_MAX : YEAR_MIN;
+    var running = false;
+    var animId = null;
+    var animStart = 0;
+    var animFrom = YEAR_MIN;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    var X0 = 170, X1 = 1120;
+    var Y0 = 60, Y1 = 410;
+    var MAX_KM = 60000;
+    function yearToX(y) { return X0 + (y - YEAR_MIN) / (YEAR_MAX - YEAR_MIN) * (X1 - X0); }
+    function kmToY(km) { return Y1 - (km / MAX_KM) * (Y1 - Y0); }
+
+    function fmtKm(km) { return Math.round(km).toLocaleString('en-US') + ' km'; }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText('CUMULATIVE HVDC CABLE, KM — DEMAND vs. FACTORY CAPACITY (ILLUSTRATIVE)', 24, 22);
+
+      // y-axis gridlines
+      ctx.textAlign = 'right';
+      for (var g = 0; g <= MAX_KM; g += 15000) {
+        var gy = kmToY(g);
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(X0, gy);
+        ctx.lineTo(X1, gy);
+        ctx.stroke();
+        ctx.font = '9px ui-monospace, SFMono-Regular, Menlo, monospace';
+        ctx.fillStyle = c.muted;
+        ctx.fillText((g / 1000) + 'k', X0 - 10, gy + 3);
+      }
+      ctx.textAlign = 'left';
+
+      // x-axis
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(X0, Y1);
+      ctx.lineTo(X1, Y1);
+      ctx.stroke();
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textAlign = 'center';
+      for (var yr = YEAR_MIN; yr <= YEAR_MAX; yr += 2) {
+        var tx = yearToX(yr);
+        ctx.beginPath();
+        ctx.moveTo(tx, Y1);
+        ctx.lineTo(tx, Y1 + 6);
+        ctx.strokeStyle = c.border;
+        ctx.stroke();
+        ctx.fillText(String(yr), tx, Y1 + 20);
+      }
+      ctx.textAlign = 'left';
+
+      // backlog shading, up to exploreYear
+      ctx.beginPath();
+      for (var y1 = YEAR_MIN; y1 <= exploreYear; y1++) {
+        var px = yearToX(y1), py = kmToY(demandAt(y1));
+        if (y1 === YEAR_MIN) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      for (var y2 = exploreYear; y2 >= YEAR_MIN; y2--) {
+        var px2 = yearToX(y2), py2 = kmToY(capacityAt(y2));
+        ctx.lineTo(px2, py2);
+      }
+      ctx.closePath();
+      ctx.fillStyle = c.accentATint;
+      ctx.globalAlpha = 0.85;
+      ctx.fill();
+      ctx.globalAlpha = 1;
+
+      // demand & capacity lines, full range faint, drawn range solid
+      function drawLine(data, color, upto, alphaFull) {
+        ctx.strokeStyle = color;
+        ctx.globalAlpha = alphaFull;
+        ctx.lineWidth = 2;
+        ctx.setLineDash([3, 3]);
+        ctx.beginPath();
+        for (var y = YEAR_MIN; y <= YEAR_MAX; y++) {
+          var px = yearToX(y), py = kmToY(data[idx(y)]);
+          if (y === YEAR_MIN) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.globalAlpha = 1;
+
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        for (var yy = YEAR_MIN; yy <= upto; yy++) {
+          var px2 = yearToX(yy), py2 = kmToY(data[idx(yy)]);
+          if (yy === YEAR_MIN) ctx.moveTo(px2, py2); else ctx.lineTo(px2, py2);
+        }
+        ctx.stroke();
+
+        var ex = yearToX(upto), ey = kmToY(data[idx(upto)]);
+        ctx.beginPath();
+        ctx.arc(ex, ey, 4.5, 0, Math.PI * 2);
+        ctx.fillStyle = color;
+        ctx.fill();
+      }
+      drawLine(CAPACITY, c.accentB, exploreYear, 0.25);
+      drawLine(DEMAND, c.accentA, exploreYear, 0.25);
+
+      // event marker
+      var evX = yearToX(EVENT_YEAR);
+      ctx.save();
+      ctx.setLineDash([5, 4]);
+      ctx.strokeStyle = c.muted;
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(evX, Y0 - 4);
+      ctx.lineTo(evX, Y1);
+      ctx.stroke();
+      ctx.restore();
+      ctx.font = 'bold 9.5px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textAlign = 'center';
+      ctx.fillText('NEW CAPACITY', evX, Y0 - 22);
+      ctx.fillText('(APPROX., e.g. CHESAPEAKE)', evX, Y0 - 11);
+      ctx.textAlign = 'left';
+
+      // labels at current playhead
+      var curX = yearToX(exploreYear);
+      ctx.font = 'bold 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.accentA;
+      ctx.fillText('DEMAND', Math.min(curX + 10, X1 - 90), kmToY(demandAt(exploreYear)) - 8);
+      ctx.fillStyle = c.accentB;
+      ctx.fillText('CAPACITY', Math.min(curX + 10, X1 - 90), kmToY(capacityAt(exploreYear)) + 16);
+
+      // legend
+      ctx.font = '9.5px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('shaded area = cumulative backlog (km of cable ordered but not yet produced)', X0, LOGICAL_H - 16);
+
+      statYear.textContent = String(exploreYear);
+      statDemand.textContent = fmtKm(demandAt(exploreYear));
+      statCapacity.textContent = fmtKm(capacityAt(exploreYear));
+      statBacklog.textContent = fmtKm(backlogAt(exploreYear));
+    }
+
+    function message(year) {
+      var backlog = Math.round(backlogAt(year));
+      if (year === YEAR_MIN) {
+        return '2026: no backlog yet — demand and capacity start from the same point. Drag the slider forward to watch orders outrun the factories.';
+      }
+      if (year < EVENT_YEAR) {
+        return year + ': backlog has reached about ' + backlog.toLocaleString('en-US') + ' km. New capacity (like the Chesapeake, VA plant) hasn’t come online yet.';
+      }
+      if (year === YEAR_MAX) {
+        return year + ': backlog reaches about ' + backlog.toLocaleString('en-US') + ' km — in the neighborhood of TGS/4C Offshore’s published shortfall estimate for Europe alone. New factories slowed the growth after ' + EVENT_YEAR + ' but never closed the gap.';
+      }
+      return year + ': backlog is about ' + backlog.toLocaleString('en-US') + ' km. New capacity coming online around ' + EVENT_YEAR + ' slows the growth rate, but demand keeps outrunning supply.';
+    }
+
+    function updateReadout() {
+      sizeReadout.textContent = String(exploreYear);
+      detailEl.textContent = message(exploreYear);
+    }
+
+    function animate(ts) {
+      if (!running) return;
+      if (!animStart) animStart = ts;
+      var elapsed = ts - animStart;
+      if (elapsed < CYCLE_MS) {
+        var frac = elapsed / CYCLE_MS;
+        exploreYear = Math.round(animFrom + (YEAR_MAX - animFrom) * frac);
+        slider.value = exploreYear;
+        updateReadout();
+        draw();
+        animId = requestAnimationFrame(animate);
+      } else {
+        exploreYear = YEAR_MAX;
+        slider.value = exploreYear;
+        updateReadout();
+        draw();
+        running = false;
+        animStart = 0;
+        runBtn.textContent = 'Reset';
+      }
+    }
+
+    slider.addEventListener('input', function () {
+      exploreYear = Number(slider.value);
+      running = false;
+      if (animId) cancelAnimationFrame(animId);
+      updateReadout();
+      draw();
+      runBtn.textContent = reduceMotion ? 'Show 2040' : 'Run sweep';
+    });
+
+    runBtn.addEventListener('click', function () {
+      if (reduceMotion) {
+        var atMax = exploreYear >= YEAR_MAX;
+        exploreYear = atMax ? YEAR_MIN : YEAR_MAX;
+        slider.value = exploreYear;
+        updateReadout();
+        draw();
+        runBtn.textContent = atMax ? 'Show 2040' : 'Reset';
+        return;
+      }
+      if (runBtn.textContent === 'Reset') {
+        exploreYear = YEAR_MIN;
+        slider.value = exploreYear;
+        updateReadout();
+        draw();
+        runBtn.textContent = 'Run sweep';
+        return;
+      }
+      running = true;
+      animStart = 0;
+      animFrom = exploreYear;
+      runBtn.textContent = 'Running…';
+      animId = requestAnimationFrame(animate);
+    });
+
+    document.addEventListener('ss-theme-changed', draw);
+
+    slider.value = exploreYear;
+    setupCanvasDPR();
+    updateReadout();
+    draw();
+    if (reduceMotion) runBtn.textContent = 'Show 2026';
+  })();
+</script>
+</body>
+</html>
