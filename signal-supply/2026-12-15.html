@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-15","category":"REACTOR FORGING","headline":"America Wants 300 New Gigawatts of Nuclear Power by 2050. Its Own Heavy-Forging Capacity Can Build About 13","summary":"Washington wants roughly 300 new gigawatts of nuclear power by 2050. A 2026 McMaster University study modeling global forging capacity found US-only forges could build about 13 gigawatts of it — under 5%. Leaning on Japan and South Korea barely clears the target, and the margin is fragile.","whyItMatters":"The AI-driven push for more nuclear baseload power only clears a 300-gigawatt US buildout target, by one academic model, if two or three forges on the other side of the Pacific keep expanding exactly as planned — with no real backup if they don't."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; America Wants 300 New Gigawatts of Nuclear Power by 2050. Its Own Heavy-Forging Capacity Can Build About 13.</title>
+<meta name="description" content="The reactor design isn't the bottleneck for America's nuclear buildout &mdash; the steel is. A 2026 study finds US-only forging capacity supports about 13 of the 300 gigawatts Washington wants by 2050." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c1440e;
+    --accent-a-tint: #f8ddd0;
+    --accent-b: #2a6f97;
+    --accent-b-tint: #dce9f0;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e8774a;
+      --accent-a-tint: #2e1b12;
+      --accent-b: #5fa8cf;
+      --accent-b-tint: #142530;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e8774a;
+    --accent-a-tint: #2e1b12;
+    --accent-b: #5fa8cf;
+    --accent-b-tint: #142530;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c1440e;
+    --accent-a-tint: #f8ddd0;
+    --accent-b: #2a6f97;
+    --accent-b-tint: #dce9f0;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-pathways {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+    flex-wrap: wrap;
+  }
+  .wl-pathways button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.02em;
+    padding: 7px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .wl-pathways button[aria-pressed="true"] { background: var(--accent-a); color: #fff; }
+  .wl-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-slider-wrap { flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px; }
+  .wl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .wl-slider:disabled { opacity: 0.35; cursor: default; }
+  .wl-size-readout { font-size: 12.5px; color: var(--ink); font-weight: 700; min-width: 86px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+    .wl-size-readout { text-align: left; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 15, 2026</span>
+    <span class="category-chip">REACTOR FORGING</span>
+  </div>
+  <h1>America Wants 300 New Gigawatts of Nuclear Power by 2050. Its Own Heavy-Forging Capacity Can Build About 13.</h1>
+  <p class="lede">The reactor design isn't the bottleneck in America's nuclear buildout. The steel is. Large reactor pressure vessels have to be forged from single 500&ndash;600-tonne ingots under presses exerting 14,000&ndash;15,000 tons of force &mdash; and only a handful of machines on Earth can do that. A 2026 McMaster University study modeling that global capacity found the US, on its own, could build about 13 of the roughly 300 new gigawatts Washington wants by 2050. Leaning on Japan and South Korea barely clears the bar &mdash; and the margin is thinner than it looks.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    "Forging the Nuclear Renaissance" (Player, Tadrous, Zychowicz &amp; Calic, McMaster University, 2026) modeled heavy-forging output across 16 facilities in 9 countries against the roughly 300-gigawatt US nuclear target referenced since a May 2025 federal push. Domestic-only capacity supports about 13 gigawatts by 2050 &mdash; under 5% of the goal. Add Japanese and South Korean presses and the model reaches roughly 319 gigawatts, just clearing the target &mdash; but a modeled 10% drop in available allied capacity (one press down, or Tokyo and Seoul prioritizing their own orders) cuts that to about 266 gigawatts, back under the bar. A third pathway folding in Chinese and Russian forging capacity comfortably clears 300 on paper; the authors call relying on it geopolitically untenable, not technically unreasonable.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Three ways to hit 300 gigawatts &mdash; and how fragile each one is</h2>
+      <p class="wl-caption mono">Pick a supply pathway. The "US Only" and "+ China &amp; Russia" bars are fixed at the paper's reported values (the latter's exact figure isn't given &mdash; shown here as a representative bar comfortably past the line). The "+ Japan &amp; S. Korea" slider is anchored to the paper's own two published points (100% of assumed capacity &rarr; 319 GW; 90% &rarr; 266 GW) and extrapolated linearly beyond that for illustration &mdash; real sensitivity could be lumpier, since a few presses carry most of the total.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Interactive chart of achievable nuclear buildout gigawatts by 2050 under three forging-capacity pathways, with a slider for allied-capacity availability and a fixed 300-gigawatt target line">
+      <div class="wl-controls">
+        <div class="wl-pathways" role="group" aria-label="Forging supply pathway">
+          <button type="button" id="wl-path-us" aria-pressed="true">US Only</button>
+          <button type="button" id="wl-path-allied" aria-pressed="false">+ Japan &amp; S. Korea</button>
+          <button type="button" id="wl-path-global" aria-pressed="false">+ China &amp; Russia</button>
+        </div>
+        <button type="button" class="wl-reset-btn" id="wl-reset-btn">Reset</button>
+      </div>
+      <div class="wl-controls">
+        <div class="wl-slider-wrap">
+          <input type="range" class="wl-slider" id="wl-slider" min="50" max="100" step="1" value="100" aria-label="Allied capacity available, from 50% to 100% (only active for the Japan and South Korea pathway)" />
+          <span class="wl-size-readout mono tabular" id="wl-size-readout">100% available</span>
+        </div>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="300" role="img" aria-label="Horizontal bar showing achievable gigawatts of new nuclear capacity by 2050 against a dashed 300-gigawatt target line, for the selected supply pathway"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Pathway</span>
+          <span class="wl-stat-value" id="wl-stat-pathway">US forges only</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Achievable by 2050</span>
+          <span class="wl-stat-value tabular" id="wl-stat-gw" style="color:var(--accent-a);">13 GW</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">% of target</span>
+          <span class="wl-stat-value tabular" id="wl-stat-pct">4%</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">US target</span>
+          <span class="wl-stat-value tabular">300 GW</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">US-only: the two largest American presses (Lehigh Heavy Forge, North American Forgemasters) run around 10,000 tons &mdash; below the scale needed to forge a reactor-vessel dome as a single piece. Neither assumption slider nor pathway choice changes this fixed modeled ceiling.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Washington wants a lot more nuclear power by 2050 &mdash; the figure that's been in circulation since a May 2025 federal push is roughly 300 new gigawatts, enough to more than quadruple the country's existing nuclear fleet. The reactors themselves aren't really the bottleneck. The single biggest chunk of steel inside a large reactor &mdash; the pressure vessel that holds the nuclear core &mdash; has to be forged from one enormous ingot, 500 to 600 tonnes of hot steel, squeezed under presses exerting 14,000 to 15,000 tons of force. Only a handful of machines on Earth can do that, and the United States doesn't currently own one big enough to forge a reactor vessel's dome in a single piece.</p>
+      <p>The company that can is mostly one: Japan Steel Works, whose plant in Muroran, Japan, has supplied the giant forgings behind a large share of the world's reactors for decades. South Korea has one comparable press too. China and Russia have their own, but for obvious reasons, most Western buyers don't want to depend on either.</p>
+      <p>A 2026 study out of McMaster University modeled what happens if the US tries to hit that 300-gigawatt target using only domestic forges: the math caps out around 13 gigawatts &mdash; under 5% of the goal. Lean on Japan and South Korea as well, and the number jumps to roughly 319 gigawatts, just over target &mdash; but barely, and fragile. Take away even a tenth of that combined capacity (one press down for maintenance, say, or Tokyo and Seoul prioritizing their own reactor orders first) and the total falls to about 266 gigawatts, short of the goal again. Meanwhile, Japan Steel Works itself is racing to roughly double its own output by 2028 &mdash; a sign the company knows exactly how tight this is about to get, for everyone who's counting on it.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Large light-water reactor pressure vessels, and the heaviest steam-generator and turbine-rotor forgings alongside them, are made from single monolithic ingots &mdash; typically 500 to 600 tonnes of molten steel, cast and then forged under open-die presses rated at roughly 14,000 to 15,000 metric tons of force. The scale matters metallurgically: a single-piece forging avoids welded seams that would otherwise have to withstand decades of neutron embrittlement and thermal cycling inside the reactor's primary coolant boundary, the plant's highest-consequence pressure boundary. Globally, only a small number of presses can produce ingots at that scale: Japan Steel Works operates two roughly 14,000-ton presses at its Muroran works; South Korea's Doosan/Taewoong group runs a comparable 15,000-ton press; China First Heavy Industries and Shanghai Electric maintain heavy-forging lines in China; and France's Framatome-owned Le Creusot forge (notable for a well-documented 2015&ndash;2016 quality-control scandal) and several Russian facilities round out the remaining global capacity. The two largest US forges &mdash; Lehigh Heavy Forge and North American Forgemasters &mdash; run roughly 10,000-ton presses, below the scale needed to produce a reactor-vessel dome or other single-piece components as a monolithic forging.</p>
+      <p>A 2026 McMaster University analysis ("Forging the Nuclear Renaissance," Player, Tadrous, Zychowicz &amp; Calic) modeled forging output across those 16 facilities in 9 countries against the roughly 300-gigawatt-by-2050 US nuclear-buildout target referenced since a May 2025 federal push. Using domestic capacity alone, the model caps buildout near 13 gigawatts &mdash; under 5% of target. Adding Japanese and South Korean capacity under baseline assumptions reaches approximately 319 gigawatts, narrowly clearing the goal, but the authors flag this pathway as highly sensitive to capacity concentrated in very few presses: a modeled 10% reduction in available allied capacity drops the achievable total to roughly 266 gigawatts, back below target. A third pathway incorporating Chinese and Russian forging capacity comfortably exceeds 300 gigawatts on paper, but the authors describe relying on it as geopolitically untenable rather than technically unreasonable.</p>
+      <p>Separately, Japan Steel Works has publicly stated it intends to roughly double its own nuclear-component output by 2028, reaffirmed as on schedule in November 2026 financial disclosures &mdash; expansion that any US allied-pathway projection implicitly depends on materializing, against competing orders from Japan's own reactor restarts and other countries' simultaneous nuclear-expansion plans.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> The AI-driven push for more nuclear baseload power only clears a 300-gigawatt US buildout target, by one academic model, if two or three forges on the other side of the Pacific keep expanding exactly as planned &mdash; with no real backup if they don't.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Big Tech's AI power-purchase agreements are a meaningful share of the demand behind the 300-gigawatt nuclear target, yet the pathway to meeting it runs through a handful of non-US forging presses whose own capacity is already being bid for by Japan's and South Korea's domestic reactor programs &mdash; a single-point-of-failure risk sitting upstream of every AI-adjacent nuclear power deal.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6981467" target="_blank" rel="noopener">SSRN &mdash; Player, Tadrous, Zychowicz &amp; Calic, "Forging the Nuclear Renaissance: Can Global Heavy-Forging Capacity Support a 300 GW U.S. Nuclear Buildout?" (McMaster University, 2026)</a></li>
+    <li><a href="https://news.mcmaster.ca/is-the-world-willing-to-support-americas-nuclear-ambitions-q-a-with-expert-goran-calic/" target="_blank" rel="noopener">McMaster University News &mdash; "Is the world willing to support America's nuclear ambitions? Q&amp;A with expert Goran Calic"</a></li>
+    <li><a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/heavy-manufacturing-of-power-plants" target="_blank" rel="noopener">World Nuclear Association &mdash; "Heavy Manufacturing of Power Plants"</a></li>
+    <li><a href="https://www.post-gazette.com/business/north-american-forgemasters-new-castle-RNV7BUHA2JHX3EFZGE7II7VLVA/" target="_blank" rel="noopener">Pittsburgh Post-Gazette &mdash; "New Castle's heavy forge is light on work &mdash; for now"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var LOGICAL_W = 1160, LOGICAL_H = 300;
+    var TWEEN_MS = 420;
+    var TARGET = 300;
+    var SCALE_MAX = 350;
+
+    var PATHWAYS = {
+      us: {
+        label: 'US forges only',
+        detail: "US-only: the two largest American presses (Lehigh Heavy Forge, North American Forgemasters) run around 10,000 tons — below the scale needed to forge a reactor-vessel dome as a single piece. Neither assumption slider nor pathway choice changes this fixed modeled ceiling.",
+        fixed: 13
+      },
+      allied: {
+        label: 'US + Japan + S. Korea',
+        detailAt100: "At full assumed capacity, adding Japan Steel Works and South Korea's Doosan/Taewoong press gets the model to about 319 GW — just over the 300 GW line.",
+        detailLow: "Drag the slider down: the paper models a 10% drop in available allied capacity cutting the total to about 266 GW — back under target. A handful of presses carry most of this number."
+      },
+      global: {
+        label: 'US + Japan + S. Korea + China + Russia',
+        detail: "Folding in Chinese and Russian forging capacity clears 300 GW comfortably on paper (the study doesn't give a precise figure — shown here schematically). The authors call relying on this pathway geopolitically untenable, not technically unreasonable.",
+        fixed: 338
+      }
+    };
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('wl-slider');
+    var sizeReadout = document.getElementById('wl-size-readout');
+    var btnUs = document.getElementById('wl-path-us');
+    var btnAllied = document.getElementById('wl-path-allied');
+    var btnGlobal = document.getElementById('wl-path-global');
+    var resetBtn = document.getElementById('wl-reset-btn');
+    var statPathway = document.getElementById('wl-stat-pathway');
+    var statGw = document.getElementById('wl-stat-gw');
+    var statPct = document.getElementById('wl-stat-pct');
+    var detailEl = document.getElementById('wl-detail');
+
+    var pathway = 'us';
+    var alliedCap = 100;
+    var displayedGw = 13;
+    var animId = null;
+    var animStart = 0;
+    var animFrom = 13;
+    var animTo = 13;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+
+    function alliedGwAt(cap) {
+      var slope = (319 - 266) / 10;
+      return Math.max(0, 319 - slope * (100 - cap));
+    }
+
+    function targetGw() {
+      if (pathway === 'us') return PATHWAYS.us.fixed;
+      if (pathway === 'global') return PATHWAYS.global.fixed;
+      return alliedGwAt(alliedCap);
+    }
+
+    function currentDetail() {
+      if (pathway === 'us') return PATHWAYS.us.detail;
+      if (pathway === 'global') return PATHWAYS.global.detail;
+      return alliedCap >= 97 ? PATHWAYS.allied.detailAt100 : PATHWAYS.allied.detailLow;
+    }
+
+    function draw(gw) {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b')
+      };
+
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var padX = 60, barX = padX, barY = 70, barH = 92;
+      var barW = LOGICAL_W - padX * 2;
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('ACHIEVABLE NEW NUCLEAR CAPACITY BY 2050, GIGAWATTS — ' + PATHWAYS[pathway].label.toUpperCase(), barX, barY - 16);
+
+      ctx.fillStyle = c.surface;
+      ctx.fillRect(barX, barY, barW, barH);
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(barX, barY, barW, barH);
+
+      var fillW = barW * Math.min(1, gw / SCALE_MAX);
+      ctx.fillStyle = gw >= TARGET ? c.accentB : c.accentA;
+      ctx.fillRect(barX, barY, fillW, barH);
+
+      var targetX = barX + barW * (TARGET / SCALE_MAX);
+      ctx.strokeStyle = c.ink;
+      ctx.setLineDash([6, 5]);
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(targetX, barY - 6);
+      ctx.lineTo(targetX, barY + barH + 6);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.font = '700 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.textAlign = 'center';
+      ctx.fillText('300 GW TARGET', targetX, barY + barH + 24);
+      ctx.textAlign = 'left';
+
+      ctx.font = '700 22px system-ui, -apple-system, sans-serif';
+      ctx.fillStyle = (fillW > 90) ? '#ffffff' : c.ink;
+      var labelX = (fillW > 90) ? barX + 14 : barX + fillW + 10;
+      ctx.fillText(Math.round(gw) + ' GW', labelX, barY + barH / 2 + 7);
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('0', barX, barY + barH + 42);
+      ctx.textAlign = 'right';
+      ctx.fillText(SCALE_MAX + ' GW SCALE', barX + barW, barY + barH + 42);
+      ctx.textAlign = 'left';
+    }
+
+    function updateSide() {
+      var gw = targetGw();
+      statPathway.textContent = PATHWAYS[pathway].label;
+      statGw.textContent = Math.round(gw) + ' GW';
+      statGw.style.color = gw >= TARGET ? 'var(--accent-b)' : 'var(--accent-a)';
+      statPct.textContent = Math.round((gw / TARGET) * 100) + '%';
+      detailEl.textContent = currentDetail();
+      sizeReadout.textContent = alliedCap + '% available';
+      slider.disabled = pathway !== 'allied';
+    }
+
+    function animate(ts) {
+      if (!animStart) animStart = ts;
+      var elapsed = ts - animStart;
+      if (elapsed < TWEEN_MS) {
+        var t = easeOutCubic(elapsed / TWEEN_MS);
+        displayedGw = animFrom + (animTo - animFrom) * t;
+        draw(displayedGw);
+        animId = requestAnimationFrame(animate);
+      } else {
+        displayedGw = animTo;
+        draw(displayedGw);
+        animId = null;
+        animStart = 0;
+      }
+    }
+
+    function transitionTo(newGw) {
+      if (animId) cancelAnimationFrame(animId);
+      if (reduceMotion) {
+        displayedGw = newGw;
+        draw(displayedGw);
+        return;
+      }
+      animFrom = displayedGw;
+      animTo = newGw;
+      animStart = 0;
+      animId = requestAnimationFrame(animate);
+    }
+
+    function setPathway(p) {
+      pathway = p;
+      btnUs.setAttribute('aria-pressed', String(p === 'us'));
+      btnAllied.setAttribute('aria-pressed', String(p === 'allied'));
+      btnGlobal.setAttribute('aria-pressed', String(p === 'global'));
+      updateSide();
+      transitionTo(targetGw());
+    }
+
+    btnUs.addEventListener('click', function () { setPathway('us'); });
+    btnAllied.addEventListener('click', function () { setPathway('allied'); });
+    btnGlobal.addEventListener('click', function () { setPathway('global'); });
+
+    slider.addEventListener('input', function () {
+      alliedCap = Number(slider.value);
+      if (pathway !== 'allied') return;
+      updateSide();
+      transitionTo(targetGw());
+    });
+
+    resetBtn.addEventListener('click', function () {
+      alliedCap = 100;
+      slider.value = 100;
+      setPathway('us');
+    });
+
+    document.addEventListener('ss-theme-changed', function () { draw(displayedGw); });
+
+    setupCanvasDPR();
+    updateSide();
+    draw(displayedGw);
+  })();
+</script>
+</body>
+</html>
