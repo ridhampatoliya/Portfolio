@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-16","category":"OFFSHORE COMPUTE","headline":"The Average Wait to Join the US Power Grid Now Tops Five Years. A Ship Classifier Just Approved a Data Center Built to Skip It Completely","summary":"Lloyd's Register approved a concept for a 100-megawatt data center built onto an LNG-powered ship, generating its own electricity onboard and reusing the deep cold released while turning liquid gas back into gas to help cool its servers — skipping the grid's years-long interconnection queue entirely.","whyItMatters":"AI's power crunch is pulling shipyards and LNG infrastructure into the compute supply chain — a sign some AI capacity may ship by sea before it ever touches a national grid."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; The Average Wait to Join the US Power Grid Now Tops Five Years. A Ship Classifier Just Approved a Data Center Built to Skip It Completely.</title>
+<meta name="description" content="Lloyd's Register approved a 100-megawatt floating data center that generates its own power from LNG and recycles the gas's deep cold to help cool its servers &mdash; bypassing the grid's 5+ year interconnection queue entirely." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #d9730d;
+    --accent-a-tint: #faeadb;
+    --accent-b: #1b7f93;
+    --accent-b-tint: #d7edf1;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f0975a;
+      --accent-a-tint: #32220f;
+      --accent-b: #4fb9ce;
+      --accent-b-tint: #0e2730;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f0975a;
+    --accent-a-tint: #32220f;
+    --accent-b: #4fb9ce;
+    --accent-b-tint: #0e2730;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #d9730d;
+    --accent-a-tint: #faeadb;
+    --accent-b: #1b7f93;
+    --accent-b-tint: #d7edf1;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-slider-wrap { flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px; }
+  .wl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .wl-size-readout { font-size: 12.5px; color: var(--ink); font-weight: 700; min-width: 128px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+    .wl-size-readout { text-align: left; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 16, 2026</span>
+    <span class="category-chip">OFFSHORE COMPUTE</span>
+  </div>
+  <h1>The Average Wait to Join the US Power Grid Now Tops Five Years. A Ship Classifier Just Approved a Data Center Built to Skip It Completely.</h1>
+  <p class="lede">On December 10, Lloyd's Register &mdash; one of the firms that certifies ships are safe to build &mdash; approved the concept design for a 100-megawatt data center that carries its own power plant and never connects to a national grid at all. Wison New Energies' "Floating Power Data Centre" generates electricity onboard from liquefied natural gas, and is exploring reusing the deep cold released while turning that LNG back into gas to help cool its own servers. It's a design approval, not a built ship &mdash; and at least three other shipyards are racing toward the same idea.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Lawrence Berkeley National Lab's 2026 "Queued Up" census of every US power project waiting to connect to the grid found a median wait of more than five years from interconnection request to commercial operation &mdash; on PJM alone, average wait times have stretched from under two years in 2008 to roughly eight by 2025. AI data centers can't absorb that. Floating, self-powered designs like Wison's sidestep the queue by generating and consuming power on the same hull, with no grid connection step at all. This one is still at the approval-in-principle stage: no customer, construction site, or delivery date has been announced.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Where does the onboard power actually go?</h2>
+      <p class="wl-caption mono">Drag the slider to see how much of the ship's 100 MW of onboard power is illustratively available to run GPUs versus lost to cooling, depending on how much of the LNG regasification's waste cold gets captured. Wison has not published the real split &mdash; the 0%-capture baseline (27 MW to cooling) and the shape of the curve are this page's own illustrative assumption, built from typical air-cooled data-center cooling overhead, meant to show the mechanism, not Wison's actual numbers.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Interactive chart of a floating LNG-powered data center's 100 megawatts of onboard power, split between cooling draw and net power delivered to GPUs, as a function of how much regasification cold energy is captured">
+      <div class="wl-controls">
+        <div class="wl-slider-wrap">
+          <input type="range" class="wl-slider" id="wl-slider" min="0" max="100" step="1" value="0" aria-label="Regasification cold energy captured for cooling, from 0% to 100%" />
+          <span class="wl-size-readout mono tabular" id="wl-size-readout">0% captured</span>
+        </div>
+        <button type="button" class="wl-reset-btn" id="wl-reset-btn">Reset</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="300" role="img" aria-label="Stacked bar showing the 100 megawatts of onboard power split between cooling draw and net power to GPU racks, with a dashed reference line at the no-capture cooling baseline"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Cold energy captured</span>
+          <span class="wl-stat-value tabular" id="wl-stat-capture">0%</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Cooling draw</span>
+          <span class="wl-stat-value tabular" id="wl-stat-cooling" style="color:var(--accent-a);">27 MW</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Net power to GPUs</span>
+          <span class="wl-stat-value tabular" id="wl-stat-net" style="color:var(--accent-b);">73 MW</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Extra IT power unlocked</span>
+          <span class="wl-stat-value tabular" id="wl-stat-extra">+0 MW</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">No capture: all the cold released while turning LNG back into gas is dumped into the sea, same as an ordinary import terminal. Conventional chillers alone have to cool the racks, at an illustrative 27 MW of the 100 MW generated.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Picture a data center that never has to ask a power company for permission to turn on. In the US today, before a big new electricity user &mdash; or a new power plant &mdash; can connect to the grid, it joins a queue. Lawrence Berkeley National Lab's annual census of every project waiting in that queue found the typical one now takes more than five years from request to actually getting power; on the mid-Atlantic grid operator PJM alone, the wait has stretched from under two years in 2008 to roughly eight. AI data centers, built to start running GPUs within a year or two of breaking ground, can't wait that long.</p>
+      <p>So a handful of shipbuilders are proposing an end run: put the power plant and the data center on the same hull, and skip the grid entirely. On December 10, Lloyd's Register &mdash; one of the agencies that certifies ships are safe to build &mdash; approved exactly that concept from a company called Wison New Energies. Their "Floating Power Data Centre" carries liquefied natural gas (LNG), turns it back into gas onboard, burns it to generate up to 100 megawatts of electricity, and feeds that straight into racks of servers bolted to the same deck. Anchor it off a coast with no grid connection in sight, and you've got an instant AI data center.</p>
+      <p>Here's the clever bit: turning LNG back into gas means warming it from about -162&deg;C, which requires absorbing a huge amount of heat from somewhere. Normal LNG terminals just dump that "coldness" into the sea. Wison is exploring routing some of it into the server room instead, as a form of free air conditioning. It's only a design approval, not a finished ship &mdash; but Samsung Heavy, Hanwha Ocean, and Seatrium have all shown rival floating data-center concepts this year too.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>The idea links two outcomes that both fall out of a single step: regasifying LNG. LNG is natural gas chilled to about -162&deg;C, shrinking it to roughly 1/600th its gaseous volume so it's economical to ship. Before use, it must be warmed back into gas &mdash; regasification, an endothermic process that needs an external heat source. Conventional import terminals draw that heat from seawater or ambient air, and in both cases the "cold energy" absorbed from the LNG is simply released back into the environment as a byproduct nobody captures.</p>
+      <p>Wison New Energies' Floating Power Data Centre (FPDC), which received a Lloyd's Register Approval in Principle (AiP) on December 10, 2026, proposes reclaiming part of that cold energy through an intermediate closed loop &mdash; using the ship's own regasification process as a pre-chiller for the data center's cooling system, supplementing rather than replacing conventional seawater heat rejection. Lloyd's Register's AiP is a design-stage review: it checks LNG containment, power distribution, and data-center-module integration against marine and offshore safety codes, and confirms there's no fundamental technical obstacle. It is not a shipyard order &mdash; no customer, construction site, or delivery date has been announced, and Wison's own public materials describe the cold-energy use case as still being "explored," not finalized. The next step is front-end engineering design (FEED).</p>
+      <p>The 100 MW figure describes continuous IT load generated onboard by LNG-fired power generation rather than drawn from a transmission grid &mdash; which is the entire point. Lawrence Berkeley National Lab's 2026 "Queued Up" survey found the median US interconnection request now takes over five years to reach commercial operation (PJM's own average has gone from under two years in 2008 to roughly eight by 2025), a timeline incompatible with AI capital-deployment cycles. Floating designs let a hull, power train, and server modules be fabricated in parallel at a shipyard and towed to a coastal site &mdash; though none of 2026's entrants, including Samsung Heavy Industries and Supermicro's rival 50 MW seawater-cooled design and Hanwha Ocean's 60 MW self-powered concept, has published a verified total deployment timeline.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> AI's power crunch is pulling shipyards and LNG infrastructure into the compute supply chain &mdash; a sign some AI capacity may ship by sea before it ever touches a national grid.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> With median US interconnection timelines now exceeding five years, marine classification societies and LNG-terminal engineering firms are becoming load-bearing nodes in AI infrastructure buildout, alongside utilities and chipmakers.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2026/wison-new-energies-receives-lloyds-register-approval-for-100mw-floating-power-data-centre-concept/" target="_blank" rel="noopener">Lloyd's Register &mdash; "Wison New Energies Receives Lloyd's Register Approval for 100MW Floating Power Data Centre Concept" (Dec 10, 2026)</a></li>
+    <li><a href="https://www.oedigital.com/news/544954-wison-secures-lloyd-s-register-nod-for-100mw-floating-data-centre" target="_blank" rel="noopener">Offshore Engineer &mdash; "Wison Secures Lloyd's Register Nod for 100MW Floating Data Centre"</a></li>
+    <li><a href="https://www.offshore-mag.com/equipment-engineering/news/55424922/lloyds-register-wison-new-energies-obtains-aip-for-floating-power-data-center" target="_blank" rel="noopener">Offshore Magazine &mdash; "Wison New Energies Obtains AiP for Floating Power Data Center"</a></li>
+    <li><a href="https://emp.lbl.gov/publications/queued-2026-edition-characteristics" target="_blank" rel="noopener">Lawrence Berkeley National Laboratory &mdash; "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection"</a></li>
+    <li><a href="https://www.tomshardware.com/tech-industry/samsung-heavy-industries-recruits-greek-shipowner-and-supermicro-to-bring-50mw-floating-ai-data-centers-to-market" target="_blank" rel="noopener">Tom's Hardware &mdash; "Samsung Heavy Industries Recruits Greek Shipowner and Supermicro to Bring 50MW Floating AI Data Centers to Market"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var LOGICAL_W = 1160, LOGICAL_H = 300;
+    var TWEEN_MS = 380;
+    var TOTAL_POWER = 100;
+    var BASELINE_COOLING = 27;
+    var FLOOR_COOLING = 6;
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('wl-slider');
+    var sizeReadout = document.getElementById('wl-size-readout');
+    var resetBtn = document.getElementById('wl-reset-btn');
+    var statCapture = document.getElementById('wl-stat-capture');
+    var statCooling = document.getElementById('wl-stat-cooling');
+    var statNet = document.getElementById('wl-stat-net');
+    var statExtra = document.getElementById('wl-stat-extra');
+    var detailEl = document.getElementById('wl-detail');
+
+    var capturePct = 0;
+    var displayedCooling = BASELINE_COOLING;
+    var animId = null;
+    var animStart = 0;
+    var animFrom = BASELINE_COOLING;
+    var animTo = BASELINE_COOLING;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+
+    function coolingAt(pct) {
+      return BASELINE_COOLING - (BASELINE_COOLING - FLOOR_COOLING) * (pct / 100);
+    }
+
+    function currentDetail(pct) {
+      if (pct <= 0) {
+        return "No capture: all the cold released while turning LNG back into gas is dumped into the sea, same as an ordinary import terminal. Conventional chillers alone have to cool the racks, at an illustrative 27 MW of the 100 MW generated.";
+      }
+      if (pct < 60) {
+        return "Partial capture: some of the regasification cold is piped into an intermediate loop that pre-cools the data center's coolant before conventional chillers handle the rest.";
+      }
+      if (pct < 100) {
+        return "Most of the cooling load is being offset by cold that would otherwise be wasted. Wison still backs this up with conventional seawater heat rejection for whatever the cold loop can't cover.";
+      }
+      return "Full capture is this illustration's idealized ceiling, not a confirmed design. Wison's own materials describe this cold-energy use case as still being “explored” — real hardware will likely land somewhere below this line.";
+    }
+
+    function draw(cooling) {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b')
+      };
+      var net = TOTAL_POWER - cooling;
+
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var padX = 60, barX = padX, barY = 76, barH = 92;
+      var barW = LOGICAL_W - padX * 2;
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('100 MW ONBOARD POWER — COOLING DRAW VS. NET POWER TO GPU RACKS (ILLUSTRATIVE)', barX, barY - 16);
+
+      ctx.fillStyle = c.surface;
+      ctx.fillRect(barX, barY, barW, barH);
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(barX, barY, barW, barH);
+
+      var coolW = barW * (cooling / TOTAL_POWER);
+      ctx.fillStyle = c.accentA;
+      ctx.fillRect(barX, barY, coolW, barH);
+      ctx.fillStyle = c.accentB;
+      ctx.fillRect(barX + coolW, barY, barW - coolW, barH);
+
+      var baselineX = barX + barW * (BASELINE_COOLING / TOTAL_POWER);
+      ctx.strokeStyle = c.ink;
+      ctx.setLineDash([6, 5]);
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(baselineX, barY - 6);
+      ctx.lineTo(baselineX, barY + barH + 6);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.textAlign = 'center';
+      ctx.fillText('NO-CAPTURE BASELINE', baselineX, barY + barH + 22);
+      ctx.textAlign = 'left';
+
+      ctx.font = '700 18px system-ui, -apple-system, sans-serif';
+      if (coolW > 70) {
+        ctx.fillStyle = '#ffffff';
+        ctx.fillText('COOLING ' + Math.round(cooling) + ' MW', barX + 12, barY + barH / 2 + 6);
+      } else if (coolW > 28) {
+        ctx.fillStyle = c.ink;
+        ctx.font = '700 12px system-ui, -apple-system, sans-serif';
+        ctx.fillText(Math.round(cooling) + ' MW', barX + 6, barY + barH / 2 + 4);
+      }
+
+      var netLabelX = barX + coolW + 12;
+      ctx.font = '700 18px system-ui, -apple-system, sans-serif';
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText('NET TO GPUs ' + Math.round(net) + ' MW', netLabelX, barY + barH / 2 + 6);
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('0 MW', barX, barY + barH + 42);
+      ctx.textAlign = 'right';
+      ctx.fillText('100 MW', barX + barW, barY + barH + 42);
+      ctx.textAlign = 'left';
+    }
+
+    function updateSide(pct) {
+      var cooling = coolingAt(pct);
+      var net = TOTAL_POWER - cooling;
+      var baselineNet = TOTAL_POWER - BASELINE_COOLING;
+      statCapture.textContent = Math.round(pct) + '%';
+      statCooling.textContent = Math.round(cooling) + ' MW';
+      statNet.textContent = Math.round(net) + ' MW';
+      statExtra.textContent = '+' + Math.round(net - baselineNet) + ' MW';
+      detailEl.textContent = currentDetail(pct);
+      sizeReadout.textContent = Math.round(pct) + '% captured';
+    }
+
+    function animate(ts) {
+      if (!animStart) animStart = ts;
+      var elapsed = ts - animStart;
+      if (elapsed < TWEEN_MS) {
+        var t = easeOutCubic(elapsed / TWEEN_MS);
+        displayedCooling = animFrom + (animTo - animFrom) * t;
+        draw(displayedCooling);
+        animId = requestAnimationFrame(animate);
+      } else {
+        displayedCooling = animTo;
+        draw(displayedCooling);
+        animId = null;
+        animStart = 0;
+      }
+    }
+
+    function transitionTo(newCooling) {
+      if (animId) cancelAnimationFrame(animId);
+      if (reduceMotion) {
+        displayedCooling = newCooling;
+        draw(displayedCooling);
+        return;
+      }
+      animFrom = displayedCooling;
+      animTo = newCooling;
+      animStart = 0;
+      animId = requestAnimationFrame(animate);
+    }
+
+    slider.addEventListener('input', function () {
+      capturePct = Number(slider.value);
+      updateSide(capturePct);
+      transitionTo(coolingAt(capturePct));
+    });
+
+    resetBtn.addEventListener('click', function () {
+      capturePct = 0;
+      slider.value = 0;
+      updateSide(capturePct);
+      transitionTo(coolingAt(capturePct));
+    });
+
+    document.addEventListener('ss-theme-changed', function () { draw(displayedCooling); });
+
+    setupCanvasDPR();
+    updateSide(capturePct);
+    draw(displayedCooling);
+  })();
+</script>
+</body>
+</html>
