@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-17","category":"ROBOT ACTUATORS","headline":"The US Banned Imports of Chinese Humanoid Robots in July. In 12 Days, China Starts Requiring a License to Export the Joint That Makes Them Walk","summary":"China will require an export license to sell a \u2018legged robot,\u2019 its integrated joint, or related software starting December 29 \u2014 a direct countermeasure to the FCC's July 28 ban on importing Chinese humanoid robots. Both rules circle the same part: the actuator, the motor-and-gearbox joint that can be 40-60% of a humanoid's cost.","whyItMatters":"Washington is worried about what's inside the robots coming in; Beijing just decided what can go out \u2014 and the part both sides are maneuvering around is the actuator, the joint that actually gets a humanoid to walk."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; The US Banned Imports of Chinese Humanoid Robots in July. In 12 Days, China Starts Requiring a License to Export the Joint That Makes Them Walk.</title>
+<meta name="description" content="China's commerce and customs authorities will require an export license for legged robots, their integrated joints, and related software starting December 29 &mdash; a direct countermeasure to the FCC's July 28 ban on importing Chinese humanoid robots. Both rules circle the same part: the actuator." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b91c1c;
+    --accent-a-tint: #fbe3e3;
+    --accent-b: #0f766e;
+    --accent-b-tint: #e0f1ef;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f87171;
+      --accent-a-tint: #3a1414;
+      --accent-b: #2dd4bf;
+      --accent-b-tint: #0e2b28;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f87171;
+    --accent-a-tint: #3a1414;
+    --accent-b: #2dd4bf;
+    --accent-b-tint: #0e2b28;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b91c1c;
+    --accent-a-tint: #fbe3e3;
+    --accent-b: #0f766e;
+    --accent-b-tint: #e0f1ef;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-slider-wrap { flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px; }
+  .wl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .wl-size-readout { font-size: 12.5px; color: var(--ink); font-weight: 700; min-width: 170px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+    .wl-size-readout { text-align: left; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 17, 2026</span>
+    <span class="category-chip">ROBOT ACTUATORS</span>
+  </div>
+  <h1>The US Banned Imports of Chinese Humanoid Robots in July. In 12 Days, China Starts Requiring a License to Export the Joint That Makes Them Walk.</h1>
+  <p class="lede">On November 30, China's Ministry of Commerce and General Administration of Customs jointly announced export controls on legged robots, their integrated joints, and the software that runs them &mdash; effective December 29. It's the clearest countermeasure yet to the FCC's July 28 ban on importing new foreign-made humanoid and quadruped robots, aimed squarely at China. Neither rule is really about the finished machine. Both are maneuvering around the same part: the actuator, the motorized joint that lets a robot walk.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Analysts including Gavekal estimate actuators run 40&ndash;60% of a humanoid robot's bill of materials, and China is estimated to hold roughly a quarter of the global actuator market versus about 5% for the US, with Chinese suppliers also dominant in the rare-earth magnets, precision bearings, and reducers that go inside the same joint. China's new control adds "integrated joints" for legged robots to its Dual-Use Items Export Control List in their own right &mdash; not just as part of a finished robot &mdash; alongside legged robots meeting specified weight, speed, and range thresholds, effective December 29.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">What does it cost to de-risk the joint?</h2>
+      <p class="wl-caption mono">Drag the slider to move a humanoid program's actuator sourcing away from Chinese-linked suppliers. Stated assumptions, illustrative only: non-Chinese harmonic-drive and precision-reducer capacity is modeled as covering roughly the first 20% of a buyer's volume cheaply; reported industry pricing has put Chinese-made reducers at 40&ndash;60% of Japanese-made equivalents' cost, so the model's cost multiplier approaches about 2&times; near that ceiling; past it, buyers are modeled as bidding for the same scarce non-Chinese slots, so cost and lead time rise faster. No single authoritative source confirms the exact ceiling &mdash; this is a teaching model of the mechanism, not a sourcing forecast for any real program.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Interactive chart of a humanoid program's actuator sourcing, split between Chinese-linked and non-Chinese suppliers, with a modeled cost multiplier and added lead time">
+      <div class="wl-controls">
+        <div class="wl-slider-wrap">
+          <input type="range" class="wl-slider" id="wl-slider" min="0" max="100" step="1" value="0" aria-label="Share of actuator volume sourced outside China, from 0% to 100%" />
+          <span class="wl-size-readout mono tabular" id="wl-size-readout">0% outside China</span>
+        </div>
+        <button type="button" class="wl-reset-btn" id="wl-reset-btn">Reset</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="300" role="img" aria-label="Stacked bar showing actuator sourcing split between non-Chinese and Chinese-linked suppliers, with a dashed reference line at the model's illustrative non-China capacity ceiling"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Sourced outside China</span>
+          <span class="wl-stat-value tabular" id="wl-stat-outside" style="color:var(--accent-b);">0%</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Still sourced from China</span>
+          <span class="wl-stat-value tabular" id="wl-stat-china" style="color:var(--accent-a);">100%</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Modeled cost vs. China-only</span>
+          <span class="wl-stat-value tabular" id="wl-stat-cost">1.00&times;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Modeled added lead time</span>
+          <span class="wl-stat-value tabular" id="wl-stat-lead">+0 wk</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">At 0%, every actuator comes from Chinese-linked suppliers &mdash; today's default for most humanoid programs, by several industry estimates. This model's 1.00&times; baseline.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>A humanoid robot's most expensive part isn't its AI brain &mdash; it's its joints. Every shoulder, hip, knee, and ankle needs an "actuator": a motor paired with a precision gearbox that turns a fast, weak spin into the strong, controlled push a limb needs to walk, lift, or catch its balance. By some estimates, actuators eat 40 to 60 percent of a humanoid robot's total cost, and China makes most of the ones in use today &mdash; one widely cited estimate puts its share of the global actuator market at around a quarter, versus roughly 5 percent for the US, with analysts describing China's grip on the broader humanoid hardware stack as even higher.</p>
+      <p>That concentration just became a geopolitical lever twice over. On July 28, the US Federal Communications Commission banned imports of new foreign-made humanoid and four-legged robots, citing national security risk from the sensors and communications hardware built into them &mdash; a rule aimed squarely at China. China didn't just complain. On November 30, its commerce and customs authorities announced their own countermeasure: starting December 29, exporting a "legged robot," or even just the integrated joint that makes one walk, will require a government license &mdash; the same regime China uses for other sensitive dual-use technology, like certain chipmaking tools.</p>
+      <p>Washington's rule is about what's hidden inside robots coming into the country. Beijing's is about what's allowed to leave &mdash; and it reaches past the finished robot to grab the joint itself. Western humanoid makers are already hunting for actuator suppliers in Japan, where Harmonic Drive Systems and others make a rival design. But by several accounts, that alternative capacity is a fraction of what China's suppliers can turn out, which means for now, de-risking the robot supply chain mostly just means paying a lot more for the same number of joints.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>A humanoid actuator is a motor-gearbox-encoder assembly engineered to deliver high torque at low speed inside a compact housing. Brushless DC or permanent-magnet synchronous motors spin at thousands of RPM but produce little usable torque directly, so a precision reduction stage &mdash; typically a harmonic drive (strain-wave gearing, prized for near-zero backlash) or a planetary or cycloidal reducer &mdash; steps that down by factors of roughly 50:1 to over 100:1, trading speed for torque while preserving the positional precision and backdrivability a walking joint needs. An encoder closes the position and force-control loop. This sub-assembly, not the AI stack, carries most of a humanoid's unit cost and nearly all of its mechanical-reliability risk: analysts including Gavekal, reported via Nikkei Asia, put actuators at 40&ndash;60% of a humanoid's bill of materials, with China holding roughly a quarter of the global actuator market against about 5% for the US, and dominant positions in the rare-earth permanent magnets, precision bearings, encoders, and motor-driver electronics feeding the same assembly.</p>
+      <p>The two governments' 2026 rules both target that layer, through different mechanisms. The FCC's July 28 order restricts import authorization for new foreign-made humanoid and quadruped robot models, citing supply-chain and cybersecurity risk tied to embedded sensors and communications hardware; it leaves previously authorized models untouched. China's Ministry of Commerce and General Administration of Customs countered on November 30 by adding legged and wheeled-legged robots meeting specified weight, speed, range, and environmental-operating thresholds &mdash; reportedly triggered by meeting any single one of several criteria &mdash; plus their integrated joints and associated control, simulation, and cloud-edge-device software, to the Dual-Use Items Export Control List, effective December 29. Officials said relevant trading partners had been notified in advance through existing export-control dialogue channels.</p>
+      <p>Because the control names the integrated joint as a controlled item independent of the finished robot it goes into, it reaches exactly the sub-assembly Western humanoid programs can least replace quickly: harmonic-drive and planetary-reducer capacity outside China exists but is small next to China's by most accounts, and qualifying a new actuator supplier for a load-bearing humanoid joint &mdash; where a failure means a fall &mdash; is not a drop-in substitution.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Washington is worried about what's inside the robots coming in; Beijing just decided what can go out &mdash; and the part both sides are maneuvering around is the actuator, the joint that actually gets a humanoid to walk.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Export-control architecture built for chips and chip tools is now being applied to robot sub-assemblies &mdash; meaning the actuator, not the AI model running on it, may decide who can field a humanoid robot fleet at scale.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.pbs.org/newshour/world/u-s-bans-foreign-made-humanoid-robots-targeting-china-over-national-security" target="_blank" rel="noopener">PBS NewsHour &mdash; "U.S. Bans Foreign-Made Humanoid Robots, Targeting China Over National Security" (July 28, 2026)</a></li>
+    <li><a href="http://english.scio.gov.cn/pressroom/2026-12/01/content_118795767.html" target="_blank" rel="noopener">State Council Information Office (China) &mdash; "China to Impose Export Controls on Certain Legged Robot-Related Items" (Dec 1, 2026)</a></li>
+    <li><a href="https://www.steptoe.com/en/news-publications/global-trade-and-investment-law-blog/chinas-new-export-controls-on-advanced-robots-could-add-momentum-to-us-onshoring.html" target="_blank" rel="noopener">Steptoe &mdash; "China's New Export Controls on Advanced Robots Could Add Momentum to US Onshoring"</a></li>
+    <li><a href="https://kr-asia.com/us-robot-curbs-lay-bare-industrys-dependence-on-chinese-parts" target="_blank" rel="noopener">KrASIA &mdash; "US Robot Curbs Lay Bare Industry's Dependence on Chinese Parts"</a></li>
+    <li><a href="https://www.supplychainbrain.com/articles/44581-china-threatens-retaliation-against-us-ban-on-foreign-humanoid-robots" target="_blank" rel="noopener">SupplyChainBrain &mdash; "China Threatens Retaliation Against US Ban on Foreign Humanoid Robots"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var LOGICAL_W = 1160, LOGICAL_H = 300;
+    var TWEEN_MS = 380;
+    var TOTAL = 100;
+    var CEILING = 20;
+    var DISPLAY_CAP = 8;
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('wl-slider');
+    var sizeReadout = document.getElementById('wl-size-readout');
+    var resetBtn = document.getElementById('wl-reset-btn');
+    var statOutside = document.getElementById('wl-stat-outside');
+    var statChina = document.getElementById('wl-stat-china');
+    var statCost = document.getElementById('wl-stat-cost');
+    var statLead = document.getElementById('wl-stat-lead');
+    var detailEl = document.getElementById('wl-detail');
+
+    var pct = 0;
+    var displayedPct = 0;
+    var animId = null;
+    var animStart = 0;
+    var animFrom = 0;
+    var animTo = 0;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+
+    function costMultiplier(h) {
+      if (h <= CEILING) {
+        return 1 + (h / CEILING) * 1.0;
+      }
+      var frac = (h - CEILING) / (TOTAL - CEILING);
+      return Math.min(DISPLAY_CAP, 2 + Math.pow(frac, 1.3) * 6);
+    }
+
+    function leadTimeWeeks(h) {
+      return (costMultiplier(h) - 1) * 6;
+    }
+
+    function currentDetail(h) {
+      if (h <= 1) {
+        return "At 0%, every actuator comes from Chinese-linked suppliers \u2014 today's default for most humanoid programs, by several industry estimates. This model's 1.00\u00d7 baseline.";
+      }
+      if (h < CEILING) {
+        return "Still within the model's illustrative ceiling for existing non-Chinese reducer and motor capacity. Diversifying this far mostly just costs more per unit.";
+      }
+      if (h < CEILING + 10) {
+        return "Around here, this model's illustrative ceiling for existing non-Chinese actuator capacity is reached \u2014 loosely estimated from reported production figures for Japan's Harmonic Drive Systems and peers against total known global reducer output. Past this point, buyers start competing for the same scarce slots.";
+      }
+      if (h < 70) {
+        return "Past the ceiling, this model assumes buyers are bidding against each other for the same limited non-Chinese capacity \u2014 cost and lead time rise faster than the China-only baseline would suggest.";
+      }
+      return "This end of the slider is this model's worst case: sourcing almost entirely outside China's actuator supply chain, against capacity that, by several analysts' accounts, wasn't built for that volume.";
+    }
+
+    function draw(h) {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b')
+      };
+
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var padX = 60, barX = padX, barY = 76, barH = 92;
+      var barW = LOGICAL_W - padX * 2;
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('ACTUATOR VOLUME \u2014 NON-CHINA VS. CHINA-LINKED SUPPLIERS (ILLUSTRATIVE MODEL)', barX, barY - 16);
+
+      ctx.fillStyle = c.surface;
+      ctx.fillRect(barX, barY, barW, barH);
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(barX, barY, barW, barH);
+
+      var outsideW = barW * (h / TOTAL);
+      ctx.fillStyle = c.accentB;
+      ctx.fillRect(barX, barY, outsideW, barH);
+      ctx.fillStyle = c.accentA;
+      ctx.fillRect(barX + outsideW, barY, barW - outsideW, barH);
+
+      var markerX = barX + barW * (CEILING / TOTAL);
+      ctx.strokeStyle = c.ink;
+      ctx.setLineDash([6, 5]);
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(markerX, barY - 6);
+      ctx.lineTo(markerX, barY + barH + 6);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.textAlign = 'center';
+      ctx.fillText('MODEL\u2019S CAPACITY CEILING', markerX, barY + barH + 22);
+      ctx.textAlign = 'left';
+
+      ctx.font = '700 16px system-ui, -apple-system, sans-serif';
+      if (outsideW > 90) {
+        ctx.fillStyle = '#ffffff';
+        ctx.fillText('NON-CHINA ' + Math.round(h) + '%', barX + 12, barY + barH / 2 + 6);
+      } else if (outsideW > 30) {
+        ctx.fillStyle = c.ink;
+        ctx.font = '700 12px system-ui, -apple-system, sans-serif';
+        ctx.fillText(Math.round(h) + '%', barX + 6, barY + barH / 2 + 4);
+      }
+
+      var chinaLabelX = barX + outsideW + 12;
+      ctx.font = '700 16px system-ui, -apple-system, sans-serif';
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText('CHINA-LINKED ' + Math.round(TOTAL - h) + '%', chinaLabelX, barY + barH / 2 + 6);
+
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('0%', barX, barY + barH + 42);
+      ctx.textAlign = 'right';
+      ctx.fillText('100%', barX + barW, barY + barH + 42);
+      ctx.textAlign = 'left';
+    }
+
+    function updateSide(h) {
+      var cost = costMultiplier(h);
+      var lead = leadTimeWeeks(h);
+      statOutside.textContent = Math.round(h) + '%';
+      statChina.textContent = Math.round(TOTAL - h) + '%';
+      statCost.textContent = cost.toFixed(2) + '\u00d7' + (cost >= DISPLAY_CAP ? '+' : '');
+      statLead.textContent = '+' + Math.round(lead) + ' wk';
+      detailEl.textContent = currentDetail(h);
+      sizeReadout.textContent = Math.round(h) + '% outside China';
+    }
+
+    function animate(ts) {
+      if (!animStart) animStart = ts;
+      var elapsed = ts - animStart;
+      if (elapsed < TWEEN_MS) {
+        var t = easeOutCubic(elapsed / TWEEN_MS);
+        displayedPct = animFrom + (animTo - animFrom) * t;
+        draw(displayedPct);
+        animId = requestAnimationFrame(animate);
+      } else {
+        displayedPct = animTo;
+        draw(displayedPct);
+        animId = null;
+        animStart = 0;
+      }
+    }
+
+    function transitionTo(newPct) {
+      if (animId) cancelAnimationFrame(animId);
+      if (reduceMotion) {
+        displayedPct = newPct;
+        draw(displayedPct);
+        return;
+      }
+      animFrom = displayedPct;
+      animTo = newPct;
+      animStart = 0;
+      animId = requestAnimationFrame(animate);
+    }
+
+    slider.addEventListener('input', function () {
+      pct = Number(slider.value);
+      updateSide(pct);
+      transitionTo(pct);
+    });
+
+    resetBtn.addEventListener('click', function () {
+      pct = 0;
+      slider.value = 0;
+      updateSide(pct);
+      transitionTo(pct);
+    });
+
+    document.addEventListener('ss-theme-changed', function () { draw(displayedPct); });
+
+    setupCanvasDPR();
+    updateSide(pct);
+    draw(displayedPct);
+  })();
+</script>
+</body>
+</html>
