@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-18","category":"STRANDED POWER","headline":"Bitcoin Mining Revenue Just Hit an All-Time Low, 63% Below the 2022 Bear Market's Floor. The Chips Are Useless for Anything Else \u2014 But AI Companies Are Paying Billions for the Power Hookups Underneath Them","summary":"Bitcoin's 'hashprice' crashed to a record low in early December \u2014 reportedly unprofitable even for brand-new mining rigs. The ASIC chips are worthless outside Bitcoin, but the already-approved electrical hookups under them aren't: AI hyperscalers are leasing the same megawatts for roughly 4x what mining ever paid.","whyItMatters":"Bitcoin mining's decade-long race for cheap, pre-approved electricity built exactly the real estate AI data centers now wait years to get \u2014 and a historic crypto bust just put it up for lease."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Bitcoin Mining Revenue Just Hit an All-Time Low, 63% Below the 2022 Bear Market's Floor. The Chips Are Useless for Anything Else &mdash; But AI Companies Are Paying Billions for the Power Hookups Underneath Them.</title>
+<meta name="description" content="Bitcoin's 'hashprice' crashed to a record low in early December, reportedly unprofitable even for brand-new mining rigs. The chips are worthless outside Bitcoin &mdash; but AI hyperscalers are leasing the same megawatts of already-approved power for roughly 4x what mining ever paid." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b45309;
+    --accent-a-tint: #fbead1;
+    --accent-b: #0e7490;
+    --accent-b-tint: #d7f0f3;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f0a94e;
+      --accent-a-tint: #3a2710;
+      --accent-b: #22d3ee;
+      --accent-b-tint: #0c2a2e;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f0a94e;
+    --accent-a-tint: #3a2710;
+    --accent-b: #22d3ee;
+    --accent-b-tint: #0c2a2e;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b45309;
+    --accent-a-tint: #fbead1;
+    --accent-b: #0e7490;
+    --accent-b-tint: #d7f0f3;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-reset-btn, .wl-jump-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-jump-btn { color: var(--accent-a); border-color: var(--accent-a); }
+  .wl-slider-wrap { flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px; }
+  .wl-slider { flex: 1; accent-color: var(--accent-b); cursor: pointer; }
+  .wl-size-readout { font-size: 12.5px; color: var(--ink); font-weight: 700; min-width: 150px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+    .wl-size-readout { text-align: left; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 18, 2026</span>
+    <span class="category-chip">STRANDED POWER</span>
+  </div>
+  <h1>Bitcoin Mining Revenue Just Hit an All-Time Low, 63% Below the 2022 Bear Market's Floor. The Chips Are Useless for Anything Else &mdash; But AI Companies Are Paying Billions for the Power Hookups Underneath Them.</h1>
+  <p class="lede">Bitcoin's "hashprice" &mdash; what miners earn per unit of computing power per day &mdash; fell to roughly $18.59&ndash;$21 per petahash-per-second in early-to-mid December, Glassnode and The Block reported: a record low, and 63% beneath the floor of the brutal 2022 crypto bear market. At that level, reports say even brand-new mining hardware loses money at typical industrial power rates. None of the electricity behind it is going to waste. Across 2026, Core Scientific, TeraWulf, IREN, and Bitfarms have all moved to lease those same sites, substations, and megawatts to AI companies instead &mdash; because the chips bolted to the floor are good for exactly one math problem, but the power hookup underneath them is generic, and AI pays far more for it.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    At December's hashprice and a modern mining fleet's efficiency, a megawatt of Bitcoin mining brings in on the order of $1,300 a day &mdash; below the roughly $1,440 it costs in electricity at a representative $0.06/kWh industrial rate. The same megawatt, leased to an AI hyperscaler on terms resembling Hut 8's 2025 agreement with Fluidstack ($7.0 billion over 15 years for 245 MW, backed by Google), brings in on the order of $5,200 a day. Even at 2022's bear-market floor, Bitcoin mining revenue per megawatt never reached that benchmark.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">A megawatt's two jobs, priced side by side</h2>
+      <p class="wl-caption mono">Drag the slider to change Bitcoin's "hashprice." Stated assumptions, illustrative only: a blended mining fleet at 15 joules/terahash (roughly a current-generation ASIC); industrial power at $0.06/kWh; an AI hosting benchmark of about $5,219/MW/day, derived from Hut 8's reported $7.0B/15-year/245MW lease with Fluidstack. Real sites vary by hardware mix, power contract, and lease terms &mdash; this isolates one mechanism, not a forecast for any specific operator.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Interactive chart comparing modeled Bitcoin mining revenue per megawatt per day against a fixed AI hosting lease benchmark, as Bitcoin's hashprice changes">
+      <div class="wl-controls">
+        <div class="wl-slider-wrap">
+          <input type="range" class="wl-slider" id="wl-slider" min="15" max="60" step="1" value="20" aria-label="Bitcoin hashprice in dollars per petahash-per-second per day, from 15 to 60" />
+          <span class="wl-size-readout mono tabular" id="wl-size-readout">$20/PH/s/day</span>
+        </div>
+        <button type="button" class="wl-reset-btn" id="wl-reset-btn">Reset to today</button>
+        <button type="button" class="wl-jump-btn" id="wl-jump-btn">Jump to 2022 bear-market floor</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="320" role="img" aria-label="Two horizontal bars on a shared dollar scale: modeled Bitcoin mining revenue per megawatt per day, which rises and falls with the hashprice slider, and a fixed AI hosting lease revenue benchmark per megawatt per day, with a dashed line marking the assumed power-cost breakeven for mining"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Hashprice</span>
+          <span class="wl-stat-value tabular" id="wl-stat-hashprice">$20</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Mining revenue / MW / day</span>
+          <span class="wl-stat-value tabular" id="wl-stat-mining" style="color:var(--accent-a);">$1,333</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">AI hosting lease / MW / day</span>
+          <span class="wl-stat-value tabular" id="wl-stat-ai" style="color:var(--accent-b);">$5,219</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Mining margin vs. power cost</span>
+          <span class="wl-stat-value tabular" id="wl-stat-margin">&minus;$107</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">This is roughly where hashprice sits right now &mdash; reported in the $18.59&ndash;$21/PH/s/day range in early-to-mid December 2026 &mdash; already testing the breakeven point for even efficient, new-generation miners.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Bitcoin mining machines do exactly one thing: guess random numbers as fast as possible, hoping to land on one that satisfies the Bitcoin network's puzzle. They're built from specialized chips called ASICs that are fantastic at that single math problem and useless for literally anything else &mdash; they can't run a video game, a spreadsheet, or an AI model. For a decade that didn't matter, because mining was profitable enough that nobody cared the hardware had no other use.</p>
+      <p>That math just stopped working. In early December, the revenue miners earn per unit of computing power &mdash; called "hashprice" &mdash; crashed to an all-time low, worse than the bottom of the brutal 2022 crypto winter. Multiple reports say some brand-new, top-of-the-line mining rigs are now losing money even on cheap industrial electricity. Across 2026, big public miners including Core Scientific, TeraWulf, IREN, and Bitfarms have all responded the same way: not by fixing the mining business, but by leaving it.</p>
+      <p>Here's the twist: what they're selling isn't the mining hardware &mdash; it's what's underneath it. Building a crypto mine means years of fighting through utility paperwork to land a huge electrical hookup, usually in a cheap, rural spot with room to expand. That hookup, the substation, and the land are completely reusable for AI's power-hungry GPU servers, even though the ASIC chips bolted to the floor have to be hauled out and scrapped or resold for parts. AI companies are paying on the order of four times more per megawatt to rent that site than Bitcoin mining has paid to run on it &mdash; which is why "former crypto miner" has quietly become one of the fastest paths to standing up an AI data center.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Bitcoin mining economics are denominated in "hashprice": network-wide mining revenue (block subsidy plus fees) divided by total network hashrate, expressed in dollars per petahash-per-second per day. Glassnode and The Block reported hashprice falling to roughly $18.59&ndash;$21/PH/s/day in early-to-mid December 2026, the lowest level on record and about 63% below the prior cycle's trough near $57/PH/s/day in 2022. The proximate driver is mostly Bitcoin's own price, which fell from roughly $126,000 in October 2025 to about $47,500 in December 2026, while network hashrate held roughly flat in BTC-denominated terms.</p>
+      <p>The effect on mining economics is stark. A modern ASIC miner at roughly 15 joules per terahash (comparable to a current-generation Bitmain S21-class unit) converts one continuous megawatt into about 66.7 PH/s of hashrate. At December's ~$20/PH/s/day hashprice, that implies roughly $1,330 in daily mining revenue per megawatt, against an estimated $1,440 in daily electricity cost at a representative industrial rate of $0.06/kWh &mdash; one industry estimate found even new-generation S21-class miners running at a loss at exactly this hashprice.</p>
+      <p>That same megawatt is worth far more leased to an AI operator. Using Hut 8's December 2025 agreement with Fluidstack (backed by Google) as a reference point &mdash; a 15-year, $7.0 billion base-term lease for 245 MW at its River Bend, Louisiana campus &mdash; implies roughly $5,200 in lease revenue per megawatt per day: nearly four times December's mining revenue, and comfortably above mining revenue even at 2022's hashprice floor. That asymmetry explains a sector-wide pattern through 2026: Core Scientific is winding down to one or two operating mining sites while converting its Pecos, Texas capacity (roughly 300 MW energized, another 300 MW contracted) to AI colocation; Bitfarms, after a $46 million Q3 loss, plans to fully exit mining by 2027; TeraWulf sold its 168 MW Abernathy joint venture to a Fluidstack-led investor group; and IREN's AI cloud revenue reportedly surpassed its mining revenue for the first time last quarter. What transfers in every case is the grid interconnection, substation, and land &mdash; not the ASICs, which have no use outside Bitcoin's SHA-256 proof-of-work and are typically liquidated separately.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A decade of Bitcoin miners fighting through utility bureaucracy to grab cheap rural electricity quietly built exactly the power-ready real estate AI data centers now need years to get approved for themselves &mdash; and crypto's worst month on record just put it up for lease.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> AI infrastructure's binding constraint is grid interconnection, not chips or capital &mdash; and Bitcoin mining's decade-long land grab for cheap, pre-approved megawatts just became the fastest available shortcut around multi-year utility queues.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729" target="_blank" rel="noopener">The Block &mdash; "Bitcoin Miners Face Revenue Squeeze as Hashprice Falls 63% Below 2022 Bear Market Lows" (Dec 11, 2026)</a></li>
+    <li><a href="https://cryptobriefing.com/bitcoin-miners-record-low-hashprice/" target="_blank" rel="noopener">Cryptobriefing / Glassnode &mdash; "Bitcoin Miners Earn Record Low of About $21 per PH/s Daily"</a></li>
+    <li><a href="https://www.barchart.com/story/news/36663812/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value-of-7-0-billion" target="_blank" rel="noopener">Barchart &mdash; "Hut 8 Signs 15-Year 245 MW AI Data Center Lease at River Bend Campus With Total Contract Value of $7.0 Billion" (Dec 17, 2025)</a></li>
+    <li><a href="https://www.tomshardware.com/tech-industry/cryptomining/major-bitcoin-mining-firm-pivoting-to-ai-plans-to-fully-abandon-crypto-mining-by-2027-bitfarm-to-leverage-341-megawatt-capacity-for-ai-following-usd46-million-q3-loss" target="_blank" rel="noopener">Tom's Hardware &mdash; "Major Bitcoin Mining Firm Pivoting to AI, Plans to Fully Abandon Crypto Mining by 2027"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var LOGICAL_W = 1160, LOGICAL_H = 320;
+    var TWEEN_MS = 380;
+    var J_PER_TH = 15;
+    var PH_PER_MW = 1000000 / J_PER_TH / 1000;
+    var POWER_COST_PER_MW_DAY = 1000 * 24 * 0.06;
+    var AI_LEASE_PER_MW_DAY = 7000000000 / 245 / 15 / 365;
+    var SCALE_MAX = 6000;
+    var TODAY_H = 20;
+    var FLOOR_2022 = 57;
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('wl-slider');
+    var sizeReadout = document.getElementById('wl-size-readout');
+    var resetBtn = document.getElementById('wl-reset-btn');
+    var jumpBtn = document.getElementById('wl-jump-btn');
+    var statHashprice = document.getElementById('wl-stat-hashprice');
+    var statMining = document.getElementById('wl-stat-mining');
+    var statAi = document.getElementById('wl-stat-ai');
+    var statMargin = document.getElementById('wl-stat-margin');
+    var detailEl = document.getElementById('wl-detail');
+
+    var hp = TODAY_H;
+    var displayedHp = TODAY_H;
+    var animId = null;
+    var animStart = 0;
+    var animFrom = 0;
+    var animTo = 0;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+
+    function miningRevenue(h) { return h * PH_PER_MW; }
+
+    function fmtMoney(n) {
+      var sign = n < 0 ? '\u2212' : '';
+      return sign + '$' + Math.round(Math.abs(n)).toLocaleString('en-US');
+    }
+
+    function currentDetail(h) {
+      var breakeven = POWER_COST_PER_MW_DAY / PH_PER_MW;
+      if (Math.abs(h - TODAY_H) < 1) {
+        return "This is roughly where hashprice sits right now \u2014 reported in the $18.59\u2013$21/PH/s/day range in early-to-mid December 2026 \u2014 already testing the breakeven point for even efficient, new-generation miners.";
+      }
+      if (h < breakeven) {
+        return "Below this model's breakeven line (~$" + breakeven.toFixed(1) + "/PH/s/day), a megawatt spent mining Bitcoin loses money at the assumed $0.06/kWh industrial power rate.";
+      }
+      if (h < FLOOR_2022 - 1) {
+        return "Mining is nominally profitable in this range, but still well short of this model's AI hosting benchmark of about $" + Math.round(AI_LEASE_PER_MW_DAY).toLocaleString('en-US') + "/MW/day.";
+      }
+      if (h < FLOOR_2022 + 1) {
+        return "This is roughly 2022's bear-market floor \u2014 the worst hashprice miners had seen before this month. Even here, this model's AI hosting benchmark still pays more per megawatt.";
+      }
+      return "Beyond 2022's bear-market floor. This model's AI hosting benchmark would need hashprice above roughly $" + Math.round(AI_LEASE_PER_MW_DAY / PH_PER_MW).toLocaleString('en-US') + "/PH/s/day to be matched by mining revenue alone \u2014 a level neither this cycle nor 2022 reached.";
+    }
+
+    function draw(h) {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b')
+      };
+
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var padX = 170, barW = LOGICAL_W - padX - 60;
+      var mining = miningRevenue(h);
+
+      function scaleX(dollars) { return padX + barW * Math.min(dollars, SCALE_MAX) / SCALE_MAX; }
+
+      // Row 1: Bitcoin mining revenue
+      var y1 = 50, rh = 58;
+      ctx.font = '700 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.accentA;
+      ctx.textAlign = 'right';
+      ctx.fillText('BITCOIN MINING', padX - 12, y1 + rh / 2 - 4);
+      ctx.fillText('REVENUE / MW / DAY', padX - 12, y1 + rh / 2 + 10);
+      ctx.textAlign = 'left';
+
+      ctx.fillStyle = c.surface;
+      ctx.fillRect(padX, y1, barW, rh);
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(padX, y1, barW, rh);
+      ctx.fillStyle = c.accentA;
+      var miningW = scaleX(mining) - padX;
+      ctx.fillRect(padX, y1, miningW, rh);
+
+      // Row 2: AI hosting lease revenue (fixed)
+      var y2 = y1 + rh + 44;
+      ctx.font = '700 11px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.accentB;
+      ctx.textAlign = 'right';
+      ctx.fillText('AI HOSTING LEASE', padX - 12, y2 + rh / 2 - 4);
+      ctx.fillText('REVENUE / MW / DAY', padX - 12, y2 + rh / 2 + 10);
+      ctx.textAlign = 'left';
+
+      ctx.fillStyle = c.surface;
+      ctx.fillRect(padX, y2, barW, rh);
+      ctx.strokeStyle = c.border;
+      ctx.strokeRect(padX, y2, barW, rh);
+      ctx.fillStyle = c.accentB;
+      var aiW = scaleX(AI_LEASE_PER_MW_DAY) - padX;
+      ctx.fillRect(padX, y2, aiW, rh);
+
+      // Dashed breakeven cost line (power cost per MW/day), spanning both rows
+      var breakevenX = scaleX(POWER_COST_PER_MW_DAY);
+      ctx.strokeStyle = c.ink;
+      ctx.setLineDash([6, 5]);
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(breakevenX, y1 - 8);
+      ctx.lineTo(breakevenX, y2 + rh + 8);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.font = '700 9.5px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.textAlign = 'center';
+      ctx.fillText('ASSUMED POWER COST', breakevenX, y2 + rh + 24);
+      ctx.fillText('$' + Math.round(POWER_COST_PER_MW_DAY).toLocaleString('en-US') + '/MW/DAY', breakevenX, y2 + rh + 37);
+      ctx.textAlign = 'left';
+
+      // Value labels on bars
+      ctx.font = '700 13px system-ui, -apple-system, sans-serif';
+      ctx.fillStyle = miningW > 90 ? '#ffffff' : c.ink;
+      ctx.fillText(fmtMoney(mining), padX + Math.max(miningW - (miningW > 90 ? 78 : -8), 8), y1 + rh / 2 + 5);
+
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(fmtMoney(AI_LEASE_PER_MW_DAY), padX + aiW - 90, y2 + rh / 2 + 5);
+
+      // Axis
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('$0', padX, y2 + rh + 58);
+      ctx.textAlign = 'right';
+      ctx.fillText('$' + SCALE_MAX.toLocaleString('en-US'), padX + barW, y2 + rh + 58);
+      ctx.textAlign = 'left';
+    }
+
+    function updateSide(h) {
+      var mining = miningRevenue(h);
+      var margin = mining - POWER_COST_PER_MW_DAY;
+      statHashprice.textContent = '$' + Math.round(h);
+      statMining.textContent = fmtMoney(mining);
+      statAi.textContent = fmtMoney(AI_LEASE_PER_MW_DAY);
+      statMargin.textContent = fmtMoney(margin);
+      statMargin.style.color = margin < 0 ? cssVar('--accent-a') : cssVar('--accent-b');
+      detailEl.textContent = currentDetail(h);
+      sizeReadout.textContent = '$' + Math.round(h) + '/PH/s/day';
+    }
+
+    function animate(ts) {
+      if (!animStart) animStart = ts;
+      var elapsed = ts - animStart;
+      if (elapsed < TWEEN_MS) {
+        var t = easeOutCubic(elapsed / TWEEN_MS);
+        displayedHp = animFrom + (animTo - animFrom) * t;
+        draw(displayedHp);
+        animId = requestAnimationFrame(animate);
+      } else {
+        displayedHp = animTo;
+        draw(displayedHp);
+        animId = null;
+        animStart = 0;
+      }
+    }
+
+    function transitionTo(newHp) {
+      if (animId) cancelAnimationFrame(animId);
+      if (reduceMotion) {
+        displayedHp = newHp;
+        draw(displayedHp);
+        return;
+      }
+      animFrom = displayedHp;
+      animTo = newHp;
+      animStart = 0;
+      animId = requestAnimationFrame(animate);
+    }
+
+    slider.addEventListener('input', function () {
+      hp = Number(slider.value);
+      updateSide(hp);
+      transitionTo(hp);
+    });
+
+    resetBtn.addEventListener('click', function () {
+      hp = TODAY_H;
+      slider.value = hp;
+      updateSide(hp);
+      transitionTo(hp);
+    });
+
+    jumpBtn.addEventListener('click', function () {
+      hp = FLOOR_2022;
+      slider.value = hp;
+      updateSide(hp);
+      transitionTo(hp);
+    });
+
+    document.addEventListener('ss-theme-changed', function () { draw(displayedHp); });
+
+    setupCanvasDPR();
+    updateSide(hp);
+    draw(displayedHp);
+  })();
+</script>
+</body>
+</html>
