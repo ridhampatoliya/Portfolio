@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-19","category":"CHIPLET STANDARDS","headline":"On November 12, an Industry Consortium Standardized How to Snap a Memory Chiplet From Any Vendor Onto an AI Chip. The Industry's Tightest Supply Bottleneck Right Now Is Memory","summary":"On Nov 12, the UCIe consortium \u2014 founded by Intel, AMD, Arm, Qualcomm, Samsung and TSMC \u2014 released a spec standardizing how memory chiplets plug into AI chips, not just compute ones. The goal: let chipmakers swap memory suppliers the way phones swapped to universal USB-C chargers.","whyItMatters":"Standardizing the memory interconnect is a precondition for a more substitutable, less vertically-locked AI hardware supply chain \u2014 but adoption lags specification by years, so it addresses the memory wall of 2028, not the shortage of 2026."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; On November 12, an Industry Consortium Standardized How to Snap a Memory Chiplet From Any Vendor Onto an AI Chip. The Industry's Tightest Supply Bottleneck Right Now Is Memory</title>
+<meta name="description" content="On Nov 12, the UCIe consortium &mdash; founded by Intel, AMD, Arm, Qualcomm, Samsung and TSMC &mdash; released a spec standardizing how memory chiplets plug into AI chips, not just compute ones. The goal: let chipmakers swap memory suppliers the way phones swapped to universal USB-C chargers." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b91c1c;
+    --accent-a-tint: #fde2e1;
+    --accent-b: #1d4ed8;
+    --accent-b-tint: #dbe6fb;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f87171;
+      --accent-a-tint: #3a1414;
+      --accent-b: #60a5fa;
+      --accent-b-tint: #11213a;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f87171;
+    --accent-a-tint: #3a1414;
+    --accent-b: #60a5fa;
+    --accent-b-tint: #11213a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b91c1c;
+    --accent-a-tint: #fde2e1;
+    --accent-b: #1d4ed8;
+    --accent-b-tint: #dbe6fb;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-reset-btn, .wl-jump-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-jump-btn { color: var(--accent-b); border-color: var(--accent-b); }
+  .wl-jump-btn:disabled { color: var(--muted); border-color: var(--border); cursor: not-allowed; opacity: 0.6; }
+  .wl-slider-wrap { flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px; }
+  .wl-size-readout { font-size: 12.5px; color: var(--ink); font-weight: 700; min-width: 150px; text-align: right; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-wrap { width: 100%; }
+    .wl-size-readout { text-align: left; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 19, 2026</span>
+    <span class="category-chip">CHIPLET STANDARDS</span>
+  </div>
+  <h1>On November 12, an Industry Consortium Standardized How to Snap a Memory Chiplet From Any Vendor Onto an AI Chip. The Industry&rsquo;s Tightest Supply Bottleneck Right Now Is Memory.</h1>
+  <p class="lede">The group that governs how chip &ldquo;chiplets&rdquo; plug into each other just released version 4.0 of its interconnect standard &mdash; and for the first time, it standardizes how to plug in memory, not just compute. That's a bigger deal than a spec-sheet bump sounds like: right now, memory is the single tightest bottleneck in the AI chip supply chain, and the industry has mostly been building bespoke, single-vendor memory links to work around it.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    UCIe (Universal Chiplet Interconnect Express) was founded in March 2022 by Intel, AMD, Arm, Qualcomm, Samsung, TSMC and ASE, with Google, Meta and Microsoft as founding members; Nvidia and Alibaba joined its governing board that August. Its new UCIe.mem protocol, part of the 4.0 specification released November 12, 2026, separates memory control from the compute die so a memory chiplet from one supplier can, in principle, be swapped for another supplier's chiplet without redesigning the whole package &mdash; the same way a USB-C port doesn't care which company made your charger.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Locked link vs. open standard</h2>
+      <p class="wl-caption mono">Toggle between a proprietary memory link and the UCIe standard, then try swapping the memory supplier. Simplified for illustration: real packages involve many more chiplets, qualification testing, and electrical tuning even under UCIe &mdash; "drop-in" here means interoperable at the standard's protocol layer, not zero engineering effort.</p>
+    </div>
+
+    <div class="wl-wrap" id="wl-wrap" tabindex="0" role="group" aria-label="Diagram of a chip package with a compute chiplet, a memory chiplet, and an I/O chiplet, showing whether the memory link is a closed, vendor-specific connection or the open UCIe standard">
+      <div class="wl-controls">
+        <div class="toggle" role="group" aria-label="Interconnect type" style="background:var(--surface);">
+          <button type="button" id="btn-proprietary" aria-pressed="true">Proprietary link</button>
+          <button type="button" id="btn-ucie" aria-pressed="false">UCIe standard</button>
+        </div>
+        <button type="button" class="wl-jump-btn" id="wl-swap-btn">Swap memory supplier &rarr;</button>
+        <button type="button" class="wl-reset-btn" id="wl-reset-btn">Reset</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="wl-canvas" width="1160" height="320" role="img" aria-label="A chip package diagram showing a compute chiplet connected to a memory chiplet and an I/O chiplet. In proprietary mode the memory link is drawn closed and locked to one labeled supplier. In UCIe mode the link is drawn open and the memory supplier label can be swapped among three companies."></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Interconnect</span>
+          <span class="wl-stat-value tabular" id="wl-stat-link" style="color:var(--accent-a);">Proprietary</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Current memory supplier</span>
+          <span class="wl-stat-value tabular" id="wl-stat-supplier">Samsung</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Alternate suppliers available</span>
+          <span class="wl-stat-value tabular" id="wl-stat-alts">0</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">To swap supplier, you need</span>
+          <span class="wl-stat-value tabular" id="wl-stat-cost">A full redesign</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="wl-detail">This is how most AI chip packages work today: the memory link is engineered for one specific supplier's chiplet, so switching suppliers means re-engineering the connection itself.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Modern AI chips aren't one giant slab of silicon anymore. They're more like Lego sets: a &ldquo;compute&rdquo; chiplet does the math, a separate &ldquo;memory&rdquo; chiplet feeds it data, and other small chiplets handle networking and other jobs &mdash; all glued onto one package. The problem is that for years, the wiring connecting those pieces together has mostly been proprietary. If a chip is designed with a custom link to one specific memory supplier's stack, you can't easily swap in a cheaper or more available memory chiplet from a different company &mdash; the whole package would need to be re-engineered.</p>
+      <p>Enter UCIe: an industry standard, like a universal electrical socket, that lets any chiplet talk to any other chiplet as long as both sides speak the same protocol. Intel, AMD, Arm, Qualcomm, Samsung, TSMC and others founded the group behind it back in 2022, specifically so no single company would control how chiplets connect to each other. On November 12, the consortium released version 4.0 of the standard &mdash; and for the first time, it covers memory chiplets specifically, not just the processing chiplets it handled before.</p>
+      <p>Here's why that matters right now: memory &mdash; specifically the high-bandwidth memory that feeds AI accelerators &mdash; is the industry's tightest supply crunch today. Ordinary memory prices have spiked this year partly because factories are devoted to AI-grade memory instead. A standardized memory interconnect doesn't manufacture a single extra wafer by itself. But it does mean that, over time, a chip designer squeezed by one memory supplier's backlog could plug in a chiplet from a different one &mdash; the same way phone makers switching to USB-C stopped being hostage to whichever company made one particular charging cable.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>UCIe (Universal Chiplet Interconnect Express) is a die-to-die physical- and protocol-layer specification governing how discrete silicon dies ("chiplets") communicate within a single multi-die package, independent of which foundry or vendor fabricated each die. Intel donated the original specification to a consortium it founded with AMD, Arm, Qualcomm, Samsung, TSMC and ASE in March 2022, incorporating that August with Google Cloud, Meta and Microsoft as founding members and Nvidia and Alibaba added to the governing board. Each revision has extended the standard's capability: version 3.0, released August 2025, raised peak die-to-die data rate from 32 GT/s to 64 GT/s per lane.</p>
+      <p>Version 4.0, released November 12, 2026, adds three capabilities: UCIe.mem, a protocol that separates memory-controller logic from the compute die so memory chiplets can be designed, qualified and swapped as an independent, standardized module rather than a bespoke extension of one vendor's compute architecture; Trusted Reporting of Chiplet State, a package-level root-of-trust mechanism letting a system query the identity and operating state of each chiplet, addressing supply-chain provenance and counterfeit-chiplet risk; and link-health monitoring aimed at automotive-grade reliability requirements. HPCwire and other trade press framed UCIe.mem explicitly as an attempt to address the "memory wall" &mdash; the growing gap between how fast AI accelerators can compute and how fast memory can feed them data.</p>
+      <p>The supply-chain implication is architectural, not immediate: UCIe.mem doesn't add a single wafer of HBM capacity, but it lowers the switching cost between memory suppliers for any chip designer who adopts the standard, since a UCIe-compliant memory chiplet from one vendor should, in principle, interoperate with a UCIe-compliant compute die from another. AMD has already committed to native UCIe 1.1 support in its Versal adaptive SoCs, with production UCIe-based chiplets expected in Q4 2027 &mdash; illustrating the multi-year lag between a standard's release and its appearance in shipping silicon, even as the memory shortage it targets is acute today.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> AI's biggest hardware shortage right now isn't the processor &mdash; it's the memory feeding it. A universal plug for memory chiplets won't fix that shortage tomorrow, but it's a first step toward chipmakers not being stuck with whichever single supplier they originally designed around.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Standardizing the memory interconnect is a precondition for a more substitutable, less vertically-locked AI hardware supply chain &mdash; but adoption lags specification by years, so it addresses the memory wall of 2028, not the shortage of 2026.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.hpcwire.com/2026/11/12/ucie-consortium-tackles-the-memory-wall-with-new-4-0-chiplet-spec/" target="_blank" rel="noopener">HPCwire &mdash; "UCIe Consortium Tackles the Memory Wall With New 4.0 Chiplet Spec" (Nov 12, 2026)</a></li>
+    <li><a href="https://www.techpowerup.com/354735/ucie-consortium-advances-from-chiplet-connectivity-to-system-level-integration-with-ucie-4-0-specification" target="_blank" rel="noopener">TechPowerUp &mdash; "UCIe Consortium Advances From Chiplet Connectivity to System-Level Integration With UCIe 4.0 Specification"</a></li>
+    <li><a href="https://www.jonpeddie.com/news/ucie-4-0-brings-memory-into-chiplets/" target="_blank" rel="noopener">Jon Peddie Research &mdash; "UCIe 4.0 Brings Memory Into Chiplets"</a></li>
+    <li><a href="https://newsroom.amd.com/news/amd-brings-ucie-connectivity-versal-adaptive-socs/" target="_blank" rel="noopener">AMD Newsroom &mdash; "AMD Brings UCIe Connectivity to Versal Adaptive SoCs"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var LOGICAL_W = 1160, LOGICAL_H = 320;
+    var SUPPLIERS = ['Samsung', 'SK Hynix', 'Micron'];
+
+    var canvas = document.getElementById('wl-canvas');
+    var ctx = canvas.getContext('2d');
+    var btnProprietary = document.getElementById('btn-proprietary');
+    var btnUcie = document.getElementById('btn-ucie');
+    var swapBtn = document.getElementById('wl-swap-btn');
+    var resetBtn = document.getElementById('wl-reset-btn');
+    var statLink = document.getElementById('wl-stat-link');
+    var statSupplier = document.getElementById('wl-stat-supplier');
+    var statAlts = document.getElementById('wl-stat-alts');
+    var statCost = document.getElementById('wl-stat-cost');
+    var detailEl = document.getElementById('wl-detail');
+
+    var isUcie = false;
+    var supplierIdx = 0;
+    var flashT = 0;
+    var flashId = null;
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function roundRect(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b')
+      };
+
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      // Package outline
+      var pkgX = 60, pkgY = 40, pkgW = LOGICAL_W - 120, pkgH = 200;
+      ctx.strokeStyle = c.border;
+      ctx.setLineDash([5, 5]);
+      ctx.lineWidth = 2;
+      roundRect(pkgX, pkgY, pkgW, pkgH, 16);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textAlign = 'left';
+      ctx.fillText('ONE CHIP PACKAGE', pkgX + 14, pkgY - 14);
+
+      var chipW = 190, chipH = 110, chipY = pkgY + (pkgH - chipH) / 2;
+      var computeX = pkgX + 60;
+      var memX = pkgX + pkgW / 2 - chipW / 2;
+      var ioX = pkgX + pkgW - chipW - 60;
+
+      // Links first (drawn under chiplets)
+      var linkColor = isUcie ? c.accentB : c.accentA;
+      ctx.strokeStyle = linkColor;
+      ctx.lineWidth = isUcie ? 5 : 7;
+      if (!isUcie) ctx.setLineDash([]); else ctx.setLineDash([2, 6]);
+      ctx.beginPath();
+      ctx.moveTo(computeX + chipW, chipY + chipH / 2);
+      ctx.lineTo(memX, chipY + chipH / 2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.moveTo(computeX + chipW, chipY + chipH / 2 + 28);
+      ctx.lineTo(ioX, chipY + chipH / 2 + 28);
+      ctx.stroke();
+
+      // flash highlight on swap
+      if (flashT > 0) {
+        ctx.globalAlpha = flashT;
+        ctx.fillStyle = c.accentB;
+        roundRect(memX - 6, chipY - 6, chipW + 12, chipH + 12, 14);
+        ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+
+      function drawChip(x, label, sublabel, fillTint, textColor) {
+        ctx.fillStyle = c.surface;
+        roundRect(x, chipY, chipW, chipH, 12);
+        ctx.fill();
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 1.5;
+        roundRect(x, chipY, chipW, chipH, 12);
+        ctx.stroke();
+        if (fillTint) {
+          ctx.fillStyle = fillTint;
+          roundRect(x, chipY, chipW, 6, 3);
+          ctx.fill();
+        }
+        ctx.textAlign = 'center';
+        ctx.font = '700 9.5px ui-monospace, SFMono-Regular, Menlo, monospace';
+        ctx.fillStyle = c.muted;
+        ctx.fillText(label, x + chipW / 2, chipY + 26);
+        ctx.font = '800 15px system-ui, -apple-system, sans-serif';
+        ctx.fillStyle = textColor || c.ink;
+        ctx.fillText(sublabel, x + chipW / 2, chipY + chipH / 2 + 10);
+        ctx.textAlign = 'left';
+      }
+
+      drawChip(computeX, 'COMPUTE CHIPLET', 'TSMC N3', null, c.ink);
+      drawChip(memX, 'MEMORY CHIPLET', SUPPLIERS[supplierIdx], linkColor, linkColor);
+      drawChip(ioX, 'I/O CHIPLET', 'ASE Package', null, c.ink);
+
+      // Lock or open icon above the memory link
+      var midX = (computeX + chipW + memX) / 2;
+      ctx.textAlign = 'center';
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = linkColor;
+      if (!isUcie) {
+        ctx.fillText('\uD83D\uDD12 CLOSED, VENDOR-SPECIFIC LINK', midX, chipY + chipH / 2 - 16);
+      } else {
+        ctx.fillText('\uD83D\uDD13 OPEN, UCIe.mem STANDARD', midX, chipY + chipH / 2 - 16);
+      }
+      ctx.textAlign = 'left';
+
+      // caption under package
+      ctx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.textAlign = 'center';
+      ctx.fillText(isUcie
+        ? 'Any UCIe-compliant memory chiplet can, in principle, plug into this slot.'
+        : 'Only the originally-designed-for supplier\u2019s chiplet fits this slot.',
+        LOGICAL_W / 2, pkgY + pkgH + 34);
+      ctx.textAlign = 'left';
+    }
+
+    function currentDetail() {
+      if (!isUcie) {
+        return "This is how most AI chip packages work today: the memory link is engineered for one specific supplier's chiplet, so switching suppliers means re-engineering the connection itself.";
+      }
+      return "Under UCIe.mem, the memory slot speaks a shared protocol instead of a proprietary one \u2014 try the swap button to see a different, still-compatible supplier drop into the same slot.";
+    }
+
+    function updateSide() {
+      statLink.textContent = isUcie ? 'UCIe standard' : 'Proprietary';
+      statLink.style.color = isUcie ? cssVar('--accent-b') : cssVar('--accent-a');
+      statSupplier.textContent = SUPPLIERS[supplierIdx];
+      statAlts.textContent = isUcie ? String(SUPPLIERS.length - 1) : '0';
+      statCost.textContent = isUcie ? 'Nothing \u2014 drop-in' : 'A full redesign';
+      detailEl.textContent = currentDetail();
+      swapBtn.disabled = !isUcie;
+      swapBtn.setAttribute('aria-disabled', String(!isUcie));
+      btnProprietary.setAttribute('aria-pressed', String(!isUcie));
+      btnUcie.setAttribute('aria-pressed', String(isUcie));
+    }
+
+    function runFlash() {
+      if (reduceMotion) { draw(); return; }
+      if (flashId) cancelAnimationFrame(flashId);
+      var start = null;
+      var DUR = 420;
+      function step(ts) {
+        if (!start) start = ts;
+        var t = (ts - start) / DUR;
+        flashT = t >= 1 ? 0 : 0.35 * (1 - t);
+        draw();
+        if (t < 1) flashId = requestAnimationFrame(step);
+        else flashId = null;
+      }
+      flashId = requestAnimationFrame(step);
+    }
+
+    btnProprietary.addEventListener('click', function () {
+      isUcie = false;
+      updateSide();
+      draw();
+    });
+    btnUcie.addEventListener('click', function () {
+      isUcie = true;
+      updateSide();
+      draw();
+    });
+    swapBtn.addEventListener('click', function () {
+      if (!isUcie) return;
+      supplierIdx = (supplierIdx + 1) % SUPPLIERS.length;
+      updateSide();
+      runFlash();
+    });
+    resetBtn.addEventListener('click', function () {
+      isUcie = false;
+      supplierIdx = 0;
+      updateSide();
+      draw();
+    });
+
+    document.addEventListener('ss-theme-changed', draw);
+
+    setupCanvasDPR();
+    updateSide();
+    draw();
+  })();
+</script>
+</body>
+</html>
