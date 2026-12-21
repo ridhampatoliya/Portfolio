@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-21","category":"CIRCUIT BOARDS","headline":"A PC Motherboard Has About 12 Layers of Copper and Glass. An AI Server Board Needs Up to 60. Orders for Circuit Boards Jumped 56% This Year \u2014 Shipments Rose Just 13%","summary":"A PC motherboard uses about 12 copper layers; an AI server board needs 40 to 60. North American PCB orders are up 56% this year while shipments grew just 13%, and the industry's trade group says that gap won't meaningfully close before mid-2028.","whyItMatters":"AI's appetite for ever-more-complex circuit boards is quietly crowding out the same board factories and raw materials automakers, hospitals, telecoms, and defense contractors depend on."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; A PC Motherboard Has About 12 Layers of Copper and Glass. An AI Server Board Needs Up to 60. Orders for Circuit Boards Jumped 56% This Year &mdash; Shipments Rose Just 13%.</title>
+<meta name="description" content="A PC motherboard uses about 12 copper layers; an AI server board needs 40 to 60. North American PCB orders are up 56% this year while shipments grew just 13%, and the industry's trade group says that gap won't meaningfully close before mid-2028." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b4530a;
+    --accent-a-tint: #fbe6cc;
+    --accent-b: #0e7490;
+    --accent-b-tint: #d7eef2;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f0a339;
+      --accent-a-tint: #3a2a10;
+      --accent-b: #22d3ee;
+      --accent-b-tint: #0c2b30;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f0a339;
+    --accent-a-tint: #3a2a10;
+    --accent-b: #22d3ee;
+    --accent-b-tint: #0c2b30;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b4530a;
+    --accent-a-tint: #fbe6cc;
+    --accent-b: #0e7490;
+    --accent-b-tint: #d7eef2;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-slider-row { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 220px; }
+  .wl-slider-row input[type="range"] {
+    flex: 1;
+    accent-color: var(--accent-b);
+    min-width: 140px;
+  }
+  .wl-slider-label { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .wl-reset-btn, .wl-jump-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-jump-btn { color: var(--accent-b); border-color: var(--accent-b); }
+  .wl-jump-btn[aria-pressed="true"] { background: var(--accent-b); color: #fff; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-row { min-width: 0; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 21, 2026</span>
+    <span class="category-chip">CIRCUIT BOARDS</span>
+  </div>
+  <h1>A PC Motherboard Has About 12 Layers of Copper and Glass. An AI Server Board Needs Up to 60. Orders for Circuit Boards Jumped 56% This Year &mdash; Shipments Rose Just 13%.</h1>
+  <p class="lede">Before any AI chip reaches a data center, it has to be bonded onto a circuit board precise enough to feed it power and signal without crosstalk. That board now needs far more copper, glass fiber, and press time than almost anything else going into a server &mdash; and the factories that build them are falling behind.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    The Global Electronics Association's November 2026 industry alert: through the first nine months of 2026, North American orders for printed circuit boards rose 56.1% year over year while shipments grew just 13.3%; in September alone, orders jumped 229.4% while shipments fell 6.4%. The association expects the resulting materials squeeze to persist through at least the first half of 2027, with no meaningful relief before mid-2028.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Build a board, layer by layer</h2>
+      <p class="wl-caption mono">Drag the slider to add copper/glass-fiber layers to a circuit-board cross-section. A standard PC motherboard uses about 12 layers; an AI server board needs 40&ndash;60. The 12-vs-40&ndash;60 layer comparison and the 16&ndash;20+ week lead time at high layer counts are sourced (Global Electronics Association, Nov. 2026); lamination-pass count, material multiplier, and the lead-time curve below 40 layers are a simplified illustrative model, not measured data.</p>
+    </div>
+
+    <div class="wl-wrap" id="ps-wrap" tabindex="0" role="group" aria-label="Interactive circuit board layer stack. Drag the slider to change the number of copper layers and watch the board cross-section, material estimate, and lead time change">
+      <div class="wl-controls">
+        <div class="wl-slider-row">
+          <span class="wl-slider-label">4L</span>
+          <input type="range" id="ps-slider" min="4" max="64" step="2" value="12" aria-label="Number of copper layers, from 4 to 64" />
+          <span class="wl-slider-label">64L</span>
+        </div>
+        <button type="button" class="wl-jump-btn" id="ps-jump-pc" aria-pressed="true">PC board (12L)</button>
+        <button type="button" class="wl-jump-btn" id="ps-jump-ai" aria-pressed="false">AI server board (50L)</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="ps-canvas" width="1160" height="400" role="img" aria-label="Cross-section of a circuit board shown as a stack of alternating copper and glass-fiber-resin layers, with a drilled via running through the stack. The stack grows taller as more layers are added."></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Copper layers</span>
+          <span class="wl-stat-value tabular" id="ps-stat-layers">12</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Lamination passes*</span>
+          <span class="wl-stat-value tabular" id="ps-stat-passes">1</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Material vs. 12L*</span>
+          <span class="wl-stat-value tabular" id="ps-stat-material">1.0&times;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Est. lead time</span>
+          <span class="wl-stat-value tabular" id="ps-stat-lead">~3 wks</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="ps-detail">12 layers &mdash; a typical PC motherboard. One lamination pass, baseline material use, short lead time.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Every electronic device has a circuit board &mdash; the flat slab every chip, capacitor, and connector is soldered onto. It's built like a stack of pancakes: alternating sheets of copper (to carry signals and power) and glass-fiber-and-resin "glue" (to keep the copper sheets apart and the whole thing rigid), pressed together under heat. A typical laptop or desktop motherboard uses around 12 of these copper layers. An AI server board &mdash; built to feed hundreds of amps and dozens of high-speed connections into a cluster of GPUs without any of them interfering with each other &mdash; needs 40 to 60 layers or more. That's the difference between a 12-slice sandwich and a 50-slice one, where every extra slice needs its own pass through the press, its own precision drilling, its own inspection.</p>
+      <p>The problem: there are only so many factories that can make boards this complex, and they all draw from the same pool of raw material &mdash; specialty glass fabric, resin, and copper foil. As AI companies place bigger, more urgent orders, they're elbowing out everyone else who also needs circuit boards: carmakers, hospital-equipment makers, defense contractors, telecom companies. In November, the industry's main trade group sounded an alarm that should sound familiar from the chip shortage years: orders for boards in North America jumped 56% this year, but actual shipments rose only 13%. That gap is the shortage. Lead times on the gnarliest boards are already running 16 to 20 weeks or more, and the group doesn't expect things to meaningfully improve until mid-2028.</p>
+      <p>It's the opposite of glamorous &mdash; nobody gets excited about fiberglass and copper foil &mdash; but every AI chip is useless without a board complex enough to plug it in.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>A printed circuit board is built by laminating alternating sheets of copper foil and "prepreg" (woven glass fabric pre-impregnated with resin) under heat and pressure, then mechanically drilling and copper-plating vias to connect traces across layers. A consumer PC motherboard typically uses about 12 copper layers &mdash; enough to route power, ground planes, and a modest number of high-speed signal traces. An AI server board, which has to deliver hundreds of amps to GPU packages while keeping dozens of high-speed interconnects (PCIe, HBM/memory buses, networking fabrics) isolated from one another, needs 40 to 60 layers or more. Past a certain layer count, fabricators can no longer laminate the whole stack in a single press cycle; they build it through multiple sequential lamination passes, each adding its own cycle time, registration tolerance, and yield risk, plus finer, higher-aspect-ratio drilled vias to reach connections buried deep in a now much taller stack.</p>
+      <p>That mechanism sits behind a November 2026 alert from the Global Electronics Association (the trade group formerly known as IPC), which tracks North American PCB fabrication through a monthly bookings-and-shipments survey of rigid and flex board makers. Through the first nine months of 2026, bookings were up 56.1% year over year while shipments rose just 13.3%; in September alone, bookings spiked 229.4% while shipments fell 6.4%. The association attributes this to constrained supplies of the glass fabric, resin, and copper foil that every added layer consumes, not fab capacity alone, and reports lead times on high-layer-count boards running 16 to 20 weeks or longer. Because the same small set of suppliers serves automotive, medical, defense, and telecom customers alongside AI server makers, the association expects the shortage to persist through at least the first half of 2027, with no meaningful easing before mid-2028 &mdash; a slower-moving, less-covered cousin of the chip and HBM shortages already reshaping AI hardware economics. Note: the survey samples U.S./Canada-based rigid and flex board makers, not a global census, so its percentages describe North American order flow rather than worldwide volume.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> AI's appetite for ever-more-complex circuit boards is quietly crowding out the same board factories and raw materials automakers, hospitals, telecoms, and defense contractors depend on.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A demand shock in layer count and specialty laminate inputs &mdash; not just copper foil tonnage &mdash; is propagating from AI server boards into every other industry that shares the same fabrication base.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://iconnect007.com/article/152453/global-electronics-association-growing-shortages-across-the-pcb-supply-chain-threaten-the-next-wave-of-ai-and-electronics/152450/ein" target="_blank" rel="noopener">iConnect007 (reprinting the Global Electronics Association release) &mdash; "Global Electronics Association: Growing Shortages Across the PCB Supply Chain Threaten the Next Wave of AI and Electronics"</a></li>
+    <li><a href="https://theregister.com/systems/2026/11/20/ai-boom-threatens-circuit-board-crunch-to-rival-pandemic-era-chip-shortage/5311335" target="_blank" rel="noopener">The Register &mdash; "AI Boom Threatens Circuit Board Crunch to Rival Pandemic-Era Chip Shortage"</a></li>
+    <li><a href="https://www.networkworld.com/article/4259931/ai-buildout-exacerbates-shortage-of-printed-circuit-boards.html" target="_blank" rel="noopener">Network World &mdash; "AI Buildout Exacerbates Shortage of Printed Circuit Boards"</a></li>
+    <li><a href="https://evertiq.com/news/2026-11-19-pcb-shortage-could-rival-2021-chip-crisis-industry-association-warns" target="_blank" rel="noopener">Evertiq &mdash; "PCB Shortage Could Rival 2021 Chip Crisis, Industry Association Warns"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var LOGICAL_W = 1160, LOGICAL_H = 400;
+    var MIN_N = 4, MAX_N = 64, PC_N = 12, AI_N = 50;
+    var STACK_TOP_MAX = 60, STACK_BOTTOM = 360, STACK_MAX_PX = STACK_BOTTOM - STACK_TOP_MAX;
+    var STACK_X0 = 420, STACK_X1 = 900;
+    var VIA_X = STACK_X0 + 70;
+
+    var canvas = document.getElementById('ps-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('ps-slider');
+    var jumpPc = document.getElementById('ps-jump-pc');
+    var jumpAi = document.getElementById('ps-jump-ai');
+    var statLayers = document.getElementById('ps-stat-layers');
+    var statPasses = document.getElementById('ps-stat-passes');
+    var statMaterial = document.getElementById('ps-stat-material');
+    var statLead = document.getElementById('ps-stat-lead');
+    var detailEl = document.getElementById('ps-detail');
+
+    function passesFor(n) { return Math.max(1, Math.ceil(n / 12)); }
+    function materialFor(n) { return n / 12; }
+    function leadWeeksIllustrative(n) {
+      var t = Math.max(0, Math.min(1, (n - 12) / (40 - 12)));
+      return 3 + t * (16 - 3);
+    }
+
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function roundRect(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function draw(n) {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var perLayerPx = Math.min(15, STACK_MAX_PX / n);
+      var stackHeight = n * perLayerPx;
+      var stackTop = STACK_BOTTOM - stackHeight;
+      var stackW = STACK_X1 - STACK_X0;
+
+      // outer board outline
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 2;
+      roundRect(STACK_X0 - 6, stackTop - 6, stackW + 12, stackHeight + 12, 6);
+      ctx.fillStyle = c.surface;
+      ctx.fill();
+      ctx.stroke();
+
+      // layers: each layer slot has a thin copper line + dielectric fill
+      for (var i = 0; i < n; i++) {
+        var y = stackTop + i * perLayerPx;
+        var copperH = Math.max(1.4, perLayerPx * 0.38);
+        ctx.fillStyle = c.accentBTint;
+        ctx.fillRect(STACK_X0, y, stackW, perLayerPx);
+        ctx.fillStyle = c.accentA;
+        ctx.fillRect(STACK_X0, y, stackW, copperH);
+      }
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      roundRect(STACK_X0, stackTop, stackW, stackHeight, 2);
+      ctx.stroke();
+
+      // drilled via through the stack
+      var viaW = 7;
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(VIA_X - viaW / 2, stackTop - 2, viaW, stackHeight + 4);
+      ctx.strokeStyle = c.accentB;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(VIA_X - viaW / 2, stackTop - 2);
+      ctx.lineTo(VIA_X - viaW / 2, stackTop + stackHeight + 2);
+      ctx.moveTo(VIA_X + viaW / 2, stackTop - 2);
+      ctx.lineTo(VIA_X + viaW / 2, stackTop + stackHeight + 2);
+      ctx.stroke();
+
+      ctx.textAlign = 'center';
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.accentB;
+      ctx.fillText('via', VIA_X, stackTop - 12);
+
+      // left-side labels
+      ctx.textAlign = 'right';
+      ctx.font = '800 13px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.ink;
+      ctx.fillText(n + ' layers', STACK_X0 - 24, stackTop + stackHeight / 2 - 6);
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText(Math.round(stackHeight) + 'px stack', STACK_X0 - 24, stackTop + stackHeight / 2 + 12);
+
+      // legend
+      var legendY = STACK_BOTTOM + 28;
+      ctx.textAlign = 'left';
+      ctx.fillStyle = c.accentA;
+      ctx.fillRect(STACK_X0, legendY - 9, 14, 8);
+      ctx.font = '700 11px system-ui, -apple-system, sans-serif';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('copper', STACK_X0 + 20, legendY - 1);
+      ctx.fillStyle = c.accentBTint;
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      ctx.fillRect(STACK_X0 + 90, legendY - 9, 14, 8);
+      ctx.strokeRect(STACK_X0 + 90, legendY - 9, 14, 8);
+      ctx.fillStyle = c.muted;
+      ctx.fillText('glass fiber + resin', STACK_X0 + 110, legendY - 1);
+
+      // reference markers
+      ctx.textAlign = 'left';
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('PC BOARD: 12L', 30, 70);
+      ctx.fillText('AI SERVER BOARD: 40\u201360L', 30, 90);
+    }
+
+    function render() {
+      var n = parseInt(slider.value, 10);
+      draw(n);
+
+      statLayers.textContent = String(n);
+      statPasses.textContent = String(passesFor(n));
+      statMaterial.textContent = materialFor(n).toFixed(1) + '\u00d7';
+
+      var leadLabel;
+      if (n >= 40) {
+        leadLabel = '16\u201320+ wks';
+      } else {
+        leadLabel = '~' + Math.round(leadWeeksIllustrative(n)) + ' wks';
+      }
+      statLead.textContent = leadLabel;
+
+      jumpPc.setAttribute('aria-pressed', String(n === PC_N));
+      jumpAi.setAttribute('aria-pressed', String(n === AI_N));
+
+      var detail;
+      if (n <= 14) {
+        detail = n + ' layers \u2014 close to a standard PC motherboard. One lamination pass, baseline material use, short lead time.';
+      } else if (n < 40) {
+        detail = n + ' layers \u2014 beyond a basic consumer board but short of an AI server board. Roughly ' + materialFor(n).toFixed(1) + '\u00d7 the copper/glass/resin of a 12-layer board, built over an estimated ' + passesFor(n) + ' lamination passes (simplified model).';
+      } else {
+        detail = n + ' layers \u2014 in AI-server-board territory. About ' + materialFor(n).toFixed(1) + '\u00d7 the glass fabric, resin, and copper foil of a 12-layer PC board, built over an estimated ' + passesFor(n) + ' sequential lamination passes. Industry-reported lead times for boards in this range run 16\u201320+ weeks (Global Electronics Association, Nov. 2026).';
+      }
+      detailEl.textContent = detail;
+    }
+
+    slider.addEventListener('input', render);
+    jumpPc.addEventListener('click', function () { slider.value = String(PC_N); render(); });
+    jumpAi.addEventListener('click', function () { slider.value = String(AI_N); render(); });
+
+    document.addEventListener('ss-theme-changed', render);
+
+    setupCanvasDPR();
+    render();
+  })();
+</script>
+</body>
+</html>
