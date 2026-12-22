@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-22","category":"DRAYAGE","headline":"BNSF's Chicago Rail Yard Unloads a Train in Hours. Trucks Picking Up Those Containers Are Waiting Up to 7 — For a Steel Trailer, Not Cargo","summary":"In December, the clog at America's busiest inland rail hub isn't the train, the port, or the container — it's a wheeled steel frame called a chassis. Chicago truckers are waiting up to seven hours for one, as chassis utilization climbs into peak season.","whyItMatters":"The same shared, finite pool of steel trailers that delays a sofa delivery also delays server racks, batteries, and factory parts moving through the same Midwest rail hubs — no chip shortage required."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; BNSF's Chicago Rail Yard Unloads a Train in Hours. Trucks Picking Up Those Containers Are Waiting Up to 7 &mdash; For a Steel Trailer, Not Cargo.</title>
+<meta name="description" content="In December, the clog at America's busiest inland rail hub isn't the train, the port, or the container — it's a wheeled steel frame called a chassis. Chicago truckers are waiting up to seven hours for one, as chassis utilization climbs into peak season." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b45309;
+    --accent-a-tint: #fcebd4;
+    --accent-b: #1d5fa3;
+    --accent-b-tint: #dbe7f5;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #f0a339;
+      --accent-a-tint: #3a2a10;
+      --accent-b: #5fb0ef;
+      --accent-b-tint: #0f2436;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #f0a339;
+    --accent-a-tint: #3a2a10;
+    --accent-b: #5fb0ef;
+    --accent-b-tint: #0f2436;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #b45309;
+    --accent-a-tint: #fcebd4;
+    --accent-b: #1d5fa3;
+    --accent-b-tint: #dbe7f5;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-slider-row { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 220px; }
+  .wl-slider-row input[type="range"] {
+    flex: 1;
+    accent-color: var(--accent-b);
+    min-width: 140px;
+  }
+  .wl-slider-label { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .wl-reset-btn, .wl-jump-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-jump-btn { color: var(--accent-b); border-color: var(--accent-b); }
+  .wl-jump-btn[aria-pressed="true"] { background: var(--accent-b); color: #fff; }
+  .wl-reset-btn.primary { color: #fff; background: var(--accent-a); border-color: var(--accent-a); }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 15px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-slider-row { min-width: 0; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 22, 2026</span>
+    <span class="category-chip">DRAYAGE</span>
+  </div>
+  <h1>BNSF's Chicago Rail Yard Unloads a Train in Hours. Trucks Picking Up Those Containers Are Waiting Up to 7 &mdash; For a Steel Trailer, Not Cargo.</h1>
+  <p class="lede">A shipping container can clear a Chicago rail ramp in minutes. What it actually needs to leave &mdash; a wheeled steel frame called a chassis &mdash; is running short this December, and that shortage, not the train or the port, is setting how long a truck sits.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    C.H. Robinson's December 2026 Edge Report: truckers picking up containers at BNSF Logistics Park Chicago (Elwood) and Union Pacific's Global 4 (Joliet) &mdash; two of the country's busiest inland rail ramps &mdash; are waiting five to seven hours or more, driven by chassis shortages, terminal congestion, equipment-positioning problems, and a recent CSX service disruption layering on top.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Run the chassis pool</h2>
+      <p class="wl-caption mono">Containers keep arriving from the train at a steady pace. Each one needs a free chassis to leave the ramp &mdash; and each chassis is gone for 7 ticks (hauling the box to a warehouse, waiting to be unloaded, and driving back empty) before it can be used again. Drag the pool size, press Run, and watch the queue. Tick pacing and round-trip length are a simplified model built to show the mechanism, not measured ramp data &mdash; the real Chicago wait times are sourced separately below.</p>
+    </div>
+
+    <div class="wl-wrap" id="cp-wrap" tabindex="0" role="group" aria-label="Interactive chassis pool simulation. Adjust the chassis pool size slider, press Run, and watch containers queue for a shared, reusable pool of chassis">
+      <div class="wl-controls">
+        <div class="wl-slider-row">
+          <span class="wl-slider-label">2</span>
+          <input type="range" id="cp-slider" min="2" max="20" step="1" value="6" aria-label="Chassis pool size, from 2 to 20" />
+          <span class="wl-slider-label">20</span>
+        </div>
+        <button type="button" class="wl-jump-btn" id="cp-jump-tight" aria-pressed="false">Tight ramp (4)</button>
+        <button type="button" class="wl-jump-btn" id="cp-jump-ample" aria-pressed="false">Ample ramp (16)</button>
+      </div>
+      <div class="wl-controls">
+        <button type="button" class="wl-reset-btn primary" id="cp-run">Run</button>
+        <button type="button" class="wl-reset-btn" id="cp-reset">Reset</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="cp-canvas" width="1160" height="380" role="img" aria-label="Diagram showing containers queuing to leave a rail ramp on the left, a pool of chassis icons in the middle colored by whether they are free or away, and a counter on the right of chassis currently out on a delivery round trip with an arrow showing them returning to the pool"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Waiting</span>
+          <span class="wl-stat-value tabular" id="cp-stat-wait">0</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Avg wait (ticks)</span>
+          <span class="wl-stat-value tabular" id="cp-stat-avg">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Chassis free</span>
+          <span class="wl-stat-value tabular" id="cp-stat-free">6 / 6</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Delivered</span>
+          <span class="wl-stat-value tabular" id="cp-stat-done">0</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="cp-detail">Press Run to start containers arriving from the train.</div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Picture a shipping container coming off a train in Chicago &mdash; the busiest rail-to-truck handoff point in the country. The train unloads it fine. The problem starts right after: to leave the rail yard, that container has to be strapped onto a chassis, a wheeled steel frame a truck tows like a flatbed trailer. The truck doesn't come with one built in. The container doesn't either. The chassis is its own separate, shared piece of equipment &mdash; and there usually aren't enough of them exactly where and when they're needed.</p>
+      <p>Here's why they run out. A chassis doesn't get to go home after one trip. It carries the container to a warehouse, sits around while the box gets unloaded (sometimes for days), and only then rolls back to the rail yard &mdash; empty &mdash; to pick up its next container. If that round trip runs slow &mdash; a backed-up warehouse, a rail disruption, equipment stuck in the wrong city &mdash; the chassis pool at the yard runs dry faster than containers stop arriving. Trucks show up ready to work and just wait. Not for a container. For a trailer.</p>
+      <p>That's exactly what's happening in Chicago this December: C.H. Robinson's own freight report says truckers at two of the city's biggest rail yards are waiting five to seven hours or more, blamed on chassis shortages, yard congestion, and a recent rail-service hiccup piling on top. It's not a new complaint &mdash; truckers have grumbled about chassis for over a decade &mdash; but it's flaring up again right as holiday import volumes peak.</p>
+      <p>The twist: this bottleneck has nothing to do with chips, ships, or factories. It's a dumb piece of steel with wheels &mdash; and right now, in the nation's biggest inland freight hub, it's the thing actually setting the clock.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>A chassis is a semi-trailer frame &mdash; axles, wheels, and four corner twistlocks &mdash; built to carry an intermodal shipping container over the road. It belongs to none of the three parties moving the box: not the railroad, not the ocean carrier, not the trucking company. In the U.S. system it's typically owned by a neutral lessor (TRAC Intermodal is the largest, with roughly 200,000 marine and 40,000 domestic units by one industry count) or circulated through regional co-op pools, which dominate the South Atlantic, Gulf, and West Coast, while the Northeast leans more on neutral-lessor and ocean-carrier-supplied models. Pooling exists so fewer chassis can serve more container moves &mdash; but only if equipment cycles back to the right terminal fast enough.</p>
+      <p>That cycle is the failure point. A chassis isn't released for reuse until a truck drays its container to a warehouse, the warehouse destuffs it (dwell times that can run days during peak season), and the empty chassis returns to the rail ramp. If inbound rail volume outpaces that return rate, or equipment gets regionally mismatched, a ramp can run short of chassis even while plenty sit idle elsewhere.</p>
+      <p>Chicago, the country's largest inland intermodal hub, is living that mismatch right now. C.H. Robinson's December 2026 Edge Report flags BNSF Logistics Park Chicago (Elwood) and Union Pacific's Global 4 (Joliet) as pressure points, with trucks queuing five to seven-plus hours amid chassis shortages, terminal congestion, and a recent CSX disruption. That tracks with an earlier, independent data point: per TRAC Intermodal, cited in the Journal of Commerce's August 3, 2026 issue, Chicago-area chassis utilization had already climbed by double digits year-over-year as West Coast import volume shifted inland by rail. Not every read agrees on severity &mdash; a February 2026 S&amp;P Global Market Intelligence analysis of a separate congestion episode found no material deterioration in Norfolk Southern ramp efficiency metrics despite driver complaints, and C.H. Robinson's own September 2026 report called the chassis problem "local, not systemic." The honest read: recurring, ramp-specific chassis strain that's real and worsening into peak season &mdash; not, by the evidence so far, a nationwide shortage. Nationally, the most-cited fleet estimate &mdash; roughly 700,000 U.S. intermodal chassis, a third to 40% of them pooled &mdash; dates to the mid-2010s; no fresher public census appears to exist.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> The same shared, finite pool of steel trailers that delays a sofa delivery also delays the server racks, batteries, and factory parts moving through the same Midwest rail hubs &mdash; no chip shortage required.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A pooled, reusable-asset bottleneck with no chip, ship, or port in it is still enough to throttle inland delivery of AI, data-center, and manufacturing imports moving through the same rail ramps as everything else.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.chrobinson.com/en-us/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/drayage/" target="_blank" rel="noopener">C.H. Robinson Edge Report &mdash; December 2026 North America Freight Market Update: Drayage</a></li>
+    <li><a href="https://magazine.joc.com/august-3-2026/0575629001784915593/p38" target="_blank" rel="noopener">Journal of Commerce &mdash; Aug. 3, 2026 digital edition (Chicago-area chassis utilization data via TRAC Intermodal)</a></li>
+    <li><a href="https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/02/key-inland-rail-terminals-post-storm-congestion" target="_blank" rel="noopener">S&amp;P Global Market Intelligence &mdash; "Key Inland Rail Terminals' Post-Storm Congestion"</a></li>
+    <li><a href="https://www.freightwaves.com/news/everybody-in-the-pool" target="_blank" rel="noopener">FreightWaves &mdash; "Everybody in the Pool" (U.S. chassis fleet size and pooling models)</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var LOGICAL_W = 1160, LOGICAL_H = 380;
+    var ARRIVAL_INTERVAL = 2, ROUND_TRIP = 7, MAX_QUEUE_DRAW = 15, MAX_TICKS = 100, TICK_MS = 320;
+
+    var canvas = document.getElementById('cp-canvas');
+    var ctx = canvas.getContext('2d');
+    var slider = document.getElementById('cp-slider');
+    var jumpTight = document.getElementById('cp-jump-tight');
+    var jumpAmple = document.getElementById('cp-jump-ample');
+    var runBtn = document.getElementById('cp-run');
+    var resetBtn = document.getElementById('cp-reset');
+    var statWait = document.getElementById('cp-stat-wait');
+    var statAvg = document.getElementById('cp-stat-avg');
+    var statFree = document.getElementById('cp-stat-free');
+    var statDone = document.getElementById('cp-stat-done');
+    var detailEl = document.getElementById('cp-detail');
+
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var state, timer = null, running = false;
+
+    function freshState() { return { tick: 0, queue: [], inTransit: [], waits: [], done: 0 }; }
+
+    function step() {
+      state.tick++;
+      state.inTransit = state.inTransit.filter(function (rt) { return rt > state.tick; });
+      if (state.tick % ARRIVAL_INTERVAL === 0) state.queue.push(state.tick);
+      var total = parseInt(slider.value, 10);
+      var available = total - state.inTransit.length;
+      while (state.queue.length > 0 && available > 0) {
+        var arr = state.queue.shift();
+        state.waits.push(state.tick - arr);
+        state.inTransit.push(state.tick + ROUND_TRIP);
+        state.done++;
+        available--;
+      }
+    }
+
+    function avgWait() {
+      if (!state.waits.length) return null;
+      var w = state.waits.slice(-30), sum = 0;
+      for (var i = 0; i < w.length; i++) sum += w[i];
+      return sum / w.length;
+    }
+
+    function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+    function roundRect(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function drawChassis(x, y, w, h, free, c) {
+      ctx.fillStyle = free ? c.accentBTint : c.accentATint;
+      ctx.strokeStyle = free ? c.accentB : c.accentA;
+      ctx.lineWidth = 1.5;
+      roundRect(x, y, w, h * 0.58, 3);
+      ctx.fill(); ctx.stroke();
+      var wheelR = h * 0.17;
+      ctx.fillStyle = c.ink;
+      ctx.beginPath(); ctx.arc(x + w * 0.24, y + h * 0.58 + wheelR * 0.3, wheelR, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(x + w * 0.76, y + h * 0.58 + wheelR * 0.3, wheelR, 0, Math.PI * 2); ctx.fill();
+    }
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg; ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      ctx.textAlign = 'left';
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('ARRIVING FROM TRAIN', 20, 26);
+      ctx.fillText('CHASSIS POOL', 280, 26);
+      ctx.fillText('OUT / RETURNING', 880, 26);
+
+      var qx = 30, qBottom = 348, qW = 30, qH = 14, qGap = 4;
+      ctx.strokeStyle = c.border; ctx.lineWidth = 1;
+      ctx.strokeRect(20, 40, 170, qBottom - 40 + 6);
+      var qCount = Math.min(state.queue.length, MAX_QUEUE_DRAW);
+      for (var i = 0; i < qCount; i++) {
+        var yy = qBottom - (i + 1) * (qH + qGap);
+        ctx.fillStyle = c.accentA;
+        roundRect(qx, yy, qW, qH, 2); ctx.fill();
+      }
+      if (state.queue.length > MAX_QUEUE_DRAW) {
+        ctx.fillStyle = c.muted; ctx.font = '700 10px ui-monospace, monospace';
+        ctx.fillText('+' + (state.queue.length - MAX_QUEUE_DRAW) + ' more', qx, qBottom - MAX_QUEUE_DRAW * (qH + qGap) - 8);
+      }
+
+      var total = parseInt(slider.value, 10);
+      var inTransitCount = state.inTransit.length;
+      var freeCount = Math.max(0, total - inTransitCount);
+      var cols = 10, cw = 46, ch = 28, gapx = 10, gapy = 12, gx = 280, gy = 56;
+      for (var k = 0; k < total; k++) {
+        var col = k % cols, row = Math.floor(k / cols);
+        var x = gx + col * (cw + gapx), y = gy + row * (ch + gapy);
+        drawChassis(x, y, cw, ch, k < freeCount, c);
+      }
+      var poolRows = Math.ceil(total / cols);
+      ctx.strokeStyle = c.border;
+      ctx.strokeRect(gx - 10, gy - 14, cols * (cw + gapx) + 6, poolRows * (ch + gapy) + 10);
+
+      var wx = 880, wy = 40, ww = 240, wh = 150;
+      ctx.fillStyle = c.surface; ctx.strokeStyle = c.border; ctx.lineWidth = 1;
+      roundRect(wx, wy, ww, wh, 8); ctx.fill(); ctx.stroke();
+      ctx.textAlign = 'center';
+      ctx.fillStyle = c.ink; ctx.font = '800 30px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillText(String(inTransitCount), wx + ww / 2, wy + 62);
+      ctx.font = '700 10px ui-monospace, monospace'; ctx.fillStyle = c.muted;
+      ctx.fillText('CHASSIS OUT ON', wx + ww / 2, wy + 88);
+      ctx.fillText('ROUND TRIP (' + ROUND_TRIP + ' TICKS)', wx + ww / 2, wy + 102);
+
+      ctx.strokeStyle = c.accentB; ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(wx + 10, wy + wh);
+      ctx.quadraticCurveTo(wx - 120, wy + wh + 60, gx + 40, gy + poolRows * (ch + gapy) + 20);
+      ctx.stroke();
+      ctx.textAlign = 'left'; ctx.fillStyle = c.muted; ctx.font = '700 9px ui-monospace, monospace';
+      ctx.fillText('returns to pool \u2192', wx - 230, wy + wh + 48);
+
+      ctx.textAlign = 'left'; ctx.font = '700 10px ui-monospace, monospace'; ctx.fillStyle = c.muted;
+      ctx.fillText('tick ' + state.tick, 20, LOGICAL_H - 10);
+    }
+
+    function render() {
+      draw();
+      statWait.textContent = String(state.queue.length);
+      var avg = avgWait();
+      statAvg.textContent = avg === null ? '\u2014' : avg.toFixed(1);
+      var total = parseInt(slider.value, 10);
+      var free = Math.max(0, total - state.inTransit.length);
+      statFree.textContent = free + ' / ' + total;
+      statDone.textContent = String(state.done);
+
+      var detail;
+      if (state.tick === 0) {
+        detail = 'Press Run to start containers arriving from the train.';
+      } else if (state.queue.length === 0) {
+        detail = 'Pool of ' + total + ' is keeping pace \u2014 every arriving container finds a free chassis.';
+      } else if (state.queue.length < 6) {
+        detail = 'Pool of ' + total + ' is falling slightly behind \u2014 a short queue is forming at the ramp.';
+      } else {
+        detail = 'Pool of ' + total + ' can\u2019t cycle chassis back fast enough \u2014 ' + state.queue.length + ' containers are stuck waiting for equipment, not cargo.';
+      }
+      detailEl.textContent = detail;
+    }
+
+    function pause() {
+      running = false; runBtn.textContent = 'Run';
+      if (timer) { clearInterval(timer); timer = null; }
+    }
+    function tickOnce() {
+      step();
+      render();
+      if (state.tick >= MAX_TICKS) {
+        pause();
+        detailEl.textContent += ' Run complete \u2014 press Reset to try another pool size.';
+      }
+    }
+    function play() {
+      if (running) return;
+      running = true; runBtn.textContent = 'Pause';
+      timer = setInterval(tickOnce, TICK_MS);
+    }
+    function resetAll() {
+      pause();
+      state = freshState();
+      render();
+    }
+
+    runBtn.addEventListener('click', function () { running ? pause() : play(); });
+    resetBtn.addEventListener('click', resetAll);
+    slider.addEventListener('input', function () {
+      jumpTight.setAttribute('aria-pressed', String(slider.value === '4'));
+      jumpAmple.setAttribute('aria-pressed', String(slider.value === '16'));
+      render();
+    });
+    jumpTight.addEventListener('click', function () {
+      slider.value = '4';
+      jumpTight.setAttribute('aria-pressed', 'true');
+      jumpAmple.setAttribute('aria-pressed', 'false');
+      render();
+    });
+    jumpAmple.addEventListener('click', function () {
+      slider.value = '16';
+      jumpAmple.setAttribute('aria-pressed', 'true');
+      jumpTight.setAttribute('aria-pressed', 'false');
+      render();
+    });
+
+    document.addEventListener('ss-theme-changed', render);
+
+    setupCanvasDPR();
+    state = freshState();
+
+    if (reducedMotion) {
+      for (var i = 0; i < 60; i++) step();
+      render();
+      detailEl.textContent = 'Reduced motion is on, so this shows the state after 60 simulated ticks at a pool of ' + slider.value + ' rather than animating. Press Run to step through it live on demand.';
+    } else {
+      render();
+    }
+  })();
+</script>
+</body>
+</html>
