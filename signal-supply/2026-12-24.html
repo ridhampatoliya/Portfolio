@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-24","category":"FAB CONSTRUCTION","headline":"Samsung's First Texas Fab Struggled to Find Customers. Its Next One Sold Out Before a Single Wall Went Up","summary":"Samsung just raised its Taylor, Texas commitment from about $37 billion to as much as $133 billion, adding three more fabs for five total. Its first Taylor fab spent years hunting for customers; its second is already sold out through 2030 \u2014 mostly to AMD \u2014 before construction even starts.","whyItMatters":"Fabs run on a 5-to-9-year clock while AI chip demand swings in months \u2014 which is how the same Texas site went from \u2018can't find a customer\u2019 to \u2018sold out before groundbreaking\u2019 in under two years."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Samsung's First Texas Fab Struggled to Find Customers. Its Next One Sold Out Before a Single Wall Went Up.</title>
+<meta name="description" content="Samsung just raised its Taylor, Texas commitment from about $37 billion to as much as $133 billion, adding three more fabs for five total. Its first fab spent years hunting for customers; its second is already sold out before construction starts." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c2410c;
+    --accent-a-tint: #fbe4d5;
+    --accent-b: #1d6fa5;
+    --accent-b-tint: #dcebf4;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #ff9d52;
+      --accent-a-tint: #3a2210;
+      --accent-b: #5fb8e8;
+      --accent-b-tint: #0f2733;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #ff9d52;
+    --accent-a-tint: #3a2210;
+    --accent-b: #5fb8e8;
+    --accent-b-tint: #0f2733;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c2410c;
+    --accent-a-tint: #fbe4d5;
+    --accent-b: #1d6fa5;
+    --accent-b-tint: #dcebf4;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-reset-btn.primary { color: #fff; background: var(--accent-a); border-color: var(--accent-a); }
+  .wl-reset-btn:disabled { opacity: 0.4; cursor: default; }
+
+  .wl-canvas-wrap canvas { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 14px; font-weight: 800; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 12.5px;
+    min-height: 40px;
+  }
+  .wl-detail p { margin: 0; }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 24, 2026</span>
+    <span class="category-chip">FAB CONSTRUCTION</span>
+  </div>
+  <h1>Samsung's First Texas Fab Struggled to Find Customers. Its Next One Sold Out Before a Single Wall Went Up.</h1>
+  <p class="lede">In 2021 Samsung promised Taylor, Texas about $17 billion for a chip fab that then spent years hunting for enough customers to justify itself. Its sequel, still unbuilt, is reportedly already booked solid through 2030 &mdash; mostly by AMD, chasing a memory part everyone suddenly needs at once.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    On December 16, 2026, Samsung raised its total Taylor site commitment from roughly $37 billion to as much as $133 billion, adding three more fabs for five in total. The site's clock runs on years; AI memory demand doesn't &mdash; which is how the same address went from "can't find a customer" to "sold out before groundbreaking" in under two years.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Step through the Taylor, Texas build-out</h2>
+      <p class="wl-caption mono">Eight real milestones at one Samsung site, in chronological order. Press Next to reveal one at a time. The bar tracks cumulative years since the site was announced, to scale; node spacing is not to scale. Capital and timing figures are as reported across the sources below and vary slightly by outlet.</p>
+    </div>
+
+    <div class="wl-wrap" id="fb-wrap" tabindex="0" role="group" aria-label="Interactive step-through timeline of Samsung's Taylor, Texas fab site, from its 2021 announcement to its 2030 target. Use the Next and Previous buttons, or the left and right arrow keys, to step through eight milestones">
+      <div class="wl-controls">
+        <button type="button" class="wl-reset-btn" id="fb-prev">&larr; Prev</button>
+        <button type="button" class="wl-reset-btn primary" id="fb-next">Next &rarr;</button>
+        <button type="button" class="wl-reset-btn" id="fb-reset">Reset</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <canvas id="fb-canvas" width="1160" height="430" role="img" aria-label="Two rows of four milestone boxes each, connected by arrows, plus a progress bar below. Top row: site announced 2021, Fab 1 groundbreaking 2022, Fab 1 delayed for lack of customers 2024, Tesla signs a 16.5 billion dollar deal 2025. Bottom row: Fab 1 starts production and Fab 2 is greenlit in 2026, Fab 2 reported sold out before construction in November 2026, Samsung announces up to 133 billion dollars and five fabs total on December 16 2026, Fab 2's 2030 mass production target. The bar below fills from 0 to 9 years as milestones are revealed"></canvas>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Step</span>
+          <span class="wl-stat-value tabular" id="fb-stat-step">0 / 8</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Year</span>
+          <span class="wl-stat-value tabular" id="fb-stat-year">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Committed capital</span>
+          <span class="wl-stat-value tabular" id="fb-stat-capital">$0B</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Status</span>
+          <span class="wl-stat-value" id="fb-stat-status">Not yet announced</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="fb-detail">
+        <p id="fb-detail-text">Press Next to begin, at Samsung's November 2021 announcement.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Building a cutting-edge chip factory is nothing like opening a new store. You can't just react to a hot market by building one fast &mdash; you have to guess, years in advance, that demand will still be there when the doors finally open. Samsung is living that exact gap right now, in one Texas town.</p>
+      <p>In 2021, Samsung picked Taylor, Texas for a new chip plant and committed about $17 billion to build it. Construction broke ground in late 2022. But by 2024, the fab's original target date for making chips had come and gone, and reports said Samsung had an awkward problem: it had built an advanced factory and couldn't line up enough customers to fill it.</p>
+      <p>Then the picture flipped. In mid-2025, Tesla signed a reported $16.5 billion deal to have its AI chips made there, finally giving the fab an anchor customer. Production started in 2026, a little ahead of its revised schedule &mdash; and Samsung immediately greenlit a second fab next door. That second fab, according to industry researchers, is already sold out through 2030, mostly to AMD, which wants it to make a memory component called an HBM "base die" that's suddenly in short supply across the whole industry. The fab hasn't even been built yet.</p>
+      <p>On December 16, Samsung raised the stakes again: up to $133 billion for the whole site, adding three more fabs for five total &mdash; without setting a start date for any of them.</p>
+      <p>The lesson underneath the numbers: a leading-edge chip fab takes roughly five to nine years from groundbreaking to full output, but AI chip demand can flip from "empty" to "sold out" in under two. Samsung is now betting $133 billion that, this time, demand holds the whole way.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Samsung's Taylor, Texas site is a clean illustration of the lag between fab capex and demand signals in leading-edge manufacturing. The site was announced in November 2021 with an initial $17 billion commitment; groundbreaking on Fab 1 followed in November 2022. Fab 1's original mass-production target, reported around 2024, slipped amid what multiple outlets described as a shortage of committed customers &mdash; not unusual for a greenfield advanced-node fab competing for allocation against better-utilized capacity in Korea and Taiwan. The gap closed in July 2025, when Tesla signed a reported $16.5 billion contract for its AI6 inference chip, giving Fab 1 its first confirmed high-volume customer; equipment moved in during 2026, and reporting from SamMobile and the Korea Times indicates production began ahead of Samsung's revised schedule later that year.</p>
+      <p>Fab 2, on which Samsung said construction would begin by the end of 2026, is targeting Samsung's 2nm-class process, with mass production pointed at 2030 and equipment move-in around February 2029. TrendForce reported in November 2026 that Fab 2's planned output through 2030 is already fully booked, with AMD taking the majority allocation for HBM base dies &mdash; the logic layer that sits underneath a stacked HBM memory package and is currently one of the tighter capacity constraints in AI memory supply. Separate reporting describes Nvidia pushing memory makers, Samsung included, to source HBM base dies from TSMC instead; treat that detail as reported but not independently confirmed.</p>
+      <p>On December 16, 2026, Samsung raised its total Taylor commitment from a previously reported roughly $37 billion to as much as $133 billion, adding three more fabs (bringing the site to five) and folding in 2nm-and-below logic, HBM base-die capacity, and advanced packaging support. No construction start date has been attached to any of the three new fabs. Exact dollar splits between fabs and timing details vary somewhat by outlet; treat precise figures as directionally accurate rather than audited.</p>
+    </div>
+    <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A chip fab takes half a decade or more to go from groundbreaking to full output, but AI chip demand can swing from empty to sold-out in under two years &mdash; and Samsung just bet $133 billion that this specific site will keep landing on the right side of that gap.</p>
+    <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> HBM base-die capacity, not raw wafer starts, is the binding constraint AMD and Nvidia are both chasing right now &mdash; and Samsung is betting its largest-ever single-site commitment that owning US capacity for it outweighs the multi-year construction lag that nearly sank Fab 1.</p>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support" target="_blank" rel="noopener">Tom's Hardware &mdash; "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan" (Dec 2026)</a></li>
+    <li><a href="https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil" target="_blank" rel="noopener">The Korea Times &mdash; "Samsung to add 3 more fabs in Texas, investment increases to $133 bil." (Dec 17, 2026)</a></li>
+    <li><a href="https://www.trendforce.com/news/2026/11/04/news-samsungs-2nm-taylor-fab-2-reportedly-fully-booked-before-2030-output-with-amd-leading-hbm-base-die-orders/" target="_blank" rel="noopener">TrendForce &mdash; "Samsung's 2nm Taylor Fab 2 Reportedly Fully Booked Before 2030 Output, With AMD Leading HBM Base Die Orders" (Nov 4, 2026)</a></li>
+    <li><a href="https://tomshardware.com/tech-industry/samsungs-fab-roadmap-examined" target="_blank" rel="noopener">Tom's Hardware &mdash; "Samsung's fab roadmaps examined: Taylor, Pyeongtaek, and the yield woes behind a $16.5 billion Tesla deal"</a></li>
+  </ol>
+  <div class="fine-print">Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var LOGICAL_W = 1160, LOGICAL_H = 430;
+    var TOTAL_STEPS = 8;
+
+    var ROW1_NODES = ['Site announced\n2021 ($17B)', 'Fab 1\ngroundbreaking\n(Nov 2022)', 'Fab 1 delayed \u2014\nno customers\n(2024)', 'Tesla signs\n$16.5B deal\n(Jul 2025)'];
+    var ROW1_EDGE_LABELS = ['+1 yr', '+2 yr', '+1 yr'];
+
+    var ROW2_NODES = ['Fab 1 producing;\nFab 2 greenlit\n(2026)', 'Fab 2 sold out\npre-construction\n(Nov 2026)', '$133B, 5 fabs\nannounced\n(Dec 16, 2026)', 'Fab 2 target:\nmass production\n(2030)'];
+    var ROW2_EDGE_LABELS = ['~7 mo', '~1 mo', '~4 yr'];
+
+    var CAPTIONS = [
+      'Samsung announces the Taylor, Texas site and commits an initial $17B \u2014 construction has not yet begun.',
+      'Fab 1 breaks ground. Leading-edge fabs run on roughly a five-year clock from shovel to shipping chips.',
+      "Fab 1's original mass-production target comes and goes. Reports cite a familiar problem for a brand-new fab: not enough customers lined up to fill it.",
+      "Tesla signs a reported $16.5B deal for its AI6 chip \u2014 Fab 1's first confirmed anchor customer, nearly four years after groundbreaking.",
+      "Fab 1 starts production, a little ahead of its revised schedule. The same stretch, Samsung commits to building Fab 2, pushing the site's total toward $37B.",
+      "Reports say Fab 2's planned output through 2030 is already fully booked \u2014 led by AMD reserving HBM base-die capacity \u2014 before a single wall of Fab 2 exists.",
+      'Samsung raises the ceiling again: up to $133B for the Taylor site, adding three more fabs (3, 4, 5) for five total \u2014 roughly tripling the prior commitment.',
+      "Fab 2's mass-production target: 2030, nine years after the site was first announced. Fabs 3\u20135 have no groundbreaking date at all \u2014 their clock hasn't started."
+    ];
+
+    var YEAR_LABELS = ['\u2014', '2021', '2022', '2024', '2025', '2026', '2026', '2026', '2030'];
+    var CAPITAL_LABELS = [0, 17, 17, 17, 17, 37, 37, 133, 133];
+    var STATUS_LABELS = [
+      'Not yet announced',
+      'Site announced',
+      'Fab 1: under construction',
+      'Fab 1: searching for customers',
+      'Fab 1: anchor customer secured',
+      'Fab 1 producing \u00b7 Fab 2 greenlit',
+      'Fab 2: sold out pre-construction',
+      '$133B \u00b7 5 fabs total',
+      'Fab 2 target year \u00b7 Fabs 3\u20135 clockless'
+    ];
+    var YEARS_ELAPSED = [0, 0, 1, 3, 4, 5, 5, 5, 9];
+    var YEARS_MAX = 9;
+
+    var canvas = document.getElementById('fb-canvas');
+    var ctx = canvas.getContext('2d');
+    var wrap = document.getElementById('fb-wrap');
+    var prevBtn = document.getElementById('fb-prev');
+    var nextBtn = document.getElementById('fb-next');
+    var resetBtn = document.getElementById('fb-reset');
+    var statStep = document.getElementById('fb-stat-step');
+    var statYear = document.getElementById('fb-stat-year');
+    var statCapital = document.getElementById('fb-stat-capital');
+    var statStatus = document.getElementById('fb-stat-status');
+    var detailText = document.getElementById('fb-detail-text');
+
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var step = 0;
+
+    function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+    function roundRect(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function wrapLines(label) { return label.split('\n'); }
+
+    function drawArrow(x1, y1, x2, y2, color) {
+      ctx.strokeStyle = color;
+      ctx.fillStyle = color;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2 - 7, y2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(x2, y2);
+      ctx.lineTo(x2 - 8, y2 - 4);
+      ctx.lineTo(x2 - 8, y2 + 4);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    function drawRow(nodes, edgeLabels, rowY, nodeH, nodeW, gapX, startX, reached, accent, accentTint, c, edgeLabelY) {
+      var n = nodes.length;
+      var positions = [];
+      for (var i = 0; i < n; i++) positions.push(startX + i * (nodeW + gapX));
+
+      for (var e = 0; e < n - 1; e++) {
+        var ax1 = positions[e] + nodeW, ax2 = positions[e + 1];
+        var ay = rowY + nodeH / 2;
+        var edgeDone = e < reached;
+        drawArrow(ax1, ay, ax2, ay, edgeDone ? accent : c.border);
+        ctx.textAlign = 'center';
+        ctx.font = '700 9px ui-monospace, SFMono-Regular, Menlo, monospace';
+        ctx.fillStyle = edgeDone ? accent : c.muted;
+        ctx.fillText(edgeLabels[e], (ax1 + ax2) / 2, edgeLabelY);
+      }
+
+      for (var k = 0; k < n; k++) {
+        var x = positions[k];
+        var done = k < reached;
+        var current = k === reached;
+        var pending = k > reached;
+        ctx.lineWidth = current ? 2.5 : 1.5;
+        ctx.strokeStyle = (done || current) ? accent : c.border;
+        ctx.fillStyle = done ? accentTint : (current ? accentTint : c.surface);
+        roundRect(x, rowY, nodeW, nodeH, 8);
+        ctx.fill(); ctx.stroke();
+
+        ctx.fillStyle = pending ? c.muted : c.ink;
+        ctx.textAlign = 'center';
+        ctx.font = (current ? '800 11px' : '600 11px') + ' system-ui, sans-serif';
+        var lines = wrapLines(nodes[k]);
+        var ly = rowY + nodeH / 2 - (lines.length - 1) * 7 + 4;
+        for (var li = 0; li < lines.length; li++) {
+          ctx.fillText(lines[li], x + nodeW / 2, ly + li * 14);
+        }
+        if (done) {
+          ctx.fillStyle = accent;
+          ctx.font = '800 11px system-ui, sans-serif';
+          ctx.fillText('\u2713', x + nodeW - 12, rowY + 14);
+        }
+      }
+    }
+
+    function drawBar(x, y, w, h, value, max, color, tint, c, label) {
+      ctx.fillStyle = tint;
+      roundRect(x, y, w, h, 4);
+      ctx.fill();
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1;
+      roundRect(x, y, w, h, 4);
+      ctx.stroke();
+      var fillW = Math.max(0, Math.min(w, (value / max) * w));
+      if (fillW > 0) {
+        ctx.fillStyle = color;
+        roundRect(x, y, fillW, h, 4);
+        ctx.fill();
+      }
+      ctx.textAlign = 'left';
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText(label, x, y - 8);
+      ctx.textAlign = 'right';
+      ctx.fillStyle = c.ink;
+      ctx.fillText(value + ' / ' + max + ' yr', x + w, y - 8);
+    }
+
+    function setupCanvasDPR() {
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = LOGICAL_W * dpr;
+      canvas.height = LOGICAL_H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function draw() {
+      var c = {
+        bg: cssVar('--bg'), surface: cssVar('--surface'), ink: cssVar('--ink'),
+        muted: cssVar('--muted'), border: cssVar('--border'),
+        accentA: cssVar('--accent-a'), accentATint: cssVar('--accent-a-tint'),
+        accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint')
+      };
+      ctx.clearRect(0, 0, LOGICAL_W, LOGICAL_H);
+      ctx.fillStyle = c.bg; ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+
+      var nodeW = 240, gapX = 20, startX = 30;
+
+      ctx.textAlign = 'left';
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('FAB 1 \u2014 ANNOUNCEMENT TO PRODUCTION', startX, 24);
+
+      var row1Reached = Math.min(step, ROW1_NODES.length);
+      drawRow(ROW1_NODES, ROW1_EDGE_LABELS, 40, 68, nodeW, gapX, startX, row1Reached, c.accentA, c.accentATint, c, 128);
+
+      ctx.textAlign = 'left';
+      ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('FAB 2 + SITE EXPANSION \u2014 2026 ONWARD', startX, 174);
+
+      var row2Reached = Math.min(Math.max(step - ROW1_NODES.length, 0), ROW2_NODES.length);
+      drawRow(ROW2_NODES, ROW2_EDGE_LABELS, 190, 68, nodeW, gapX, startX, row2Reached, c.accentB, c.accentBTint, c, 278);
+
+      var yearsVal = YEARS_ELAPSED[step];
+      drawBar(startX, 340, 1100, 22, yearsVal, YEARS_MAX, c.accentA, c.accentATint, c, 'YEARS SINCE SITE ANNOUNCED (2021), TO SCALE');
+
+      ctx.textAlign = 'left';
+      ctx.font = '700 9px ui-monospace, monospace';
+      ctx.fillStyle = c.muted;
+      ctx.fillText('step ' + step + ' / ' + TOTAL_STEPS, startX, LOGICAL_H - 6);
+    }
+
+    function render() {
+      draw();
+      statStep.textContent = step + ' / ' + TOTAL_STEPS;
+      statYear.textContent = YEAR_LABELS[step];
+      statCapital.textContent = '$' + CAPITAL_LABELS[step] + 'B';
+      statStatus.textContent = STATUS_LABELS[step];
+      detailText.textContent = step === 0
+        ? 'Press Next to begin, at Samsung\u2019s November 2021 announcement.'
+        : CAPTIONS[step - 1];
+
+      prevBtn.disabled = step === 0;
+      nextBtn.disabled = step === TOTAL_STEPS;
+    }
+
+    prevBtn.addEventListener('click', function () { if (step > 0) { step--; render(); } });
+    nextBtn.addEventListener('click', function () { if (step < TOTAL_STEPS) { step++; render(); } });
+    resetBtn.addEventListener('click', function () { step = 0; render(); });
+
+    wrap.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { if (step < TOTAL_STEPS) { step++; render(); } e.preventDefault(); }
+      if (e.key === 'ArrowLeft') { if (step > 0) { step--; render(); } e.preventDefault(); }
+    });
+
+    document.addEventListener('ss-theme-changed', render);
+    window.addEventListener('resize', render);
+
+    setupCanvasDPR();
+    if (reducedMotion) {
+      step = TOTAL_STEPS;
+    }
+    render();
+  })();
+</script>
+</body>
+</html>
