@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-29","category":"TRADE TERMS","headline":"DDP Means the Seller Eats a New Tariff. The Other 10 Incoterms Mean You Do","summary":"Incoterms are the three-letter codes buried in trade contracts. Under 10 of 11, a new tariff is the buyer's problem, not the seller's. After the Supreme Court voided the White House's main tariff law in February, narrower replacement duties on chips and minerals are making that letter code expensive.","whyItMatters":"Tariff authority has been in flux all year \u2014 the contract term nobody rereads is what actually decides who writes the check."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; DDP Means the Seller Eats a New Tariff. The Other 10 Incoterms Mean You Do.</title>
+<meta name="description" content="Incoterms decide who pays a tariff when one changes mid-shipment. After the Supreme Court struck down the White House's main tariff law in February 2026, that fine print just got expensive for chip and minerals importers." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c2560d;
+    --accent-a-tint: #fbe6d4;
+    --accent-b: #205c96;
+    --accent-b-tint: #dde8f3;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e8935b;
+      --accent-a-tint: #33230f;
+      --accent-b: #7fb0e0;
+      --accent-b-tint: #16283a;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e8935b;
+    --accent-a-tint: #33230f;
+    --accent-b: #7fb0e0;
+    --accent-b-tint: #16283a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c2560d;
+    --accent-a-tint: #fbe6d4;
+    --accent-b: #205c96;
+    --accent-b-tint: #dde8f3;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-term-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 13px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .wl-term-btn[aria-pressed="true"] { color: #fff; background: var(--accent-b); border-color: var(--accent-b); }
+  .wl-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-reset-btn.primary { color: #fff; background: var(--accent-a); border-color: var(--accent-a); }
+  .wl-reset-btn:disabled { opacity: 0.5; cursor: default; }
+
+  .wl-canvas-wrap svg { width: 100%; height: auto; display: block; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 12.5px; font-weight: 800; line-height: 1.3; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 12.5px;
+    min-height: 40px;
+  }
+  .wl-detail p { margin: 0; }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-controls.wl-term-row { flex-direction: row; flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 29, 2026</span>
+    <span class="category-chip">TRADE TERMS</span>
+  </div>
+  <h1>DDP Means the Seller Eats a New Tariff. The Other 10 Incoterms Mean You Do.</h1>
+  <p class="lede">Every international shipment carries an invisible clause that decides who writes the check when a tariff changes mid-shipment. In 2026, with U.S. tariff law in open flux, that clause stopped being boilerplate.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Confirmed: Incoterms 2020, the International Chamber of Commerce's current rulebook for international sales contracts, has 11 standardized terms. Per the ICC's own April 2025 guidance note on tariff risk, Delivered Duty Paid (DDP) is the only one of the 11 where the seller is contractually responsible for import duties; under the other 10 (including EXW, FCA, FOB and CIF), the buyer is the importer of record and owes the duty, "including compliance with changing tariff schedules." Confirmed: on February 20, 2026, the U.S. Supreme Court ruled 6&ndash;3 that the IEEPA does not authorize the president to impose tariffs, voiding the legal basis for that year's broad "reciprocal" tariffs. The administration pivoted to narrower authorities &mdash; Section 122, Section 301 investigations, and Section 232 national-security tariffs, with new Section 232 probes opened on semiconductors and critical minerals. Uncertain: the exact rate and duration of the stopgap Section 122 tariff (sources cite figures from 10% to 15%, for roughly 150 days) and how courts will ultimately resolve pending IEEPA refund claims, an open dispute as of a December 22, 2026 trade-press briefing.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Pick an Incoterm. Watch where risk, cost and duty actually split.</h2>
+      <p class="wl-caption mono">Simplified route: Factory &rarr; Export Dock &rarr; Import Dock &rarr; Buyer's Warehouse. The blue marker shows where damage/loss risk passes to the buyer; the amber marker shows where the seller's obligation to pay freight &amp; insurance ends. The badge at the Import Dock always shows who owes the import duty &mdash; that call never depends on where the markers land, except under DDP. DAP's "named place" is modeled here as the buyer's warehouse, its most common real-world use.</p>
+    </div>
+
+    <div class="wl-wrap" id="ic-wrap" role="group" aria-label="Interactive diagram of where risk, carriage cost and import-duty liability transfer under different Incoterms">
+      <div class="wl-controls wl-term-row" role="radiogroup" aria-label="Choose an Incoterm">
+        <button type="button" class="wl-term-btn" data-term="EXW" aria-pressed="true">EXW</button>
+        <button type="button" class="wl-term-btn" data-term="FCA" aria-pressed="false">FCA</button>
+        <button type="button" class="wl-term-btn" data-term="FOB" aria-pressed="false">FOB</button>
+        <button type="button" class="wl-term-btn" data-term="CIF" aria-pressed="false">CIF</button>
+        <button type="button" class="wl-term-btn" data-term="DAP" aria-pressed="false">DAP</button>
+        <button type="button" class="wl-term-btn" data-term="DDP" aria-pressed="false">DDP</button>
+      </div>
+      <div class="wl-controls">
+        <button type="button" class="wl-reset-btn primary" id="ic-run">&#9654; Replay handoff</button>
+        <button type="button" class="wl-reset-btn" id="ic-reset">Reset to EXW</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <svg id="ic-svg" viewBox="0 0 1120 230" role="img" aria-label="Horizontal route diagram from factory to buyer's warehouse showing risk and cost handoff points">
+          <!-- populated/updated by script -->
+        </svg>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Incoterm</span>
+          <span class="wl-stat-value tabular" id="ic-stat-term">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Risk transfers at</span>
+          <span class="wl-stat-value" id="ic-stat-risk">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Carriage cost ends at</span>
+          <span class="wl-stat-value" id="ic-stat-cost">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Import duty owed by</span>
+          <span class="wl-stat-value" id="ic-stat-duty">&mdash;</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="ic-detail">
+        <p id="ic-detail-text">Loading&hellip;</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Think of an international shipment as a relay race with two batons, not one. The first baton is "if this box gets crushed or soaked, whose insurance pays for it" &mdash; call it the risk baton. The second is "when this box hits the border and a government fee is due, who writes that check" &mdash; the duty baton. Most people assume both batons change hands at the same moment. Often they don't.</p>
+      <p>Before two companies ever load a box, they pick from a rulebook of eleven standard shipping terms, called Incoterms, maintained by an industry body in Paris. The three-letter code they pick decides exactly where each baton gets handed off. Under ten of the eleven options &mdash; the familiar ones like FOB and CIF included &mdash; the buyer holds the duty baton from the very start, before the shipment even leaves the seller's factory. Only one code, DDP, hands that baton to the seller instead.</p>
+      <p>That distinction used to be filing-cabinet trivia: a line in a contract nobody reread after signing. In 2026 it stopped being trivia. In February, the U.S. Supreme Court ruled that the law the White House had leaned on for its broadest tariffs didn't actually give it the power to set tariffs at all. The tariffs didn't vanish; the administration switched to slower, narrower laws that target specific products &mdash; chips, critical minerals &mdash; instead of blanket country-wide rates. Every time a new one of those lands on a shipment already at sea, somebody's three-letter code decides who pays it. Not the government. Not whoever physically shipped the box. The contract.</p>
+      <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Tariff authority has been in flux all year &mdash; the contract term nobody rereads is what actually decides who writes the check.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Incoterms 2020, the current edition published by the International Chamber of Commerce, defines 11 standardized rules for allocating cost and risk between buyer and seller in international sales contracts: seven usable for any transport mode (EXW, FCA, CPT, CIP, DAP, DPU, DDP) and four restricted to sea or inland waterway carriage (FAS, FOB, CFR, CIF). Each rule actually governs two separable handoffs &mdash; when risk of loss or damage passes from seller to buyer, and at what point the seller's cost obligation for freight and insurance ends &mdash; plus a third, binary question the rules answer independently: who is the importer of record responsible for customs clearance and duty payment.</p>
+      <p>The first two handoffs frequently diverge. The clearest case is CIF: risk passes to the buyer once goods are loaded aboard the vessel at the port of shipment, identical to FOB, but the seller remains contractually obligated to pay freight and marine insurance all the way to the destination port &mdash; its cost liability travels roughly twice as far as its risk liability. The third question, duty, is unaffected by either: per the ICC's own April 2025 guidance note, "Using Incoterms to Manage Tariff Risks," only DDP (Delivered Duty Paid) makes the seller responsible for import clearance and duty; under every other rule, "the buyer bears the import burden, including compliance with new or changing tariff schedules." None of the 11 rules set a tariff rate &mdash; they only fix, in advance, who is liable for whatever rate applies on the date of import.</p>
+      <p>That fixed-liability feature collided with an unusually volatile year for the rate itself. On February 20, 2026, the Supreme Court held 6&ndash;3 that the International Emergency Economic Powers Act does not authorize tariffs, striking the legal basis for the administration's broad "reciprocal" tariff program; importers of record became entitled to refunds plus interest on IEEPA-era duties, though the mechanics remain contested in litigation as of mid-December. The administration responded with a Section 122 stopgap tariff (reported at 10&ndash;15% for roughly 150 days from February 24), parallel Section 301 investigations, and Section 232 national-security tariff actions, with Commerce Department probes opened on semiconductors, critical minerals, pharmaceuticals and other sectors through the year. Because duty liability is fixed by the Incoterm in a contract signed months earlier, not by who physically arranged the shipment, each new Section 232 or 301 action is a margin event for whichever counterparty's standard terms default to an outdated assumption &mdash; which is why trade counsel spent 2026 pushing clients to audit Incoterms clauses the way they'd audit a change in tax law.</p>
+      <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Tariff authority has been in flux all year &mdash; the contract term nobody rereads is what actually decides who writes the check.</p>
+    </div>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf" target="_blank" rel="noopener">International Chamber of Commerce &mdash; "Using Incoterms&reg; to Manage Tariff Risks" (guidance note, April 2025)</a></li>
+    <li><a href="https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/february-20th/supreme-court-rejects-ieepa-as-a-tariff-statute" target="_blank" rel="noopener">Thomson Reuters &mdash; "Supreme Court Rejects IEEPA as a Tariff Statute"</a></li>
+    <li><a href="https://www.cfr.org/articles/after-the-supreme-court-ruling-what-is-next-for-trumps-tariffs" target="_blank" rel="noopener">Council on Foreign Relations &mdash; "After the Supreme Court Ruling: What Is Next for Trump's Tariffs?"</a></li>
+    <li><a href="https://www.scmr.com/article/first-shift-tariff-refunds-and-chip-controls" target="_blank" rel="noopener">Supply Chain Management Review &mdash; "First Shift: Tariff Refunds and Chip Controls" (December 22, 2026)</a></li>
+  </ol>
+  <div class="fine-print">Incoterms&reg; is a registered trademark of the International Chamber of Commerce. The route diagram above simplifies a real shipment to four stages and covers 6 of the 11 Incoterms 2020 rules; figures on tariff authorities come from multiple legal-trade-press sources cited above, which disagree on some Section 122 specifics as noted. Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var SVGNS = 'http://www.w3.org/2000/svg';
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var STOPS = [
+      { label: 'FACTORY', x: 90 },
+      { label: 'EXPORT DOCK', x: 400 },
+      { label: 'IMPORT DOCK', x: 720 },
+      { label: "BUYER'S WAREHOUSE", x: 1030 }
+    ];
+    var TRACK_Y = 115;
+    var RISK_LANE_Y = 78;
+    var COST_LANE_Y = 152;
+
+    var TERMS = {
+      EXW: { name: 'EXW \u2014 Ex Works', risk: 0, cost: 0, duty: 'Buyer',
+        note: 'The most seller-light term on the list: risk and shipping cost both change hands right at the factory door, before export paperwork is even filed. The buyer arranges and pays for everything from there \u2014 the import duty included.' },
+      FCA: { name: 'FCA \u2014 Free Carrier', risk: 1, cost: 1, duty: 'Buyer',
+        note: 'Seller still hands off at origin, just one step later \u2014 once goods reach the buyer\u2019s nominated carrier at the export dock. Duty stays with the buyer, same as EXW.' },
+      FOB: { name: 'FOB \u2014 Free on Board', risk: 1, cost: 1, duty: 'Buyer',
+        note: 'A sea-freight classic. Risk and the seller\u2019s cost obligation both end the moment goods are loaded onto the vessel at the port of shipment. Everything past that rail \u2014 duty included \u2014 is the buyer\u2019s problem.' },
+      CIF: { name: 'CIF \u2014 Cost, Insurance & Freight', risk: 1, cost: 2, duty: 'Buyer',
+        note: 'The split that trips people up: risk transfers at the same loading point as FOB, but the seller is still contractually paying freight and insurance all the way to the destination port. Its wallet travels further than its liability \u2014 and the buyer still owes the duty.' },
+      DAP: { name: 'DAP \u2014 Delivered at Place', risk: 3, cost: 3, duty: 'Buyer',
+        note: 'Seller delivers all the way to the buyer\u2019s door, risk and cost together, ready to unload. But "delivered" isn\u2019t "cleared" \u2014 the buyer still handles import formalities and pays the duty.' },
+      DDP: { name: 'DDP \u2014 Delivered Duty Paid', risk: 3, cost: 3, duty: 'Seller',
+        note: 'Same finish line as DAP \u2014 but the seller also clears customs and pays the import duty. It\u2019s the only one of the eleven 2020 Incoterms where that happens.' }
+    };
+
+    var svg = document.getElementById('ic-svg');
+    var runBtn = document.getElementById('ic-run');
+    var resetBtn = document.getElementById('ic-reset');
+    var termBtns = Array.prototype.slice.call(document.querySelectorAll('.wl-term-btn'));
+    var statTerm = document.getElementById('ic-stat-term');
+    var statRisk = document.getElementById('ic-stat-risk');
+    var statCost = document.getElementById('ic-stat-cost');
+    var statDuty = document.getElementById('ic-stat-duty');
+    var detailText = document.getElementById('ic-detail-text');
+
+    var currentTerm = 'EXW';
+    var rafId = null;
+    var riskCircle, costCircle, dutyBadgeRect, dutyBadgeText;
+
+    function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+    function el(tag, attrs) {
+      var n = document.createElementNS(SVGNS, tag);
+      for (var k in attrs) { n.setAttribute(k, attrs[k]); }
+      return n;
+    }
+
+    function buildStatic() {
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      var c = { ink: cssVar('--ink'), muted: cssVar('--muted'), border: cssVar('--border'), surface: cssVar('--surface'), accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b') };
+
+      svg.appendChild(el('line', { x1: STOPS[0].x, y1: TRACK_Y, x2: STOPS[3].x, y2: TRACK_Y, stroke: c.border, 'stroke-width': 3 }));
+
+      // ocean leg (export -> import) styled distinct, main carriage
+      var ocean = el('line', { x1: STOPS[1].x, y1: TRACK_Y, x2: STOPS[2].x, y2: TRACK_Y, stroke: c.accentB, 'stroke-width': 3, 'stroke-dasharray': '2 7', 'stroke-linecap': 'round' });
+      svg.appendChild(ocean);
+
+      STOPS.forEach(function (s, i) {
+        svg.appendChild(el('circle', { cx: s.x, cy: TRACK_Y, r: 7, fill: c.surface, stroke: c.muted, 'stroke-width': 2 }));
+        var t = el('text', { x: s.x, y: TRACK_Y + 40, 'text-anchor': 'middle', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10.5', 'font-weight': '700' });
+        t.textContent = s.label;
+        svg.appendChild(t);
+      });
+
+      // lane guide lines
+      svg.appendChild(el('line', { x1: STOPS[0].x, y1: RISK_LANE_Y, x2: STOPS[3].x, y2: RISK_LANE_Y, stroke: c.border, 'stroke-width': 1, 'stroke-dasharray': '3 4' }));
+      svg.appendChild(el('line', { x1: STOPS[0].x, y1: COST_LANE_Y, x2: STOPS[3].x, y2: COST_LANE_Y, stroke: c.border, 'stroke-width': 1, 'stroke-dasharray': '3 4' }));
+
+      var riskLabel = el('text', { x: STOPS[0].x, y: RISK_LANE_Y - 10, 'text-anchor': 'start', fill: c.accentB, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10', 'font-weight': '700' });
+      riskLabel.textContent = 'RISK OF LOSS/DAMAGE';
+      svg.appendChild(riskLabel);
+
+      var costLabel = el('text', { x: STOPS[0].x, y: COST_LANE_Y + 22, 'text-anchor': 'start', fill: c.accentA, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10', 'font-weight': '700' });
+      costLabel.textContent = 'FREIGHT + INSURANCE COST';
+      svg.appendChild(costLabel);
+
+      riskCircle = el('circle', { cx: STOPS[0].x, cy: RISK_LANE_Y, r: 9, fill: c.accentB });
+      costCircle = el('circle', { cx: STOPS[0].x, cy: COST_LANE_Y, r: 9, fill: c.accentA });
+      svg.appendChild(riskCircle);
+      svg.appendChild(costCircle);
+
+      dutyBadgeRect = el('rect', { x: STOPS[2].x - 58, y: TRACK_Y - 70, width: 116, height: 26, rx: 13, fill: c.accentA });
+      dutyBadgeText = el('text', { x: STOPS[2].x, y: TRACK_Y - 52, 'text-anchor': 'middle', fill: '#fff', 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10.5', 'font-weight': '800' });
+      svg.appendChild(dutyBadgeRect);
+      svg.appendChild(dutyBadgeText);
+
+      var pointer = el('line', { x1: STOPS[2].x, y1: TRACK_Y - 44, x2: STOPS[2].x, y2: TRACK_Y - 9, stroke: c.muted, 'stroke-width': 1.5, 'stroke-dasharray': '2 3' });
+      svg.appendChild(pointer);
+    }
+
+    function ease(t) { return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
+
+    function animateTo(circle, fromX, toX, duration, onDone) {
+      if (reduceMotion || duration <= 0) {
+        circle.setAttribute('cx', toX);
+        if (onDone) onDone();
+        return;
+      }
+      var start = null;
+      function step(ts) {
+        if (!start) start = ts;
+        var elapsed = ts - start;
+        var p = Math.min(1, elapsed / duration);
+        var x = fromX + (toX - fromX) * ease(p);
+        circle.setAttribute('cx', x);
+        if (p < 1) {
+          requestAnimationFrame(step);
+        } else if (onDone) {
+          onDone();
+        }
+      }
+      requestAnimationFrame(step);
+    }
+
+    function applyTerm(term, animate) {
+      var data = TERMS[term];
+      var c = { accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b') };
+
+      termBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-term') === term)); });
+
+      var riskX = STOPS[data.risk].x;
+      var costX = STOPS[data.cost].x;
+
+      if (animate) {
+        riskCircle.setAttribute('cx', STOPS[0].x);
+        costCircle.setAttribute('cx', STOPS[0].x);
+        animateTo(riskCircle, STOPS[0].x, riskX, 900);
+        animateTo(costCircle, STOPS[0].x, costX, 900);
+      } else {
+        riskCircle.setAttribute('cx', riskX);
+        costCircle.setAttribute('cx', costX);
+      }
+
+      var isSeller = data.duty === 'Seller';
+      dutyBadgeRect.setAttribute('fill', isSeller ? c.accentA : c.accentB);
+      dutyBadgeText.textContent = isSeller ? 'DUTY: SELLER PAYS' : 'DUTY: BUYER PAYS';
+
+      statTerm.textContent = term;
+      statRisk.textContent = STOPS[data.risk].label;
+      statCost.textContent = STOPS[data.cost].label;
+      statDuty.textContent = data.duty;
+      detailText.textContent = data.name + '. ' + data.note;
+
+      currentTerm = term;
+    }
+
+    termBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyTerm(btn.getAttribute('data-term'), true);
+      });
+    });
+
+    runBtn.addEventListener('click', function () { applyTerm(currentTerm, true); });
+    resetBtn.addEventListener('click', function () { applyTerm('EXW', true); });
+
+    document.addEventListener('ss-theme-changed', function () {
+      buildStatic();
+      applyTerm(currentTerm, false);
+    });
+    window.addEventListener('resize', function () {
+      applyTerm(currentTerm, false);
+    });
+
+    buildStatic();
+    applyTerm('EXW', false);
+  })();
+</script>
+</body>
+</html>
