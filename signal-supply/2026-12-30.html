@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-30","category":"LINER RELIABILITY","headline":"Container Shipping Was On Time Only Half the Time in 2026. The Fix Two Carriers Just Announced: Call at Fewer Ports","summary":"Global container-ship schedule reliability sank into the low 50s in 2026 as congestion and storms piled delay onto delay along fixed shipping rotations. On December 16, Maersk and Hapag-Lloyd announced their 2027 fix: cut their Gemini network's port calls by about 10% \u2014 not add ships or speed.","whyItMatters":"A delayed chip, part or holiday order usually isn't stuck at sea \u2014 it's stuck riding a fixed schedule that had no slack left to give."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Container Shipping Was On Time Only Half the Time in 2026. The Fix Two Carriers Just Announced: Call at Fewer Ports.</title>
+<meta name="description" content="Global container-shipping schedule reliability fell into the low 50s in 2026, its worst run outside the pandemic. On December 16, Maersk and Hapag-Lloyd announced their fix for the Gemini network: cut port calls by about 10%, betting fewer stops beat more ships." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #ae4a16;
+    --accent-a-tint: #f7ddc9;
+    --accent-b: #1f5f8f;
+    --accent-b-tint: #d9e8f1;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e8936a;
+      --accent-a-tint: #3a2314;
+      --accent-b: #6fb3dc;
+      --accent-b-tint: #142938;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e8936a;
+    --accent-a-tint: #3a2314;
+    --accent-b: #6fb3dc;
+    --accent-b-tint: #142938;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #ae4a16;
+    --accent-a-tint: #f7ddc9;
+    --accent-b: #1f5f8f;
+    --accent-b-tint: #d9e8f1;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-term-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-weight: 700;
+    font-size: 11.5px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .wl-term-btn[aria-pressed="true"] { color: #fff; background: var(--accent-b); border-color: var(--accent-b); }
+  .wl-slider-row label { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .wl-slider-row input[type="range"] {
+    flex: 1;
+    min-width: 140px;
+    accent-color: var(--accent-a);
+    height: 20px;
+  }
+  .wl-dist-value { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 800; font-size: 13px; min-width: 56px; text-align: right; }
+
+  .wl-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-reset-btn.primary { color: #fff; background: var(--accent-a); border-color: var(--accent-a); }
+  .wl-reset-btn:disabled { opacity: 0.5; cursor: default; }
+
+  .wl-canvas-wrap svg { width: 100%; height: auto; display: block; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 12.5px; font-weight: 800; line-height: 1.3; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 12.5px;
+    min-height: 40px;
+  }
+  .wl-detail p { margin: 0; }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-controls.wl-term-row { flex-direction: row; flex-wrap: wrap; }
+    .wl-controls.wl-slider-row { flex-direction: row; flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 30, 2026</span>
+    <span class="category-chip">LINER RELIABILITY</span>
+  </div>
+  <h1>Container Shipping Was On Time Only Half the Time in 2026. The Fix Two Carriers Just Announced: Call at Fewer Ports</h1>
+  <p class="lede">A single delayed port call doesn't stay local &mdash; on a ship's fixed route, it rides along to every stop after it. In 2026, global schedule reliability sank into the low 50s. This month, the industry's newest alliance said the fix isn't sailing faster. It's calling at fewer ports.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Confirmed: per Sea-Intelligence's Global Liner Performance index, global container-shipping schedule reliability fell sharply through 2026 &mdash; July dropped to 56.4% (the steepest monthly fall since January 2021, with late vessels averaging 6.06 days behind), August fell further to its lowest level since 2022, and Shanghai's on-time berthing crashed to 12.2% that month, the worst in the index's 14 years of data outside the pandemic. September recovered only to 50.6%, with average delay of 6.65 days. Full-year 2025 reliability of 61.5% had already ranked just 11th of 14 years tracked. On December 16, 2026, Maersk and Hapag-Lloyd &mdash; whose joint Gemini Cooperation network already ran on a hub-and-spoke design and was the best-performing major alliance in September&ndash;October 2026 at 66.3% &mdash; announced a 2027 network overhaul cutting overall port calls by roughly 10%, phased in after Lunar New Year 2027. Uncertain: a figure of "above 90% reliability" has circulated in secondary trade coverage of that announcement; the carriers' own joint statement, as reported, did not include a comparable current baseline, so treat that number as a stated target, not a measured result.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Inject a delay at Port 1. Watch it ride the rotation &mdash; then switch to fewer stops.</h2>
+      <p class="wl-caption mono">Illustrative model of how delay compounds on a fixed-rotation liner string, not real schedule data. Each port call carries built-in schedule slack ("buffer"); delay bigger than the buffer rides on to the next call. The two flagged ports simulate 2026-style congestion by adding hours instead of absorbing them. "Streamlined" mirrors the real fix carriers are making: fewer port calls, more buffer at each one that remains.</p>
+    </div>
+
+    <div class="wl-wrap" id="lr-wrap" role="group" aria-label="Interactive simulation of delay cascading along a container-ship rotation">
+      <div class="wl-controls wl-term-row" role="radiogroup" aria-label="Choose a rotation design">
+        <button type="button" class="wl-term-btn" data-rotation="legacy" aria-pressed="true">Legacy (9 calls)</button>
+        <button type="button" class="wl-term-btn" data-rotation="streamlined" aria-pressed="false">Streamlined (5 calls)</button>
+      </div>
+      <div class="wl-controls wl-slider-row">
+        <label for="lr-slider">Delay at Port 1</label>
+        <input type="range" id="lr-slider" min="0" max="96" step="4" value="24" aria-describedby="lr-detail-text" />
+        <span class="wl-dist-value tabular" id="lr-delay-value">24 h</span>
+      </div>
+      <div class="wl-controls">
+        <button type="button" class="wl-reset-btn primary" id="lr-run">&#9654; Run the cascade</button>
+        <button type="button" class="wl-reset-btn" id="lr-reset">Reset</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <svg id="lr-svg" viewBox="0 0 1120 220" role="img" aria-label="Diagram of a ship's rotation showing delay accumulating or clearing at each port call">
+          <!-- populated/updated by script -->
+        </svg>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Rotation</span>
+          <span class="wl-stat-value tabular" id="lr-stat-rotation">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Delay at final port</span>
+          <span class="wl-stat-value tabular" id="lr-stat-final">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Calls that missed window</span>
+          <span class="wl-stat-value tabular" id="lr-stat-missed">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">On time? (within 24h)</span>
+          <span class="wl-stat-value" id="lr-stat-ontime">&mdash;</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="lr-detail">
+        <p id="lr-detail-text">Loading&hellip;</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>A container ship doesn't wander the ocean picking up cargo wherever it finds some. It runs a fixed loop &mdash; the same ports, in the same order, week after week, like a city bus running the same route on the same schedule. The whole system only works if the bus stays roughly on time.</p>
+      <p>2026 was a brutal year for that bus schedule. Storms, port congestion, and inland trucking jams piled delay onto delay, and because the route is fixed, a late departure from an early stop doesn't just affect that one stop &mdash; it rides along to every stop that comes after, like a bus running late all afternoon because it left the depot late that morning. By the back half of the year, the industry's independent tracker found ships arriving on schedule only about half the time: roughly a coin flip, the worst run outside the pandemic. One of the world's busiest ports, Shanghai, had ships berth on schedule only about once in eight tries during the worst month.</p>
+      <p>The usual fixes &mdash; sail faster, pad in extra buffer days, add another ship to the loop &mdash; all cost money and still don't address the real problem: a tightly packed bus route has nowhere to absorb trouble. This month, two of the world's biggest container lines, Maersk and Hapag-Lloyd, announced a different answer for their joint network: starting in 2027, they'll simply stop at about 10% fewer ports. Fewer stops means fewer chances for one bad afternoon to wreck the whole week, and more slack at each stop that's left. It's a bet that a shorter, more boring route beats a packed one that keeps falling apart &mdash; and because so much of world trade still runs on exactly this kind of fixed bus route, whether that bet works will quietly show up everywhere from store shelves to factory loading docks months from now.</p>
+      <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A delayed chip, part or holiday order usually isn't stuck at sea &mdash; it's stuck riding a fixed schedule that had no slack left to give.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>Liner shipping runs on fixed "strings" (rotations): a published sequence of ports served at a set weekly frequency by a rotating pool of vessels, where the number of ships deployed times their round-trip transit time fixes the total cycle length and, with it, the hours a carrier can allocate to each leg, port call, and contingency buffer. Delay accrued at any call that exceeds that leg's buffer propagates additively to every downstream call in the same rotation; because the same hulls cycle continuously, it can persist across multiple round trips unless a carrier absorbs it with a blank sailing (skipping a call) or an extra loader (an additional vessel).</p>
+      <p>Sea-Intelligence's Global Liner Performance index, which scores reliability as the share of vessel arrivals within roughly a day of the carrier's originally published schedule across most of the world's deployed capacity, recorded a steep 2026 decline: July fell 6.1 percentage points month-on-month to 56.4%, the sharpest single-month drop since January 2021, with late vessels averaging 6.06 days behind &mdash; the year's worst figure at that point. August worsened further, to the lowest level since 2022, as Asian-port congestion intensified; Shanghai's on-time berthing fell to 12.2%, which Sea-Intelligence's Alan Murphy described as the worst reading in the index's 14-year history outside the pandemic. September recovered only marginally, to 50.6%, with average delay of 6.65 days. Among individual carriers, Maersk led in July at 73.7% reliability, while MSC and CMA CGM posted 55.2% and 50.6% respectively in August.</p>
+      <p>Gemini Cooperation &mdash; the two-carrier alliance Maersk and Hapag-Lloyd formed after Hapag-Lloyd exited the former THE Alliance (whose remaining members, ONE, HMM and Yang Ming, became Premier Alliance) &mdash; already departs from the traditional model: rather than running mainline vessels through a long sequence of direct port calls, it uses a hub-and-spoke structure, with fewer, higher-frequency mainline calls at major hubs and smaller shuttle vessels handling regional feeder legs. That design is credited with Gemini's 66.3% reliability in September&ndash;October 2026, the best among major alliances even as the industry-wide figure sat near 50%. On December 16, 2026, the two carriers announced a further 2027 revision cutting overall port calls by roughly 10%, with three mainline services adding Hong Kong calls from mid-January 2027; port-specific detail for other gateways, including India, was not disclosed in the initial announcement and is to follow.</p>
+      <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A delayed chip, part or holiday order usually isn't stuck at sea &mdash; it's stuck riding a fixed schedule that had no slack left to give.</p>
+    </div>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.freightwaves.com/news/maersk-and-hapag-lloyd-overhaul-gemini-ocean-network-as-on-time-reliability-collapses" target="_blank" rel="noopener">FreightWaves &mdash; "Maersk and Hapag-Lloyd overhaul Gemini ocean network as on-time reliability collapses"</a></li>
+    <li><a href="https://gcaptain.com/maersk-and-hapag-lloyd-revamp-gemini-network-as-disruptions-test-reliability/" target="_blank" rel="noopener">gCaptain &mdash; "Maersk and Hapag-Lloyd revamp Gemini network as disruptions test reliability"</a></li>
+    <li><a href="https://www.freightwaves.com/news/new-data-shows-on-time-container-shipping-suffers-biggest-drop-in-5-years" target="_blank" rel="noopener">FreightWaves &mdash; "New data shows on-time container shipping suffers biggest drop in 5 years"</a></li>
+    <li><a href="https://www.seatrade-maritime.com/ports-logistics/only-12-of-container-ships-berthed-on-time-at-shanghai-in-august" target="_blank" rel="noopener">Seatrade Maritime &mdash; "Only 12% of container ships berthed on time at Shanghai in August"</a></li>
+  </ol>
+  <div class="fine-print">The December 16, 2026 Gemini announcement, as reported by the sources above, did not include a current baseline reliability figure alongside its port-call reduction plan; a "90%+" target cited in some secondary coverage should be read as a stated goal, not a verified result. The interactive above is a simplified teaching model of rotation mechanics, not real route or schedule data. Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var SVGNS = 'http://www.w3.org/2000/svg';
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var ROTATIONS = {
+      legacy: {
+        label: 'Legacy (9 calls)',
+        ports: [
+          { name: 'ORIGIN', buffer: 0, congested: false },
+          { name: 'PORT A', buffer: 8, congested: false },
+          { name: 'PORT B', buffer: 6, congested: true, extra: 28 },
+          { name: 'PORT C', buffer: 8, congested: false },
+          { name: 'PORT D', buffer: 6, congested: false },
+          { name: 'PORT E', buffer: 6, congested: true, extra: 24 },
+          { name: 'PORT F', buffer: 8, congested: false },
+          { name: 'PORT G', buffer: 8, congested: false },
+          { name: 'DEST', buffer: 8, congested: false }
+        ]
+      },
+      streamlined: {
+        label: 'Streamlined (5 calls)',
+        ports: [
+          { name: 'ORIGIN', buffer: 0, congested: false },
+          { name: 'HUB A', buffer: 20, congested: false },
+          { name: 'HUB B', buffer: 16, congested: true, extra: 28 },
+          { name: 'HUB C', buffer: 20, congested: false },
+          { name: 'DEST', buffer: 20, congested: false }
+        ]
+      }
+    };
+
+    var slider = document.getElementById('lr-slider');
+    var delayValue = document.getElementById('lr-delay-value');
+    var runBtn = document.getElementById('lr-run');
+    var resetBtn = document.getElementById('lr-reset');
+    var termBtns = Array.prototype.slice.call(document.querySelectorAll('.wl-term-btn'));
+    var svg = document.getElementById('lr-svg');
+    var statRotation = document.getElementById('lr-stat-rotation');
+    var statFinal = document.getElementById('lr-stat-final');
+    var statMissed = document.getElementById('lr-stat-missed');
+    var statOntime = document.getElementById('lr-stat-ontime');
+    var detailText = document.getElementById('lr-detail-text');
+
+    var currentRotation = 'legacy';
+    var portNodes = [];
+    var barNodes = [];
+    var markerEl = null;
+    var animTimer = null;
+
+    function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+    function el(tag, attrs) {
+      var n = document.createElementNS(SVGNS, tag);
+      for (var k in attrs) { n.setAttribute(k, attrs[k]); }
+      return n;
+    }
+
+    function computeCascade(rotationKey, initialDelay) {
+      var ports = ROTATIONS[rotationKey].ports;
+      var result = [];
+      var delay = initialDelay;
+      for (var i = 0; i < ports.length; i++) {
+        var p = ports[i];
+        if (i === 0) {
+          delay = initialDelay;
+        } else {
+          delay = Math.max(0, delay - p.buffer);
+          if (p.congested) delay += p.extra;
+        }
+        result.push({ name: p.name, delay: delay, congested: !!p.congested, missed: delay > 24 });
+      }
+      return result;
+    }
+
+    function statusColor(d, c) {
+      if (d.delay <= 0.01) return c.accentB;
+      if (d.delay <= 24) return c.muted;
+      return c.accentA;
+    }
+
+    function layout(rotationKey) {
+      var n = ROTATIONS[rotationKey].ports.length;
+      var x0 = 70, x1 = 1050;
+      var xs = [];
+      for (var i = 0; i < n; i++) xs.push(x0 + (x1 - x0) * (i / (n - 1)));
+      return xs;
+    }
+
+    function buildStatic(rotationKey) {
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      portNodes = []; barNodes = [];
+      var c = { ink: cssVar('--ink'), muted: cssVar('--muted'), border: cssVar('--border'), surface: cssVar('--surface'), accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b') };
+      var ports = ROTATIONS[rotationKey].ports;
+      var xs = layout(rotationKey);
+      var trackY = 140;
+      var barBaseY = 125;
+      var maxBarHeight = 70;
+
+      svg.appendChild(el('line', { x1: xs[0], y1: trackY, x2: xs[xs.length - 1], y2: trackY, stroke: c.border, 'stroke-width': 2 }));
+
+      ports.forEach(function (p, i) {
+        var x = xs[i];
+        var ring = el('circle', { cx: x, cy: trackY, r: 8, fill: p.congested ? c.accentA : c.surface, stroke: p.congested ? c.accentA : c.muted, 'stroke-width': 2 });
+        svg.appendChild(ring);
+        portNodes.push(ring);
+
+        var lbl = el('text', { x: x, y: trackY + 34, 'text-anchor': 'middle', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9.5', 'font-weight': '700' });
+        lbl.textContent = p.name;
+        svg.appendChild(lbl);
+
+        if (p.congested) {
+          var tag = el('text', { x: x, y: trackY + 46, 'text-anchor': 'middle', fill: c.accentA, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '8' });
+          tag.textContent = 'CONGESTED';
+          svg.appendChild(tag);
+        }
+
+        var bar = el('rect', { x: x - 10, y: barBaseY, width: 20, height: 0, rx: 3, fill: c.muted });
+        svg.appendChild(bar);
+        barNodes.push(bar);
+      });
+
+      markerEl = el('circle', { cx: xs[0], cy: trackY, r: 11, fill: c.ink, opacity: '0.9' });
+      svg.appendChild(markerEl);
+
+      var legendOk = el('text', { x: xs[0], y: 28, 'text-anchor': 'start', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10' });
+      legendOk.textContent = 'Bar height = hours of delay at that call. Dark dot = the ship.';
+      svg.appendChild(legendOk);
+    }
+
+    function renderCascade(rotationKey, initialDelay) {
+      var c = { accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b'), muted: cssVar('--muted') };
+      var cascade = computeCascade(rotationKey, initialDelay);
+      var xs = layout(rotationKey);
+      var barBaseY = 125, maxBarHeight = 70;
+
+      var missed = 0;
+      cascade.forEach(function (d, i) {
+        var h = Math.min(maxBarHeight, (d.delay / 96) * maxBarHeight);
+        var bar = barNodes[i];
+        bar.setAttribute('height', h.toFixed(1));
+        bar.setAttribute('y', (barBaseY - h).toFixed(1));
+        bar.setAttribute('fill', statusColor(d, c));
+        if (d.missed) missed++;
+      });
+
+      var finalDelay = cascade[cascade.length - 1].delay;
+      statRotation.textContent = ROTATIONS[rotationKey].label;
+      statFinal.textContent = finalDelay.toFixed(0) + ' h';
+      statMissed.textContent = missed + ' of ' + cascade.length;
+      statOntime.textContent = finalDelay <= 24 ? 'YES' : 'NO';
+      statOntime.style.color = finalDelay <= 24 ? c.accentB : c.accentA;
+
+      delayValue.textContent = initialDelay.toFixed(0) + ' h';
+
+      var detail;
+      if (finalDelay <= 0.01) {
+        detail = 'With ' + initialDelay.toFixed(0) + 'h injected at Port 1, every remaining call had enough buffer to fully absorb it \u2014 the ship reaches the final port on schedule.';
+      } else if (finalDelay <= 24) {
+        detail = 'With ' + initialDelay.toFixed(0) + 'h injected at Port 1, the rotation absorbs most of it: ' + finalDelay.toFixed(0) + 'h remain at the final port \u2014 still inside the industry\u2019s roughly one-day "on time" threshold.';
+      } else {
+        detail = 'With ' + initialDelay.toFixed(0) + 'h injected at Port 1, ' + missed + ' of ' + cascade.length + ' calls miss their window, and ' + finalDelay.toFixed(0) + 'h of delay is still riding the ship at the final port \u2014 this is the mechanism behind 2026\u2019s sub-55% reliability readings.';
+      }
+      detailText.textContent = detail;
+
+      return cascade;
+    }
+
+    function moveMarkerTo(x) { markerEl.setAttribute('cx', x); }
+
+    function runSequence(rotationKey, initialDelay) {
+      if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+      var xs = layout(rotationKey);
+      if (reduceMotion) {
+        moveMarkerTo(xs[xs.length - 1]);
+        renderCascade(rotationKey, initialDelay);
+        return;
+      }
+      var i = 0;
+      function step() {
+        if (i >= xs.length) return;
+        moveMarkerTo(xs[i]);
+        i++;
+        if (i < xs.length) {
+          animTimer = setTimeout(step, 420);
+        }
+      }
+      moveMarkerTo(xs[0]);
+      renderCascade(rotationKey, initialDelay);
+      animTimer = setTimeout(step, 420);
+    }
+
+    function setRotation(key) {
+      currentRotation = key;
+      termBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-rotation') === key)); });
+      buildStatic(key);
+      var xs = layout(key);
+      moveMarkerTo(xs[xs.length - 1]);
+      renderCascade(key, parseFloat(slider.value));
+    }
+
+    termBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () { setRotation(btn.getAttribute('data-rotation')); });
+    });
+
+    slider.addEventListener('input', function () {
+      if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+      var xs = layout(currentRotation);
+      moveMarkerTo(xs[xs.length - 1]);
+      renderCascade(currentRotation, parseFloat(slider.value));
+    });
+
+    runBtn.addEventListener('click', function () {
+      runSequence(currentRotation, parseFloat(slider.value));
+    });
+
+    resetBtn.addEventListener('click', function () {
+      if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+      slider.value = 24;
+      var xs = layout(currentRotation);
+      moveMarkerTo(xs[xs.length - 1]);
+      renderCascade(currentRotation, 24);
+    });
+
+    document.addEventListener('ss-theme-changed', function () {
+      buildStatic(currentRotation);
+      var xs = layout(currentRotation);
+      moveMarkerTo(xs[xs.length - 1]);
+      renderCascade(currentRotation, parseFloat(slider.value));
+    });
+    window.addEventListener('resize', function () {
+      buildStatic(currentRotation);
+      var xs = layout(currentRotation);
+      moveMarkerTo(xs[xs.length - 1]);
+      renderCascade(currentRotation, parseFloat(slider.value));
+    });
+
+    buildStatic('legacy');
+    var xsInit = layout('legacy');
+    moveMarkerTo(xsInit[xsInit.length - 1]);
+    renderCascade('legacy', 24);
+  })();
+</script>
+</body>
+</html>
