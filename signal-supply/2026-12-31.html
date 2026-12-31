@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2026-12-31","category":"CANAL LOGISTICS","headline":"Panama Just Had Its Driest November on Record. Ships Now Pay in Feet of Draft, Not Dollars \u2014 Though the Dollars Follow","summary":"After November 2026 became the driest month in the Panama Canal's hydrological record, the Canal Authority cut the Neopanamax locks' max draft to 49 feet on December 27. Every lost foot forces a loaded ship to leave cargo behind \u2014 and container ships now out-rank Asia's LNG tankers for the same shrinking pool of transit slots.","whyItMatters":"A rainfall deficit thousands of miles from any chip fab is rationing both the boxships carrying tech hardware to the US and the LNG tankers fueling Asia's chip-fab and AI-data-center grids, through the same narrow canal."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; Panama Just Had Its Driest November on Record. Ships Now Pay in Feet of Draft, Not Dollars.</title>
+<meta name="description" content="November 2026 was the driest month in the Panama Canal's recorded history. On December 27 the Canal Authority cut the Neopanamax locks' maximum draft to 49 feet &mdash; forcing loaded ships to leave cargo behind just as container ships and Asia's LNG tankers compete harder for the same shrinking transit slots." />
+<style>
+  :root {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c17a1f;
+    --accent-a-tint: #f7e6c9;
+    --accent-b: #1a7f9e;
+    --accent-b-tint: #d6edf2;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0e13;
+      --surface: #141a22;
+      --ink: #eef2f7;
+      --muted: #97a2af;
+      --border: #232c38;
+      --accent-a: #e3ac5c;
+      --accent-a-tint: #352811;
+      --accent-b: #5ec4e3;
+      --accent-b-tint: #0f2e36;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0e13;
+    --surface: #141a22;
+    --ink: #eef2f7;
+    --muted: #97a2af;
+    --border: #232c38;
+    --accent-a: #e3ac5c;
+    --accent-a-tint: #352811;
+    --accent-b: #5ec4e3;
+    --accent-b-tint: #0f2e36;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #eef1f5;
+    --surface: #ffffff;
+    --ink: #131820;
+    --muted: #59636f;
+    --border: #dde3ea;
+    --accent-a: #c17a1f;
+    --accent-a-tint: #f7e6c9;
+    --accent-b: #1a7f9e;
+    --accent-b-tint: #d6edf2;
+    --shadow: 0 1px 2px rgba(19, 24, 32, 0.05), 0 8px 24px rgba(19, 24, 32, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 15px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .wl-header { margin-bottom: 4px; }
+  .wl-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .wl-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .wl-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .wl-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .wl-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .wl-term-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-weight: 700;
+    font-size: 11px;
+    padding: 9px 11px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .wl-term-btn[aria-pressed="true"] { color: #fff; background: var(--accent-b); border-color: var(--accent-b); }
+  .wl-slider-row label { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .wl-slider-row input[type="range"] {
+    flex: 1;
+    min-width: 140px;
+    accent-color: var(--accent-a);
+    height: 20px;
+  }
+  .wl-dist-value { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 800; font-size: 13px; min-width: 64px; text-align: right; }
+
+  .wl-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .wl-reset-btn.primary { color: #fff; background: var(--accent-a); border-color: var(--accent-a); }
+  .wl-reset-btn:disabled { opacity: 0.5; cursor: default; }
+
+  .wl-canvas-wrap svg { width: 100%; height: auto; display: block; }
+
+  .wl-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .wl-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .wl-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .wl-stat-value { font-size: 12.5px; font-weight: 800; line-height: 1.3; }
+
+  .wl-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 12.5px;
+    min-height: 40px;
+  }
+  .wl-detail p { margin: 0; }
+
+  @media (max-width: 480px) {
+    .wl-readout { grid-template-columns: repeat(2, 1fr); }
+    .wl-controls { flex-direction: column; align-items: stretch; }
+    .wl-controls.wl-term-row { flex-direction: row; flex-wrap: wrap; }
+    .wl-controls.wl-slider-row { flex-direction: row; flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>December 31, 2026</span>
+    <span class="category-chip">CANAL LOGISTICS</span>
+  </div>
+  <h1>Panama Just Had Its Driest November on Record. Ships Now Pay in Feet of Draft, Not Dollars &mdash; Though the Dollars Follow</h1>
+  <p class="lede">The Panama Canal doesn't run on seawater &mdash; it runs on rain. When the rain stops, the fix isn't pumps or dredges. It's telling every ship how deep it's allowed to sit in the water, which means telling every ship how much cargo it has to leave behind.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Confirmed, across multiple independent trade outlets: November 2026 was the driest month in the Panama Canal's hydrological record. Effective December 27, 2026, the Panama Canal Authority (ACP) cut the maximum authorized draft for its Neopanamax locks to 49.0 feet (14.94 m). As of December 2, Gatun Lake &mdash; the reservoir that both floats ships through the locks and supplies Panama City's drinking water &mdash; stood at 86.29 feet, with the smaller Alhajuela Lake at 251.27 feet. This is the second drought-driven draft cut of 2026: the ACP had already reduced the limit to 48.0 feet in late August and 47.5 feet in early September before partially restoring capacity in October as reservoirs recovered. Uncertain / illustrative: the "~450 TEU lost per foot of draft" figure used below is an industry rule of thumb for a 10,000-TEU containership, not an ACP-published number &mdash; actual loss depends on a ship's hull form, trim and how densely it's loaded.
+  </div>
+
+  <div class="card">
+    <div class="wl-header">
+      <h2 class="wl-title">Drag the draft dial. Watch how many containers a big ship has to leave at the dock.</h2>
+      <p class="wl-caption mono">Illustrative model, not an ACP figure. Assumes a 10,000-TEU Neopanamax containership loses roughly 450 TEU of usable capacity per foot of draft cut below a 50.0-ft baseline (an industry rule of thumb). The two flagged ticks are real 2026 Panama Canal Neopanamax draft limits. Real capacity loss varies by vessel.</p>
+    </div>
+
+    <div class="wl-wrap" id="pc-wrap" role="group" aria-label="Interactive model of Panama Canal draft limit versus ship cargo capacity">
+      <div class="wl-controls wl-term-row" role="group" aria-label="Jump to a real 2026 draft limit">
+        <button type="button" class="wl-term-btn" data-draft="50.0">Jan 2026 &middot; 50.0 ft</button>
+        <button type="button" class="wl-term-btn" data-draft="47.5">Sep 2026 &middot; 47.5 ft</button>
+        <button type="button" class="wl-term-btn" data-draft="49.0" aria-pressed="true">Today &middot; 49.0 ft</button>
+      </div>
+      <div class="wl-controls wl-slider-row">
+        <label for="pc-slider">Draft limit</label>
+        <input type="range" id="pc-slider" min="44" max="50" step="0.5" value="49" aria-describedby="pc-detail-text" />
+        <span class="wl-dist-value tabular" id="pc-draft-value">49.0 ft</span>
+      </div>
+      <div class="wl-controls">
+        <button type="button" class="wl-reset-btn primary" id="pc-run">&#9654; Run the dry season</button>
+        <button type="button" class="wl-reset-btn" id="pc-reset">Reset to today</button>
+      </div>
+
+      <div class="wl-canvas-wrap">
+        <svg id="pc-svg" viewBox="0 0 1120 260" role="img" aria-label="Cross-section of a containership sitting in a canal lock at varying draft limits, with a bar of containers left on the dock">
+          <!-- populated/updated by script -->
+        </svg>
+      </div>
+
+      <div class="wl-readout">
+        <div class="wl-stat">
+          <span class="wl-stat-label">Draft limit</span>
+          <span class="wl-stat-value tabular" id="pc-stat-draft">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Usable capacity</span>
+          <span class="wl-stat-value tabular" id="pc-stat-capacity">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">TEU left at dock</span>
+          <span class="wl-stat-value tabular" id="pc-stat-left">&mdash;</span>
+        </div>
+        <div class="wl-stat">
+          <span class="wl-stat-label">Vs. 50.0-ft baseline</span>
+          <span class="wl-stat-value" id="pc-stat-pct">&mdash;</span>
+        </div>
+      </div>
+      <div class="wl-detail mono" id="pc-detail">
+        <p id="pc-detail-text">Loading&hellip;</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>The Panama Canal doesn't cut straight through at sea level like a ditch. Ships climb up and over the isthmus through a staircase of locks, floated upward using fresh water released from a man-made lake, Gatun Lake, then lowered back down the other side. That lake isn't fed by the ocean &mdash; it's fed by rain falling on the jungle around it. Every time a giant lock fills or drains to move a ship through, millions of gallons of that fresh water get used up or sent out to sea.</p>
+      <p>So when the rain doesn't fall, the canal doesn't run out of "water" in some abstract sense &mdash; it runs low on the exact fuel it needs to keep lifting ships. The Panama Canal Authority just said November 2026 was the driest month it has ever recorded. Its fix isn't a pump or a backup reservoir; it's a dial called "maximum draft" &mdash; basically, how low a ship is allowed to sit in the water, which depends on how heavy and full it's loaded. Effective December 27, the authority turned that dial down to 49 feet for its biggest locks, the ones built for the largest container ships.</p>
+      <p>That one number cascades into real cargo. A fully loaded giant containership that can't sit as deep in the water has to leave weight behind &mdash; which, on a boxship, means leaving containers on the dock. Industry estimates put that at roughly 450 containers' worth of capacity for every foot cut, on a 10,000-container ship. Those containers carry everything from furniture to, yes, electronics bound for US East Coast ports. And they're not the only ones fighting for a spot in line: LNG tankers headed to Japan, South Korea and Taiwan &mdash; where that gas fires power plants running chip factories and AI data centers &mdash; compete for the same shrinking pool of daily transit slots. When slots run short, some shippers have paid millions of dollars in a single canal queue-jumping auction just to get through faster. And the dry season that just started, running into April, is historically when things get worse, not better.</p>
+      <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A rainfall deficit thousands of miles from any chip fab is rationing both the boxships carrying tech hardware to the US and the LNG tankers fueling Asia's chip-fab and AI-data-center grids, through the same narrow canal.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>The Panama Canal is a lock-and-lake system, not a sea-level cut: it relies on two reservoirs, Gatun Lake and the smaller Alhajuela Lake upstream, fed entirely by rainfall over the canal watershed. Each lockage transits a vessel by filling or draining a chamber with fresh water drawn from Gatun Lake; even with the Neopanamax locks' water-saving basins, which recapture a substantial share of that water for reuse, every transit still consumes freshwater that isn't replaced until it rains. Those same reservoirs supply roughly half of Panama City's drinking water, so the Canal Authority (ACP) has long managed water allocation, not throughput, as its binding constraint during droughts.</p>
+      <p>The ACP's primary lever is maximum authorized draft &mdash; the deepest a vessel's hull may sit in the water while transiting &mdash; set to preserve under-keel clearance over the shallowest points in the navigational channel, chiefly Gatun Lake's draft-limited reaches and the Culebra Cut. As lake levels fall, clearance shrinks, forcing the draft limit down regardless of lock-chamber capacity. The ACP reported November 2026 as the driest month in its hydrological record; as of December 2, Gatun Lake stood at 86.29 ft and Alhajuela Lake at 251.27 ft. Under its Operational Water Strategy (adopted December 2025), the ACP cut the Neopanamax-lock draft limit to 49.0 ft (14.94 m) effective December 27, 2026 &mdash; the second such cut of the year, after reductions to 48.0 ft in late August and 47.5 ft in early September, which were partially reversed in October as daily Neopanamax/Panamax lockage capacity was raised to roughly 33 combined slots as reservoirs temporarily recovered. The current cut arrives as a strengthening El Ni&ntilde;o enters Panama's December&ndash;April dry season, the window analysts flag as the highest-risk period for further restrictions.</p>
+      <p>Each foot of draft removed forces a vessel to reduce displacement to maintain the same clearance margin, which on a fully cellular containership translates directly into fewer loaded TEU; industry analysts commonly cite roughly 450 TEU of lost capacity per foot on a 10,000-TEU-class Neopanamax vessel, though the true figure depends on hull form, trim and cargo density, and ACP does not publish a standardized conversion. Because container ships, LNG/LPG carriers and dry-bulk vessels all compete for a fixed daily pool of Neopanamax lockages &mdash; allocated through a mix of guaranteed long-term slot contracts (with weekly per-segment caps) and a sealed-bid auction for the remainder &mdash; scarcity surfaces first as auction price spikes before it shows up as freight-rate increases. One LPG carrier paid a reported record $5.3 million in a September 2026 auction to secure priority transit, against a roughly $55,000 average bid in the Oct. 2025&ndash;Feb. 2026 window before that squeeze. The lanes most exposed are Asia&ndash;US East Coast container strings, which carry a meaningful share of US-bound tech hardware, and LNG shipments into Japan, South Korea and Taiwan, where imported gas feeds grids that power semiconductor fabs and AI data centers.</p>
+      <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> A rainfall deficit thousands of miles from any chip fab is rationing both the boxships carrying tech hardware to the US and the LNG tankers fueling Asia's chip-fab and AI-data-center grids, through the same narrow canal.</p>
+    </div>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.porttechnology.org/news/global-trade/panama-canal-neopanamax-draft-49-feet/" target="_blank" rel="noopener">Port Technology &mdash; "Panama Canal cuts Neopanamax draft to 49 feet after driest November on record"</a></li>
+    <li><a href="https://maritime-executive.com/article/panama-canal-cuts-neopanamax-draft-after-driest-november-on-record" target="_blank" rel="noopener">The Maritime Executive &mdash; "Panama Canal Cuts Neopanamax Draft After Driest November on Record"</a></li>
+    <li><a href="https://www.freightwaves.com/news/why-47-5-is-a-scary-number-for-east-coast-ports" target="_blank" rel="noopener">FreightWaves &mdash; "Why 47.5 is a scary number for East Coast ports"</a></li>
+    <li><a href="https://splash247.com/sk-gas-pays-record-5-3m-to-jump-panama-canal-queue/" target="_blank" rel="noopener">Splash247 &mdash; "SK Gas pays record $5.3m to jump Panama Canal queue"</a></li>
+  </ol>
+  <div class="fine-print">The "~450 TEU per foot" figure and the $5.3m/$55k auction-price figures above are industry estimates reported in trade press, not official ACP statistics; treat them as illustrative of scale, not precise forecasts. The interactive above is a simplified teaching model, not real ACP draft-to-capacity conversion data. Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var SVGNS = 'http://www.w3.org/2000/svg';
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var BASELINE_DRAFT = 50.0;
+    var TOTAL_TEU = 10000;
+    var TEU_PER_FOOT = 450;
+    var TODAY_DRAFT = 49.0;
+
+    var slider = document.getElementById('pc-slider');
+    var draftValueEl = document.getElementById('pc-draft-value');
+    var runBtn = document.getElementById('pc-run');
+    var resetBtn = document.getElementById('pc-reset');
+    var termBtns = Array.prototype.slice.call(document.querySelectorAll('.wl-term-btn'));
+    var svg = document.getElementById('pc-svg');
+    var statDraft = document.getElementById('pc-stat-draft');
+    var statCapacity = document.getElementById('pc-stat-capacity');
+    var statLeft = document.getElementById('pc-stat-left');
+    var statPct = document.getElementById('pc-stat-pct');
+    var detailText = document.getElementById('pc-detail-text');
+
+    var animTimer = null;
+    var hullEl = null, waterlineEl = null, dockStackGroup = null, dockLabelEl = null;
+
+    function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+    function el(tag, attrs) {
+      var n = document.createElementNS(SVGNS, tag);
+      for (var k in attrs) { n.setAttribute(k, attrs[k]); }
+      return n;
+    }
+
+    function capacityFor(draft) {
+      var cut = Math.max(0, BASELINE_DRAFT - draft);
+      var lost = Math.min(TOTAL_TEU, Math.round(cut * TEU_PER_FOOT));
+      var capacity = TOTAL_TEU - lost;
+      return { lost: lost, capacity: capacity, cut: cut };
+    }
+
+    function buildStatic() {
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      var c = { ink: cssVar('--ink'), muted: cssVar('--muted'), border: cssVar('--border'), surface: cssVar('--surface'), accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b'), accentBTint: cssVar('--accent-b-tint') };
+
+      var lockX = 60, lockW = 560, lockTop = 40, lockBottom = 210;
+      // lock chamber walls
+      svg.appendChild(el('rect', { x: lockX, y: lockTop, width: lockW, height: lockBottom - lockTop, fill: 'none', stroke: c.border, 'stroke-width': 3, rx: 4 }));
+
+      // canal bed
+      svg.appendChild(el('line', { x1: lockX + 8, y1: lockBottom - 6, x2: lockX + lockW - 8, y2: lockBottom - 6, stroke: c.muted, 'stroke-width': 2, 'stroke-dasharray': '2 4' }));
+
+      var bedLbl = el('text', { x: lockX + lockW / 2, y: lockBottom + 18, 'text-anchor': 'middle', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9.5' });
+      bedLbl.textContent = 'CANAL BED / UNDER-KEEL CLEARANCE LIMIT';
+      svg.appendChild(bedLbl);
+
+      // waterline (static reference at top)
+      waterlineEl = el('rect', { x: lockX + 6, y: 60, width: lockW - 12, height: 6, fill: c.accentBTint });
+      svg.appendChild(waterlineEl);
+
+      var waterLbl = el('text', { x: lockX + 10, y: 54, 'text-anchor': 'start', fill: c.accentB, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9.5', 'font-weight': '700' });
+      waterLbl.textContent = 'WATERLINE';
+      svg.appendChild(waterLbl);
+
+      // ship hull (simplified) -- group that moves/scales with draft
+      hullEl = el('g', { id: 'pc-hull' });
+      var hullBody = el('path', { fill: c.ink, opacity: '0.88' });
+      hullEl.appendChild(hullBody);
+      hullEl.appendChild((function () {
+        var t = el('text', { x: 0, y: 0, 'text-anchor': 'middle', fill: c.bg || '#fff', 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9', 'font-weight': '700' });
+        t.setAttribute('fill', cssVar('--bg'));
+        t.textContent = '10,000-TEU SHIP';
+        return t;
+      })());
+      svg.appendChild(hullEl);
+
+      // dock / containers left behind, on the right
+      var dockX = lockX + lockW + 70;
+      var dockLbl = el('text', { x: dockX, y: 30, 'text-anchor': 'start', fill: c.accentA, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10', 'font-weight': '700' });
+      dockLbl.textContent = 'LEFT AT DOCK';
+      svg.appendChild(dockLbl);
+      dockLabelEl = dockLbl;
+
+      svg.appendChild(el('line', { x1: dockX, y1: lockBottom - 6, x2: dockX + 220, y2: lockBottom - 6, stroke: c.muted, 'stroke-width': 2 }));
+
+      dockStackGroup = el('g', { id: 'pc-dock-stack' });
+      svg.appendChild(dockStackGroup);
+    }
+
+    function render(draft) {
+      var c = { ink: cssVar('--ink'), accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b'), border: cssVar('--border'), bg: cssVar('--bg') };
+      var fig = capacityFor(draft);
+
+      var lockX = 60, lockW = 560;
+      var waterY = 66; // surface
+      var maxHullDraftPx = 120; // px of hull depth at baseline draft (50ft)
+      var hullDepthPx = maxHullDraftPx * (draft / BASELINE_DRAFT);
+      var hullTopY = waterY - 34; // deck sits a bit above waterline
+      var hullBottomY = waterY + hullDepthPx;
+      var hullHalfW = 230;
+      var cx = lockX + lockW / 2;
+
+      var hullBody = hullEl.querySelector('path');
+      var d = 'M ' + (cx - hullHalfW) + ' ' + hullTopY +
+        ' L ' + (cx + hullHalfW) + ' ' + hullTopY +
+        ' L ' + (cx + hullHalfW - 18) + ' ' + hullBottomY +
+        ' L ' + (cx - hullHalfW + 18) + ' ' + hullBottomY +
+        ' Z';
+      hullBody.setAttribute('d', d);
+      hullBody.setAttribute('fill', fig.cut > 2.5 ? c.accentA : c.ink);
+
+      var hullText = hullEl.querySelector('text');
+      hullText.setAttribute('x', cx);
+      hullText.setAttribute('y', (hullTopY + hullBottomY) / 2 + 4);
+
+      // dock stack: rows of small containers, count scaled down for legibility (1 block ~ 500 TEU)
+      while (dockStackGroup.firstChild) dockStackGroup.removeChild(dockStackGroup.firstChild);
+      var dockX = lockX + lockW + 70;
+      var blocks = Math.round(fig.lost / 500);
+      var cols = 11;
+      var bw = 17, bh = 14, gap = 3;
+      for (var i = 0; i < blocks; i++) {
+        var col = i % cols;
+        var row = Math.floor(i / cols);
+        var bx = dockX + col * (bw + gap);
+        var by = (182 - 6) - (row + 1) * (bh + gap);
+        var rect = el('rect', { x: bx, y: by, width: bw, height: bh, rx: 2, fill: c.accentA });
+        dockStackGroup.appendChild(rect);
+      }
+      if (blocks === 0) {
+        var okTxt = el('text', { x: dockX, y: 160, 'text-anchor': 'start', fill: c.accentB, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10' });
+        okTxt.textContent = 'none \u2014 full 50ft baseline';
+        dockStackGroup.appendChild(okTxt);
+      }
+
+      // text readouts
+      draftValueEl.textContent = draft.toFixed(1) + ' ft';
+      statDraft.textContent = draft.toFixed(1) + ' ft';
+      statCapacity.textContent = fig.capacity.toLocaleString() + ' TEU';
+      statLeft.textContent = fig.lost.toLocaleString() + ' TEU';
+      var pct = fig.cut === 0 ? 0 : Math.round((fig.lost / TOTAL_TEU) * 100);
+      statPct.textContent = fig.cut === 0 ? 'at baseline' : ('-' + pct + '% capacity');
+      statPct.style.color = fig.cut > 0 ? c.accentA : c.accentB;
+
+      var detail;
+      if (fig.cut === 0) {
+        detail = 'At the 50.0-ft baseline, this illustrative 10,000-TEU ship sails full \u2014 no cargo left behind.';
+      } else if (Math.abs(draft - TODAY_DRAFT) < 0.05) {
+        detail = 'This is today\u2019s real limit: 49.0 ft, effective Dec 27, 2026, after the Panama Canal\u2019s driest November on record. At this illustrative rate, a 10,000-TEU ship leaves roughly ' + fig.lost.toLocaleString() + ' TEU at the dock just to stay afloat at legal clearance.';
+      } else if (Math.abs(draft - 47.5) < 0.05) {
+        detail = 'This is the real low point from September 2026, when a drought-driven cut briefly pushed the limit to 47.5 ft \u2014 roughly ' + fig.lost.toLocaleString() + ' TEU of lost capacity on this illustrative ship, before the canal partially recovered in October.';
+      } else {
+        detail = 'At ' + draft.toFixed(1) + ' ft of draft, this illustrative 10,000-TEU ship leaves roughly ' + fig.lost.toLocaleString() + ' TEU (' + pct + '% of capacity) at the dock \u2014 cargo that either waits, reroutes, or pushes freight rates up on the lanes it was booked on.';
+      }
+      detailText.textContent = detail;
+    }
+
+    function setDraftFromControl(draft, btnEl) {
+      slider.value = draft;
+      termBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b === btnEl));
+      });
+      render(draft);
+    }
+
+    termBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+        setDraftFromControl(parseFloat(btn.getAttribute('data-draft')), btn);
+      });
+    });
+
+    slider.addEventListener('input', function () {
+      if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+      var v = parseFloat(slider.value);
+      termBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(Math.abs(parseFloat(b.getAttribute('data-draft')) - v) < 0.05));
+      });
+      render(v);
+    });
+
+    function runDrySeasonSequence() {
+      if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+      var path = [50.0, 48.5, 47.5, 46.5, 47.5, 48.0, 49.0];
+      if (reduceMotion) {
+        setDraftFromControl(TODAY_DRAFT, termBtns[2]);
+        return;
+      }
+      var i = 0;
+      function step() {
+        if (i >= path.length) return;
+        slider.value = path[i];
+        var v = path[i];
+        termBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(Math.abs(parseFloat(b.getAttribute('data-draft')) - v) < 0.05));
+        });
+        render(v);
+        i++;
+        if (i < path.length) animTimer = setTimeout(step, 550);
+      }
+      step();
+    }
+
+    runBtn.addEventListener('click', runDrySeasonSequence);
+    resetBtn.addEventListener('click', function () {
+      if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+      setDraftFromControl(TODAY_DRAFT, termBtns[2]);
+    });
+
+    document.addEventListener('ss-theme-changed', function () {
+      buildStatic();
+      render(parseFloat(slider.value));
+    });
+    window.addEventListener('resize', function () {
+      buildStatic();
+      render(parseFloat(slider.value));
+    });
+
+    buildStatic();
+    if (reduceMotion) {
+      render(TODAY_DRAFT);
+    } else {
+      render(TODAY_DRAFT);
+    }
+  })();
+</script>
+</body>
+</html>
