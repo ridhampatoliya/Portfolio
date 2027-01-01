@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script type="application/json" id="ss-meta">{"date":"2027-01-01","category":"FLOW BATTERIES","headline":"China Just Turned On a Grid Battery That Can't Catch Fire and Barely Wears Out. It Still Had to Lease the Metal Inside It","summary":"China connected one of the world's largest vanadium flow batteries this week \u2014 a chemistry that can't catch fire and barely degrades. Its operator leased the vanadium electrolyte instead of buying it outright, because China also mines most of the world's vanadium, the metal the battery runs on.","whyItMatters":"Long-duration grid storage for AI-era power demand is leaning on a battery chemistry whose core metal \u2014 and whose early deployment base \u2014 both sit overwhelmingly in China."}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Signal &amp; Supply &mdash; China Just Turned On a Grid Battery That Can't Catch Fire and Barely Wears Out. It Still Had to Lease the Metal Inside It.</title>
+<meta name="description" content="China Southern Power Grid Energy Storage connected a 100 MW/400 MWh vanadium flow battery in Yunnan on November 28, 2026 &mdash; leasing the vanadium electrolyte instead of buying it, because China also mines most of the world's vanadium." />
+<style>
+  :root {
+    --bg: #f4f0ea;
+    --surface: #ffffff;
+    --ink: #1c1712;
+    --muted: #6b6057;
+    --border: #e3dccf;
+    --accent-a: #b8591f;
+    --accent-a-tint: #f3e0cc;
+    --accent-b: #1c7d8c;
+    --accent-b-tint: #d7ebec;
+    --shadow: 0 1px 2px rgba(28, 23, 18, 0.05), 0 8px 24px rgba(28, 23, 18, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f0d0a;
+      --surface: #1a1612;
+      --ink: #f3efe8;
+      --muted: #a69d92;
+      --border: #2c2620;
+      --accent-a: #e0944f;
+      --accent-a-tint: #3a2a18;
+      --accent-b: #4fb8c7;
+      --accent-b-tint: #12323a;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f0d0a;
+    --surface: #1a1612;
+    --ink: #f3efe8;
+    --muted: #a69d92;
+    --border: #2c2620;
+    --accent-a: #e0944f;
+    --accent-a-tint: #3a2a18;
+    --accent-b: #4fb8c7;
+    --accent-b-tint: #12323a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  :root[data-theme="light"] {
+    --bg: #f4f0ea;
+    --surface: #ffffff;
+    --ink: #1c1712;
+    --muted: #6b6057;
+    --border: #e3dccf;
+    --accent-a: #b8591f;
+    --accent-a-tint: #f3e0cc;
+    --accent-b: #1c7d8c;
+    --accent-b-tint: #d7ebec;
+    --shadow: 0 1px 2px rgba(28, 23, 18, 0.05), 0 8px 24px rgba(28, 23, 18, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    body { scroll-behavior: smooth; }
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--accent-b);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .wordmark {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 17px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .archive-link {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .archive-link:hover { color: var(--ink); }
+
+  .toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface);
+    gap: 2px;
+  }
+  .toggle button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .category-chip {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-b-tint);
+    color: var(--accent-b);
+    font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(26px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 30px; max-width: 62ch; }
+
+  .callout {
+    background: var(--accent-a-tint);
+    border-left: 3px solid var(--accent-a);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 14.5px;
+  }
+  .callout .label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--accent-a);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 28px;
+    margin: 22px 0;
+  }
+
+  .snippet p { max-width: 66ch; margin: 0 0 16px; font-size: 16.5px; }
+  .snippet h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-weight: 700;
+  }
+
+  [data-view="layman"] .sci-only { display: none; }
+  [data-view="sci"] .lay-only { display: none; }
+
+  footer { max-width: 720px; margin: 20px auto 0; padding: 0 20px 60px; }
+  footer .sources-title {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  footer ol { padding-left: 18px; margin: 0; }
+  footer li { margin-bottom: 8px; font-size: 14px; }
+  footer a { color: var(--accent-a); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .fine-print {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .subscribe-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+
+  .vb-header { margin-bottom: 4px; }
+  .vb-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .vb-caption { font-size: 11.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+
+  .vb-wrap {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg);
+    padding: 18px;
+  }
+  .vb-wrap:focus-visible { outline: 2px solid var(--accent-b); outline-offset: 3px; }
+
+  .vb-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .vb-term-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-weight: 700;
+    font-size: 10.5px;
+    padding: 9px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .vb-term-btn[aria-pressed="true"] { color: #fff; background: var(--accent-b); border-color: var(--accent-b); }
+  .vb-slider-row label { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .vb-slider-row input[type="range"] {
+    flex: 1;
+    min-width: 140px;
+    accent-color: var(--accent-a);
+    height: 20px;
+  }
+  .vb-dist-value { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 800; font-size: 13px; min-width: 56px; text-align: right; }
+
+  .vb-reset-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .vb-reset-btn.primary { color: #fff; background: var(--accent-a); border-color: var(--accent-a); }
+
+  .vb-canvas-wrap svg { width: 100%; height: auto; display: block; }
+
+  .vb-readout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .vb-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .vb-stat-label { display: block; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; }
+  .vb-stat-value { font-size: 12.5px; font-weight: 800; line-height: 1.3; }
+
+  .vb-detail {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 12.5px;
+    min-height: 40px;
+  }
+  .vb-detail p { margin: 0; }
+
+  @media (max-width: 480px) {
+    .vb-readout { grid-template-columns: repeat(2, 1fr); }
+    .vb-controls.vb-term-row { flex-wrap: wrap; }
+    .vb-controls.vb-slider-row { flex-direction: row; flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body data-view="layman">
+<div class="topbar">
+  <a class="wordmark" href="/signal-supply/">Signal &amp; Supply</a>
+  <div class="topbar-right">
+    <a class="archive-link" href="/signal-supply/">&larr; Archive</a>
+    <div class="toggle" role="group" aria-label="Reading depth">
+      <button type="button" id="btn-layman" aria-pressed="true">&#x1FAD6; Layman</button>
+      <button type="button" id="btn-sci" aria-pressed="false">&#x1F52C; Scientific</button>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">&#9680;</button>
+  </div>
+</div>
+
+<main>
+  <div class="eyebrow">
+    <span>January 1, 2027</span>
+    <span class="category-chip">FLOW BATTERIES</span>
+  </div>
+  <h1>China Just Turned On a Grid Battery That Can't Catch Fire and Barely Wears Out. It Still Had to Lease the Metal Inside It</h1>
+  <p class="lede">Lithium-ion won the battery wars on your phone and in your car. For the multi-hour backup power utilities now have to plan around &mdash; including the round-the-clock draw of AI data centers &mdash; a slower, heavier, liquid-based chemistry is starting to make more sense. Its supply of one metal is the open question.</p>
+
+  <div class="callout">
+    <span class="label">Key takeaway</span>
+    Confirmed, across multiple independent trade outlets: China Southern Power Grid Energy Storage connected its 100 MW/400 MWh &ldquo;Baohua&rdquo; vanadium redox flow battery to the grid in Huaping County, Yunnan, on November 28, 2026, using grid-forming inverter controls with black-start capability, targeting commercial operation by year-end 2026. Per Shanghai Metals Market and Vanitec reporting, the operator is leasing its vanadium electrolyte from suppliers &mdash; including Rongke Power, Zhejiang Juhe and Shanxi Guorun &mdash; rather than buying it outright, because electrolyte is one of the largest single line items in building one of these. The USGS's 2026 Mineral Commodity Summary puts China at roughly 60&ndash;70% of 2025's global vanadium mine output (estimates vary by source). Illustrative, not vendor data: the specific dollar-per-kWh cost curves and the ~7-hour crossover point in the interactive below are a simplified model built from published cost-component ranges (DNV and similar industry analyses), not real quotes for this specific project.
+  </div>
+
+  <div class="card">
+    <div class="vb-header">
+      <h2 class="vb-title">Drag the duration slider. Watch when the "boring" battery beats lithium on cost.</h2>
+      <p class="vb-caption mono">Illustrative cost model, not vendor quotes. Assumes lithium-ion costs about $150 per kW of power capacity plus $300 per kWh of energy capacity; vanadium flow costs about $500 per kW plus $250 per kWh &mdash; ballpark unit-cost ranges used in industry cost-component analyses (e.g. DNV). Flow batteries add energy capacity with bigger electrolyte tanks rather than more power-handling cells, so their $/kWh falls faster as required runtime stretches &mdash; crossing below lithium-ion's curve around 7 hours in this simplified model. Real crossover points vary by project and year.</p>
+    </div>
+
+    <div class="vb-wrap" id="vb-wrap" role="group" aria-label="Interactive model comparing lithium-ion and vanadium flow battery cost by discharge duration">
+      <div class="vb-controls vb-term-row" role="group" aria-label="Jump to a reference duration">
+        <button type="button" class="vb-term-btn" data-dur="1">1h &middot; EV-style burst</button>
+        <button type="button" class="vb-term-btn" data-dur="4" aria-pressed="true">4h &middot; Baohua's real duration</button>
+        <button type="button" class="vb-term-btn" data-dur="8">8h &middot; AI-grid target</button>
+      </div>
+      <div class="vb-controls vb-slider-row">
+        <label for="vb-slider">Discharge duration</label>
+        <input type="range" id="vb-slider" min="1" max="12" step="0.25" value="4" aria-describedby="vb-detail-text" />
+        <span class="vb-dist-value tabular" id="vb-dur-value">4.0h</span>
+      </div>
+      <div class="vb-controls">
+        <button type="button" class="vb-reset-btn primary" id="vb-run">&#9654; Sweep 1h &rarr; 12h</button>
+        <button type="button" class="vb-reset-btn" id="vb-reset">Reset to 4h</button>
+      </div>
+
+      <div class="vb-canvas-wrap">
+        <svg id="vb-svg" viewBox="0 0 880 320" role="img" aria-label="Line chart of cost per kilowatt-hour of storage versus discharge duration, for lithium-ion and vanadium flow batteries, with a crossover point near 7 hours">
+          <!-- populated/updated by script -->
+        </svg>
+      </div>
+
+      <div class="vb-readout">
+        <div class="vb-stat">
+          <span class="vb-stat-label">Duration</span>
+          <span class="vb-stat-value tabular" id="vb-stat-dur">&mdash;</span>
+        </div>
+        <div class="vb-stat">
+          <span class="vb-stat-label">Lithium-ion</span>
+          <span class="vb-stat-value tabular" id="vb-stat-li">&mdash;</span>
+        </div>
+        <div class="vb-stat">
+          <span class="vb-stat-label">Vanadium flow</span>
+          <span class="vb-stat-value tabular" id="vb-stat-flow">&mdash;</span>
+        </div>
+        <div class="vb-stat">
+          <span class="vb-stat-label">Cheaper here</span>
+          <span class="vb-stat-value" id="vb-stat-winner">&mdash;</span>
+        </div>
+      </div>
+      <div class="vb-detail mono" id="vb-detail">
+        <p id="vb-detail-text">Loading&hellip;</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card snippet">
+    <div class="lay-only">
+      <h2>The plain version</h2>
+      <p>Think of a battery as having two separate jobs: an "engine" that controls how fast it can push power out, and a "tank" that controls how long it can keep pushing. In an everyday lithium-ion battery, those two jobs are baked into the same cells &mdash; engine and tank, fused together. So if you want a battery that runs twice as long, you don't just buy a bigger tank; you buy twice as many complete cells, engine included, even though you only wanted more storage. That's a big part of why lithium-ion gets expensive fast as you push toward longer backup times.</p>
+      <p>A vanadium flow battery splits those two jobs apart. The "engine" is a stack of membranes that the battery's liquid flows through to push power in and out. The "tank" is just two giant vats of liquid electrolyte sitting beside it. Want to run longer? Buy bigger vats and more liquid &mdash; skip buying another expensive engine. Because of that, flow batteries tend to lose their cost disadvantage against lithium-ion somewhere around 6 to 8 hours of runtime, and can pull ahead the longer you go.</p>
+      <p>This week, China switched on one of the largest flow batteries built so far: a 100-megawatt, 400-megawatt-hour plant in Yunnan province that can help restart a blacked-out section of grid on its own &mdash; something ordinary batteries struggle to do. But its operator didn't buy the liquid vanadium "fuel" outright. It leased it, because that liquid is one of the single biggest costs in building one of these.</p>
+      <p>That's the real story: the chemistry is elegant, but roughly two-thirds of the world's vanadium comes out of China's mines &mdash; the same country racing to build most of the world's flow batteries. As AI data centers start demanding power for many hours at a stretch, not quick bursts, that concentration could matter as much as the chemistry does.</p>
+      <p class="lay-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Long-duration grid storage for AI-era power demand is leaning on a battery chemistry whose core metal &mdash; and whose early deployment base &mdash; both sit overwhelmingly in China.</p>
+    </div>
+    <div class="sci-only">
+      <h2>The expert version</h2>
+      <p>A vanadium redox flow battery (VRFB) stores energy in two external electrolyte tanks &mdash; one holding V&sup2;&#8314;/V&sup3;&#8314; ions, the other VO&sup2;&#8314;/VO&#8322;&#8314; ions, both dissolved in sulfuric acid &mdash; pumped through a stack of electrochemical cells separated by an ion-exchange membrane. Charging and discharging shuttles protons across that membrane while vanadium ions swap oxidation states; because the same element sits on both sides, there's no physical electrode degradation of the kind that erodes lithium-ion cells cycle after cycle. That gives VRFBs claimed cycle lives in the tens of thousands with minimal long-term capacity fade, and electrolyte that can, in principle, be recovered and reused rather than landfilled.</p>
+      <p>Crucially, power rating (membrane-stack size, pump capacity) and energy capacity (electrolyte volume &times; vanadium concentration &times; tank size) are mechanically decoupled &mdash; unlike lithium-ion, where every added kWh of storage also requires proportionally more cells, and therefore more of the expensive power-handling hardware packed into each one. Cost-component analyses from groups like DNV generally find lithium-ion's higher round-trip efficiency (roughly 85&ndash;95%, versus VRFB's roughly 65&ndash;80%) and higher energy density keep it cheaper at shorter durations, but flow's ability to add storage by adding tank volume and electrolyte &mdash; rather than more stacks &mdash; tends to flip the economics somewhere in the 6-to-8-hour range.</p>
+      <p>China Southern Power Grid Energy Storage's Baohua project in Huaping County, Yunnan &mdash; 100 MW/400 MWh, a 4-hour system, grid-connected November 28, 2026, using grid-forming inverter controls for synthetic inertia and black-start capability &mdash; is one of several Chinese megawatt-scale VRFB rollouts this year, alongside a larger 175 MW/700 MWh Rongke Power project. Per Shanghai Metals Market, Baohua's operator is leasing its vanadium electrolyte from suppliers including Rongke Power, Zhejiang Juhe and Shanxi Guorun rather than purchasing it outright &mdash; electrolyte is commonly cited as 30&ndash;40%-plus of total VRFB capex, and unlike a degraded lithium cell, it retains resale value. The USGS's 2026 Mineral Commodity Summary puts China at roughly 60&ndash;70% of 2025's global vanadium mine output (itself largely a byproduct of iron-ore/vanadium-titanium-magnetite processing and steelmaking slag) &mdash; concentrating both the raw material and the early deployment base for long-duration storage in one country just as AI-driven load growth pushes US and European grid planners toward multi-hour battery procurement.</p>
+      <p class="sci-only" style="font-size:14px; color:var(--muted);"><strong>Why it matters for tech + supply chain:</strong> Long-duration grid storage for AI-era power demand is leaning on a battery chemistry whose core metal &mdash; and whose early deployment base &mdash; both sit overwhelmingly in China.</p>
+    </div>
+  </div>
+
+  <div class="card subscribe-card">
+    <h2>Get it in your inbox every morning</h2>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ridham" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/api/emails/embed-subscribe/ridham', 'popupwindow')" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" name="email" placeholder="you@email.com" required style="flex:1;min-width:180px;padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:inherit;" />
+      <input type="hidden" value="1" name="embed" />
+      <button type="submit" style="padding:10px 18px;border-radius:8px;border:none;background:var(--accent-a);color:#fff;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="sources-title">Sources</div>
+  <ol>
+    <li><a href="https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/" target="_blank" rel="noopener">pv magazine &mdash; "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant"</a></li>
+    <li><a href="https://news.metal.com/newscontent/6IQXPH2ZTZAHHS4ZPXTKIPLWHH22RWLD6QO6UXY-csges-starts-grid-connection-testing-at-100-mw400-mwh-vanadium-flow-project-ningxia-targets-30-gw-storage-by-2030" target="_blank" rel="noopener">Shanghai Metals Market &mdash; "CSGES starts grid-connection testing at 100 MW/400 MWh vanadium flow project"</a></li>
+    <li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-vanadium.pdf" target="_blank" rel="noopener">USGS &mdash; Mineral Commodity Summaries 2026: Vanadium</a></li>
+    <li><a href="https://www.dnv.com/article/can-flow-batteries-compete-with-li-ion--179748/" target="_blank" rel="noopener">DNV &mdash; "Can Flow Batteries compete with Li-ion?"</a></li>
+  </ol>
+  <div class="fine-print">The $/kW and $/kWh unit-cost figures used in the interactive above are an illustrative, simplified model built from published cost-component ranges, not vendor quotes for the Baohua project specifically; treat the ~7-hour crossover as directionally consistent with industry analyses (commonly cited as 6&ndash;8 hours), not a precise number. China's share of global vanadium mine output is an estimate that varies by source (roughly 60&ndash;70%). Signal &amp; Supply &middot; a daily tech + supply-chain brief &middot; press <span class="mono">v</span> to toggle reading depth</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.body;
+    var btnLayman = document.getElementById('btn-layman');
+    var btnSci = document.getElementById('btn-sci');
+    var themeBtn = document.getElementById('theme-toggle');
+
+    function setView(view) {
+      root.setAttribute('data-view', view);
+      btnLayman.setAttribute('aria-pressed', String(view === 'layman'));
+      btnSci.setAttribute('aria-pressed', String(view === 'sci'));
+    }
+    function toggleView() {
+      setView(root.getAttribute('data-view') === 'layman' ? 'sci' : 'layman');
+    }
+    btnLayman.addEventListener('click', function () { setView('layman'); });
+    btnSci.addEventListener('click', function () { setView('sci'); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'v' || e.key === 'V') {
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        toggleView();
+      }
+    });
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('signal-supply-theme', theme); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('ss-theme-changed'));
+    }
+    var stored = null;
+    try { stored = localStorage.getItem('signal-supply-theme'); } catch (e) {}
+    if (stored === 'dark' || stored === 'light') applyTheme(stored);
+
+    themeBtn.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+  })();
+</script>
+<script>
+  (function () {
+    'use strict';
+
+    var SVGNS = 'http://www.w3.org/2000/svg';
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var DEFAULT_DUR = 4;
+    var D_MIN = 1, D_MAX = 12;
+    var LI_POWER = 150, LI_ENERGY = 300;
+    var FLOW_POWER = 500, FLOW_ENERGY = 250;
+    var CROSSOVER = (FLOW_POWER - LI_POWER) / (LI_ENERGY - FLOW_ENERGY);
+    var Y_MIN = 250, Y_MAX = 780;
+
+    var chartX = 70, chartY = 26, chartW = 760, chartH = 220;
+
+    var slider = document.getElementById('vb-slider');
+    var durValueEl = document.getElementById('vb-dur-value');
+    var runBtn = document.getElementById('vb-run');
+    var resetBtn = document.getElementById('vb-reset');
+    var termBtns = Array.prototype.slice.call(document.querySelectorAll('.vb-term-btn'));
+    var svg = document.getElementById('vb-svg');
+    var statDur = document.getElementById('vb-stat-dur');
+    var statLi = document.getElementById('vb-stat-li');
+    var statFlow = document.getElementById('vb-stat-flow');
+    var statWinner = document.getElementById('vb-stat-winner');
+    var detailText = document.getElementById('vb-detail-text');
+
+    var animTimer = null;
+    var liPath = null, flowPath = null, markerLine = null, liDot = null, flowDot = null;
+
+    function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+    function el(tag, attrs) {
+      var n = document.createElementNS(SVGNS, tag);
+      for (var k in attrs) { n.setAttribute(k, attrs[k]); }
+      return n;
+    }
+    function costLi(d) { return LI_POWER / d + LI_ENERGY; }
+    function costFlow(d) { return FLOW_POWER / d + FLOW_ENERGY; }
+    function X(d) { return chartX + ((d - D_MIN) / (D_MAX - D_MIN)) * chartW; }
+    function Y(v) { return chartY + chartH - ((v - Y_MIN) / (Y_MAX - Y_MIN)) * chartH; }
+
+    function curvePoints(fn) {
+      var pts = [];
+      for (var d = D_MIN; d <= D_MAX + 0.001; d += 0.25) {
+        var dd = Math.min(d, D_MAX);
+        pts.push(X(dd) + ',' + Y(fn(dd)));
+      }
+      return pts.join(' ');
+    }
+
+    function buildStatic() {
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      var c = { ink: cssVar('--ink'), muted: cssVar('--muted'), border: cssVar('--border'), accentA: cssVar('--accent-a'), accentB: cssVar('--accent-b'), accentATint: cssVar('--accent-a-tint') };
+
+      // y-axis gridlines + labels
+      var ticks = [300, 400, 500, 600, 700];
+      ticks.forEach(function (t) {
+        var y = Y(t);
+        svg.appendChild(el('line', { x1: chartX, y1: y, x2: chartX + chartW, y2: y, stroke: c.border, 'stroke-width': 1 }));
+        var lbl = el('text', { x: chartX - 10, y: y + 3, 'text-anchor': 'end', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9.5' });
+        lbl.textContent = '$' + t;
+        svg.appendChild(lbl);
+      });
+      var yAxisLbl = el('text', { x: 14, y: chartY + chartH / 2, 'text-anchor': 'middle', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9.5', transform: 'rotate(-90 14 ' + (chartY + chartH / 2) + ')' });
+      yAxisLbl.textContent = '$ PER kWh OF STORAGE (MODEL)';
+      svg.appendChild(yAxisLbl);
+
+      // x-axis ticks
+      [1, 4, 7, 10, 12].forEach(function (dtick) {
+        var x = X(dtick);
+        svg.appendChild(el('line', { x1: x, y1: chartY + chartH, x2: x, y2: chartY + chartH + 5, stroke: c.muted, 'stroke-width': 1 }));
+        var lbl = el('text', { x: x, y: chartY + chartH + 18, 'text-anchor': 'middle', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9.5' });
+        lbl.textContent = dtick + 'h';
+        svg.appendChild(lbl);
+      });
+      var xAxisLbl = el('text', { x: chartX + chartW / 2, y: chartY + chartH + 34, 'text-anchor': 'middle', fill: c.muted, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '9.5' });
+      xAxisLbl.textContent = 'DISCHARGE DURATION (HOURS)';
+      svg.appendChild(xAxisLbl);
+
+      // crossover marker
+      var cx = X(CROSSOVER);
+      svg.appendChild(el('line', { x1: cx, y1: chartY, x2: cx, y2: chartY + chartH, stroke: c.accentA, 'stroke-width': 1.5, 'stroke-dasharray': '3 4', opacity: '0.6' }));
+      var coLbl = el('text', { x: cx, y: chartY - 8, 'text-anchor': 'middle', fill: c.accentA, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10', 'font-weight': '700' });
+      coLbl.textContent = '~' + CROSSOVER.toFixed(1) + 'h crossover';
+      svg.appendChild(coLbl);
+
+      // curves
+      liPath = el('polyline', { points: curvePoints(costLi), fill: 'none', stroke: '#c0392b', 'stroke-width': 2.5 });
+      flowPath = el('polyline', { points: curvePoints(costFlow), fill: 'none', stroke: c.accentB, 'stroke-width': 2.5 });
+      svg.appendChild(liPath);
+      svg.appendChild(flowPath);
+
+      // legend
+      svg.appendChild(el('circle', { cx: chartX + 10, cy: chartY + chartH + 52, r: 5, fill: '#c0392b' }));
+      var liLbl = el('text', { x: chartX + 22, y: chartY + chartH + 56, fill: c.ink, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10.5' });
+      liLbl.textContent = 'Lithium-ion';
+      svg.appendChild(liLbl);
+      svg.appendChild(el('circle', { cx: chartX + 130, cy: chartY + chartH + 52, r: 5, fill: c.accentB }));
+      var flowLbl = el('text', { x: chartX + 142, y: chartY + chartH + 56, fill: c.ink, 'font-family': 'ui-monospace, SFMono-Regular, Menlo, monospace', 'font-size': '10.5' });
+      flowLbl.textContent = 'Vanadium flow';
+      svg.appendChild(flowLbl);
+
+      // current-duration marker
+      markerLine = el('line', { x1: 0, y1: chartY, x2: 0, y2: chartY + chartH, stroke: c.ink, 'stroke-width': 1.5, opacity: '0.35' });
+      svg.appendChild(markerLine);
+      liDot = el('circle', { r: 5.5, fill: '#c0392b', stroke: c.ink, 'stroke-width': 1.5 });
+      flowDot = el('circle', { r: 5.5, fill: c.accentB, stroke: c.ink, 'stroke-width': 1.5 });
+      svg.appendChild(liDot);
+      svg.appendChild(flowDot);
+    }
+
+    function render(d) {
+      var li = costLi(d), flow = costFlow(d);
+      var x = X(d);
+      markerLine.setAttribute('x1', x);
+      markerLine.setAttribute('x2', x);
+      liDot.setAttribute('cx', x); liDot.setAttribute('cy', Y(li));
+      flowDot.setAttribute('cx', x); flowDot.setAttribute('cy', Y(flow));
+
+      durValueEl.textContent = d.toFixed(1) + 'h';
+      statDur.textContent = d.toFixed(1) + 'h';
+      statLi.textContent = '$' + li.toFixed(0) + '/kWh';
+      statFlow.textContent = '$' + flow.toFixed(0) + '/kWh';
+      var winner = flow < li ? 'Vanadium flow' : 'Lithium-ion';
+      statWinner.textContent = winner;
+      statWinner.style.color = flow < li ? cssVar('--accent-b') : '#c0392b';
+
+      var detail;
+      if (Math.abs(d - CROSSOVER) < 0.2) {
+        detail = 'Right at the model\u2019s crossover, about ' + CROSSOVER.toFixed(1) + 'h: both chemistries cost roughly the same per kWh here. Past this point, adding runtime with more vanadium electrolyte tanks gets cheaper than adding more lithium cells.';
+      } else if (d < CROSSOVER) {
+        detail = 'At ' + d.toFixed(1) + 'h, lithium-ion\u2019s lower power-electronics overhead and higher round-trip efficiency still win in this model \u2014 this is the zone most of today\u2019s short-duration grid batteries, and every EV, live in.';
+      } else {
+        detail = 'At ' + d.toFixed(1) + 'h, vanadium flow pulls ahead in this model: its cost of adding runtime is mostly just bigger tanks of electrolyte, while lithium-ion keeps paying for more full cells.';
+      }
+      detailText.textContent = detail;
+    }
+
+    function setDurFromControl(d, btnEl) {
+      slider.value = d;
+      termBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b === btnEl));
+      });
+      render(d);
+    }
+
+    termBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (animTimer) { clearInterval(animTimer); animTimer = null; }
+        setDurFromControl(parseFloat(btn.getAttribute('data-dur')), btn);
+      });
+    });
+
+    slider.addEventListener('input', function () {
+      if (animTimer) { clearInterval(animTimer); animTimer = null; }
+      var v = parseFloat(slider.value);
+      termBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(Math.abs(parseFloat(b.getAttribute('data-dur')) - v) < 0.05));
+      });
+      render(v);
+    });
+
+    function runSweep() {
+      if (reduceMotion) {
+        setDurFromControl(DEFAULT_DUR, termBtns[1]);
+        return;
+      }
+      if (animTimer) { clearInterval(animTimer); animTimer = null; }
+      var d = D_MIN;
+      var dir = 1;
+      animTimer = setInterval(function () {
+        d += dir * 0.3;
+        if (d >= D_MAX) { d = D_MAX; dir = -1; }
+        if (d <= D_MIN) { d = D_MIN; clearInterval(animTimer); animTimer = null; }
+        slider.value = d;
+        termBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(Math.abs(parseFloat(b.getAttribute('data-dur')) - d) < 0.05));
+        });
+        render(d);
+      }, 45);
+    }
+
+    runBtn.addEventListener('click', runSweep);
+    resetBtn.addEventListener('click', function () {
+      if (animTimer) { clearInterval(animTimer); animTimer = null; }
+      setDurFromControl(DEFAULT_DUR, termBtns[1]);
+    });
+
+    document.addEventListener('ss-theme-changed', function () {
+      buildStatic();
+      render(parseFloat(slider.value));
+    });
+    window.addEventListener('resize', function () {
+      buildStatic();
+      render(parseFloat(slider.value));
+    });
+
+    buildStatic();
+    render(DEFAULT_DUR);
+  })();
+</script>
+</body>
+</html>
